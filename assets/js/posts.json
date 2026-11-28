@@ -1,6 +1,49 @@
 {
   "posts": [
     {
+      "id": "post-1795892082325",
+      "title": "Manchester United Kalah 0-4 dari Brentford di Old Trafford, Keterpurukan Pochettino Berlanjut",
+      "category": "Olahraga",
+      "excerpt": "Manchester United dipermalukan Brentford 0-4 di kandang sendiri. Ini kekalahan keenam musim ini dan membuat Setan Merah terancam turun ke dasar klasemen.",
+      "image": "upload/post-1795892082325.jpeg",
+      "alt": "Manchester United Kalah 0-4 dari Brentford di Old Trafford, Keterpurukan Pochettino Berlanjut",
+      "sumberRujukan": "NOS (Belanda) — https://nos.nl/artikel/2641416-malaise-manchester-united-houdt-aan-0-4-thuisnederlaag-tegen-brentford",
+      "kreditFoto": "433",
+      "author": {
+        "name": "Faisal Akbar",
+        "role": "Pemilik & Pemimpin Redaksi",
+        "photo": "pemilik-profil-rapi.jpg"
+      },
+      "published": "2026-11-28T18:54:45.863Z",
+      "updated": "2026-11-28T18:54:45.863Z",
+      "body": [
+        {
+          "type": "p",
+          "text": "Manchester United kembali gagal keluar dari keterpurukan di Premier League. Bermain di Old Trafford pada Sabtu (28/11/2026), Setan Merah dipermalukan Brentford 0-4. Ini kekalahan keenam United musim ini."
+        },
+        {
+          "type": "p",
+          "text": "Hasil tersebut membuka peluang United turun ke dasar klasemen akhir pekan ini, yaitu jika Crystal Palace yang kini berada di posisi terbawah menang atas Hull City pada Minggu."
+        },
+        {
+          "type": "p",
+          "text": "Laga ini menjadi pertemuan pertama Mauricio Pochettino dengan Old Trafford sebagai pelatih United, setelah dua laga tandang beruntun. Pekan lalu ia membuka kariernya dengan kekalahan 0-4 di markas Liverpool."
+        },
+        {
+          "type": "p",
+          "text": "United sebenarnya mengawali laga dengan baik. Pada menit kedelapan, sundulan Harry Maguire membentur mistar. Tak lama kemudian, bek Brentford Sepp van den Berg memblok tepat di garis gawang untuk menggagalkan peluang Amad Diallo."
+        },
+        {
+          "type": "p",
+          "text": "Namun lini belakang yang rapuh kembali jadi masalah. Setelah kehilangan bola dengan mudah di area sendiri, Callum Wilson membuka skor untuk Brentford lewat umpan Dango Ouattara. Duet yang sama kembali menghasilkan gol kedua lewat serangan balik cepat, saat Wilson yang tanpa kawalan menceploskan bola melewati kiper Senne Lammens."
+        },
+        {
+          "type": "p",
+          "text": "Brentford menambah gol ketiga dari kesalahan pertahanan lain. Sundulan Diogo Dalot pada situasi tendangan sudut jatuh ke kaki Kristoffer Ajer, yang menembak dari jarak dekat. Gol itu memicu sorakan cemooh dari tribun, dan banyak suporter tuan rumah meninggalkan stadion sebelum laga usai. Mereka tidak melihat pemain pengganti Kevin Schade menutup skor 0-4 di masa tambahan waktu lewat lob manis."
+        }
+      ]
+    },
+    {
       "id": "post-1795856691510",
       "title": "Siswi SMA di Malang Tewas Diduga Dianiaya, Pakar: Pendidikan Karakter Tak Cukup di Ruang Kelas",
       "category": "Nasional",
