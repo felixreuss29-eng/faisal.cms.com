@@ -910,7 +910,7 @@ function renderSearch() {
   const hasil = q ? postinganTerbaru().filter((a) => (a.title + a.category + a.excerpt).toLowerCase().includes(kunci)) : [];
   host.innerHTML = `
     <div class="wrap" style="padding-top:32px">
-      <h1 style="font-family:var(--font-display);font-size:32px;margin:0">Pencarian</h1>
+      <h1 style="font-family:var(--font-newsreader);font-weight:700;font-size:32px;margin:0">Pencarian</h1>
       <p class="result-meta">${q ? `${hasil.length} hasil untuk “${esc(q)}”` : 'Masukkan kata kunci pada kolom pencarian di atas.'}</p>
       ${q && !hasil.length ? `<div class="empty-state"><h3>Tidak ada hasil</h3><p>Coba kata kunci lain atau lihat berita terkini.</p><a class="btn btn-outline" href="berita">Lihat berita terkini</a></div>` : ''}
       ${hasil.length ? `<section class="section"><div class="section-head"><span class="section-mark"></span><h2 class="section-title">Hasil pencarian</h2></div><div class="grid-3">${hasil.map(cardHTML).join('')}</div></section>` : ''}
