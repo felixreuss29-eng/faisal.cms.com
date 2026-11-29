@@ -683,8 +683,8 @@ function iklanHTML(kelas) {
     <div class="ad-banner ${kelas}" role="group" aria-label="Promosi media sosial dan portofolio Faisal">
       <span class="ad-shimmer" aria-hidden="true"></span>
       <span class="ad-copy">
-        <span class="ad-kicker">IKUTI &amp; KUNJUNGI FAISAL</span>
-        <strong class="ad-judul">Kabar redaksi &amp; portofolio</strong>
+        <span class="ad-kicker">IKUTI FAISAL</span>
+        <strong class="ad-judul">Kabar langsung dari redaksi</strong>
         <span class="ad-detail">Instagram <b>@faisalakbar0423</b> · TikTok <b>felix reuss</b> · Portofolio <b>portofolio.faisalnews.web.id</b></span>
       </span>
       <span class="ad-links">
