@@ -1,6 +1,61 @@
 {
   "posts": [
     {
+      "id": "post-1795964344802",
+      "title": "Samsung Diperkirakan Pamerkan Robot Humanoid Perdana di CES 2027",
+      "category": "Teknologi",
+      "excerpt": "Samsung Electronics telah mendemokan prototipe robot humanoid pertamanya kepada dewan direksi dan berencana menampilkannya di CES Las Vegas pada Januari. Fokus pengembangannya adalah kontrol tubuh penuh dan ketangkasan tangan dengan target keandalan 99,99 persen.",
+      "image": "upload/post-1795964344802.jpg",
+      "alt": "Ilustrasi sebuah robot humanoid berdiri di Science Square Tsukuba, Jepang; bukan foto prototipe robot Samsung.",
+      "sumberRujukan": "The Verge — https://www.theverge.com/tech/1045658/samsung-might-debut-its-first-humanoid-robot-at-ces",
+      "kreditFoto": "Syced / Wikimedia Commons (CC0)",
+      "author": {
+        "name": "Faisal Akbar",
+        "role": "Pemilik & Pemimpin Redaksi",
+        "photo": "pemilik-profil-rapi.jpg"
+      },
+      "published": "2026-11-29T14:59:08.230Z",
+      "updated": "2026-11-29T14:59:08.230Z",
+      "body": [
+        {
+          "type": "p",
+          "text": "Samsung Electronics dikabarkan sedang menyiapkan robot humanoid pertama perusahaan dan berencana memperkenalkannya secara publik pada ajang CES di Las Vegas bulan Januari. Informasi itu berasal dari narasumber yang meminta identitasnya dirahasiakan."
+        },
+        {
+          "type": "p",
+          "text": "Prototipe itu sudah didemonstrasikan kepada dewan direksi pekan lalu di pusat riset robotik Samsung di Seoul. Demonstrasi Kamis itu dihadiri co-CEO TM Roh."
+        },
+        {
+          "type": "p",
+          "text": "Fokus uji coba adalah kemampuan kontrol tubuh penuh serta gerakan tangan untuk mengambil dan memanipulasi benda. Samsung belum memberikan komentar resmi terkait rencana tersebut."
+        },
+        {
+          "type": "p",
+          "text": "Upaya ini melanjutkan pembentukan unit Robotics eXperience (RX) pada Juli. Unit yang melapor langsung kepada TM Roh itu menangani riset, strategi jangka panjang, dan jalur komersialisasi robotik."
+        },
+        {
+          "type": "p",
+          "text": "Samsung masuk ke pasar yang sudah ramai oleh robot humanoid dari Unitree, Tesla, dan Boston Dynamics milik Hyundai. The Verge mencatat perusahaan itu absen dari IFA tahun ini meski humanoid menjadi tren utama."
+        },
+        {
+          "type": "p",
+          "text": "Tantangan terbesar ada pada ketangkasan tangan di lini produksi. Kepala laboratorium robotik RX Kris Hauser mengatakan robot perlu mencapai tingkat keberhasilan 99,99 persen agar benar-benar dipakai pabrik, bukan sekadar 99 persen."
+        },
+        {
+          "type": "p",
+          "text": "Hauser menyebut standar itu sebagai “permainan yang sangat kejam”. Ambisi jangka panjang Samsung juga mencakup robot rumah tangga yang bisa membantu pekerjaan rumah dan merawat lansia."
+        },
+        {
+          "type": "p",
+          "text": "Pada Maret perusahaan menargetkan pabrik berbasis AI pada 2030 dan penggunaan humanoid dalam manufaktur. Rencananya, lini produksi robot humanoid dibangun di Gumi, Korea Selatan, dengan dukungan fasilitas riset di AS, China, dan Jepang."
+        },
+        {
+          "type": "p",
+          "text": "Samsung juga membuka opsi investasi dan akuisisi untuk mempercepat komersialisasi. Pada 2024, perusahaan menjadi pemegang saham terbesar di produsen robot Korea Selatan Rainbow Robotics."
+        }
+      ]
+    },
+    {
       "id": "post-1795964321301",
       "title": "Frimpong Gol Bunuh Diri, Everton Hentikan Liverpool 1-1 di Derby Merseyside",
       "category": "Olahraga",
