@@ -1,6 +1,61 @@
 {
   "posts": [
     {
+      "id": "post-1795964367702",
+      "title": "Referendum Swiss: 54% Setuju Longgarkan Ekspor Senjata, Netralitas Dipertaruhkan",
+      "category": "Internasional",
+      "excerpt": "Warga Swiss menyetujui penjualan senjata ke 36 negara Barat meski sedang berperang, namun Ukraina dan Rusia tetap dikecualikan. Hasil sementara ini memicu perdebatan antara kebutuhan industri pertahanan dan janji netralitas negara itu.",
+      "image": "upload/post-1795964367702.jpg",
+      "alt": "Gedung Istana Federal Swiss (Bundeshaus) di Bern, kursi parlemen dan pemerintah Swiss, tempat hasil referendum ekspor senjata ditetapkan.",
+      "sumberRujukan": "BBC News — https://www.bbc.co.uk/news/articles/cm93r0zgwnreo",
+      "kreditFoto": "Conceptuel / Wikimedia Commons (CC0)",
+      "author": {
+        "name": "Faisal Akbar",
+        "role": "Pemilik & Pemimpin Redaksi",
+        "photo": "pemilik-profil-rapi.jpg"
+      },
+      "published": "2026-11-29T14:59:30.042Z",
+      "updated": "2026-11-29T14:59:30.042Z",
+      "body": [
+        {
+          "type": "p",
+          "text": "Warga Swiss memilih lewat referendum Minggu (29/11/2026) untuk melonggarkan aturan ekspor senjata. Hitungan sementara lembaga survei GFS Bern setelah tempat pemungutan suara ditutup menunjukkan 54 persen mendukung dan 46 persen menolak."
+        },
+        {
+          "type": "p",
+          "text": "Hasil itu masih berupa proyeksi exit poll, bukan keputusan resmi. Tempat pemungutan suara ditutup pukul 12.00 waktu setempat atau 11.00 GMT."
+        },
+        {
+          "type": "p",
+          "text": "Amandemen yang diusulkan mengizinkan penjualan senjata ke 36 negara Barat meskipun negara pembeli sedang berperang. Daftarnya mencakup seluruh anggota Uni Eropa dan EFTA, kecuali Liechtenstein yang tidak memiliki militer, ditambah Argentina, Australia, Jepang, Kanada, Selandia Baru, AS, dan Inggris."
+        },
+        {
+          "type": "p",
+          "text": "Aturan lama melarang ekspor ke negara yang terlibat konflik bersenjata dan mewajibkan konsultasi jika pembeli hendak menjual kembali senjata buatan Swiss ke pihak ketiga. Kedua pembatasan itu dihapus."
+        },
+        {
+          "type": "p",
+          "text": "Ukraina tidak mendapat manfaat dari pelonggaran ini. Pemerintah Swiss menegaskan ekspor ke Kyiv tetap dilarang, sementara Rusia sudah dikenakan embargo."
+        },
+        {
+          "type": "p",
+          "text": "Parlemen Swiss menyetujui pelonggaran pada 2025 setelah invasi Rusia ke Ukraina 2022 mengubah lanskap keamanan Eropa. Ekspor senjata Swiss saat itu turun karena pembeli Eropa mencari pemasok lain."
+        },
+        {
+          "type": "p",
+          "text": "Pendukung reformasi beralasan industri pertahanan harus tetap kompetitif. Pejabat Partai Tengah Marianne Binder menyambut proyeksi itu, meski menyebut pengecualian Ukraina sebagai gangguan kecil yang merusak."
+        },
+        {
+          "type": "p",
+          "text": "Kelompok kiri dan sejumlah lembaga swadaya masyarakat memaksa referendum lewat mekanisme demokrasi langsung. Amnesty International Swiss menyebut rencana itu sebagai pembongkaran pengaman utama ekspor senjata."
+        },
+        {
+          "type": "p",
+          "text": "Menurut SIPRI, Swiss menjadi eksportir senjata terbesar ke-19 dunia pada periode 2021–2025 dengan pangsa 0,4 persen dari ekspor senjata global."
+        }
+      ]
+    },
+    {
       "id": "post-1795964344802",
       "title": "Samsung Diperkirakan Pamerkan Robot Humanoid Perdana di CES 2027",
       "category": "Teknologi",
