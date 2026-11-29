@@ -680,12 +680,10 @@ function rankedHTML(list, label = 'Nasional') {
 /* ---------- Beranda ---------- */
 function iklanHTML(kelas) {
   return `<div class="ad-label">Iklan</div>
-    <div class="ad-banner ${kelas}" role="group" aria-label="Promosi media sosial dan portofolio Faisal">
+    <div class="ad-banner ${kelas}" role="group" aria-label="Ikuti dan kunjungi Faisal">
       <span class="ad-shimmer" aria-hidden="true"></span>
       <span class="ad-copy">
-        <span class="ad-kicker">IKUTI FAISAL</span>
-        <strong class="ad-judul">Kabar langsung dari redaksi</strong>
-        <span class="ad-detail">Instagram <b>@faisalakbar0423</b> · TikTok <b>felix reuss</b> · Portofolio <b>portofolio.faisalnews.web.id</b></span>
+        <span class="ad-kicker">IKUTI &amp; KUNJUNGI FAISAL</span>
       </span>
       <span class="ad-links">
         <a class="btn" href="https://www.instagram.com/faisalakbar0423/" target="_blank" rel="noopener noreferrer" aria-label="Buka Instagram Faisal">Instagram ↗</a>
