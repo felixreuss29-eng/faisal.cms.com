@@ -1,6 +1,57 @@
 {
   "posts": [
     {
+      "id": "post-1795964321301",
+      "title": "Frimpong Gol Bunuh Diri, Everton Hentikan Liverpool 1-1 di Derby Merseyside",
+      "category": "Olahraga",
+      "excerpt": "Dominik Szoboszlai membuka skor lebih awal untuk Liverpool, tetapi Jeremie Frimpong memasukkan bola ke gawangnya sendiri pada menit ke-25. Everton bertahan di Hill Dickinson Stadium dan pulang dengan satu poin meski Liverpool mendominasi penguasaan bola.",
+      "image": "upload/post-1795964321301.jpg",
+      "alt": "Perayaan gol Steven Gerrard bersama rekan-rekan Liverpool dalam derby Merseyside melawan Everton pada 2012.",
+      "sumberRujukan": "BBC Sport — https://www.bbc.co.uk/sport/live/cwm25mem27lnt",
+      "kreditFoto": "Ruaraidh Gillies / Wikimedia Commons (CC BY-SA 2.0)",
+      "author": {
+        "name": "Faisal Akbar",
+        "role": "Pemilik & Pemimpin Redaksi",
+        "photo": "pemilik-profil-rapi.jpg"
+      },
+      "published": "2026-11-29T14:58:45.233Z",
+      "updated": "2026-11-29T14:58:45.233Z",
+      "body": [
+        {
+          "type": "p",
+          "text": "Everton dan Liverpool bermain imbang 1-1 dalam lanjutan Liga Inggris di Hill Dickinson Stadium, Minggu (29/11/2026). Skor sudah sama ketika babak pertama usai."
+        },
+        {
+          "type": "p",
+          "text": "Liverpool unggul lebih dulu pada menit kelima. Dominik Szoboszlai melepaskan tendangan rendah dari luar kotak penalti setelah skuad tamu gagal menghalau bola; Florian Wirtz memberi assist."
+        },
+        {
+          "type": "p",
+          "text": "Everton menyamakan kedudukan pada menit ke-25. Tendangan bebas Kiernan Dewsbury-Hall sebenarnya hanya diarahkan ke area gawang, namun Jeremie Frimpong salah mengantisipasi di bawah tekanan Jake O’Brien dan bola masuk ke gawangnya sendiri melewati Alisson."
+        },
+        {
+          "type": "p",
+          "text": "Secara keseluruhan Liverpool menguasai 63,9 persen penguasaan bola dan melepaskan 21 tembakan, sementara Everton mencatat 36,1 persen dan 14 tembakan. Namun tuan rumah lebih tajam dengan empat tembakan tepat sasaran berbanding tiga."
+        },
+        {
+          "type": "p",
+          "text": "Nilai expected goals (xG) juga mendukung dominasi Liverpool, 1,49 berbanding 0,71. Beberapa peluang emas terbuang, antara lain oleh Alexander Isak dan Virgil van Dijk."
+        },
+        {
+          "type": "p",
+          "text": "Pelatih Everton David Moyes mengaku senang timnya meraih satu poin. Ia memuji Dewsbury-Hall dan menyebut suporter berperan besar dalam hasil itu."
+        },
+        {
+          "type": "p",
+          "text": "Di kubu Liverpool, pelatih Andoni Iraola mengakui satu poin terasa mengecewakan karena timnya menciptakan peluang lebih baik. Van Dijk menambahkan tim sempat lengah usai mencetak gol awal."
+        },
+        {
+          "type": "p",
+          "text": "Gol bunuh diri Frimpong menjadi yang pertama dalam derby ini sejak Leighton Baines pada Oktober 2012. Pertandingan dihadiri 52.681 penonton; Everton naik ke 17 poin di urutan ke-10, sementara Liverpool tetap di urutan ke-4 dengan 22 poin."
+        }
+      ]
+    },
+    {
       "id": "post-1795964289356",
       "title": "Mentan: 135 Perusahaan Ikut Proyek Cetak Sawah Wanam, Haji Isam Bukan Satu-Satunya",
       "category": "Nasional",
