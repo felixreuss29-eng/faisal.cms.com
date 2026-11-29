@@ -1,6 +1,61 @@
 {
   "posts": [
     {
+      "id": "post-1795964377953",
+      "title": "Inggris Longgarkan Kurikulum SMA, Siswa Boleh Pilih Jalur Kreatif dan Teknis",
+      "category": "Pendidikan",
+      "excerpt": "Menteri Pendidikan Lucy Powell mengumumkan revisi kurikulum sekolah menengah yang memberi siswa Inggris lebih banyak pilihan seni dan kejuruan tanpa meninggalkan matematika dan bahasa Inggris. Rencana ini memicu perdebatan soal mutu, kesenjangan, dan beban guru.",
+      "image": "upload/post-1795964377953.jpg",
+      "alt": "Sekelompok siswa sekolah menengah duduk di ruang kelas saat mengikuti pelajaran bersama, menggambarkan suasana pembelajaran di jenjang SMA.",
+      "sumberRujukan": "BBC News — https://www.bbc.com/news/articles/ckp80j72nry5o",
+      "kreditFoto": "Harrison Keely / Wikimedia Commons (CC BY 4.0)",
+      "author": {
+        "name": "Faisal Akbar",
+        "role": "Pemilik & Pemimpin Redaksi",
+        "photo": "pemilik-profil-rapi.jpg"
+      },
+      "published": "2026-11-29T14:59:40.389Z",
+      "updated": "2026-11-29T14:59:40.389Z",
+      "body": [
+        {
+          "type": "p",
+          "text": "Menteri Pendidikan Inggris Lucy Powell mengumumkan revisi besar kurikulum sekolah menengah. Rencana itu memberi sekolah lebih banyak kebebasan menawarkan mata pelajaran kreatif dan teknis setara GCSE."
+        },
+        {
+          "type": "p",
+          "text": "Powell menyampaikan pengumuman itu dalam program Sunday with Laura Kuenssberg di BBC. Rencana lengkapnya akan dipublikasikan Senin (30/11/2026)."
+        },
+        {
+          "type": "p",
+          "text": "Matematika dan bahasa Inggris tetap wajib, sementara sains mendapat porsi lebih besar dalam struktur baru. Namun sejumlah materi di sains dan geografi akan dikurangi karena dianggap terlalu padat."
+        },
+        {
+          "type": "p",
+          "text": "Siswa diwajibkan mengambil mata pelajaran dari minimal dua dari empat kelompok: humaniora dan ilmu sosial, seni/kreatif, pembelajaran teknis-kejuruan, serta bahasa. Dengan skema itu, siswa jalur kreatif atau teknis tidak harus mengambil sejarah, geografi, atau bahasa asing."
+        },
+        {
+          "type": "p",
+          "text": "Powell menilai kurikulum di era pemerintahan Konservatif terlalu sempit. Ia mengatakan pandangan yang kian sempit tentang apa yang dianggap baik telah meninggalkan terlalu banyak anak."
+        },
+        {
+          "type": "p",
+          "text": "Ia menjanjikan lebih banyak jalur menuju keberhasilan agar remaja bisa menemukan minat dan rasa ingin tahunya. Saat dituduh menurunkan mutu, Powell menjawab ia ingin menjadi “ibu tigar untuk seluruh negeri”, artinya menaikkan standar di lebih banyak mata pelajaran."
+        },
+        {
+          "type": "p",
+          "text": "Menteri itu mengutip sekitar satu juta kaum muda Inggris yang berada dalam kondisi NEET, yaitu tidak bersekolah, tidak bekerja, dan tidak menjalani pelatihan. Ia juga menyebut kesenjangan antara siswa kurang beruntung dan lainnya tidak menyempit."
+        },
+        {
+          "type": "p",
+          "text": "Rencana ini menuai kritik dari mantan menteri Konservatif Chris Philp, yang menyebutnya penurunan mutu. Sebaliknya, serikat guru National Education Union menyambut arah kebijakan itu tetapi memperingatkan sistem sudah berjalan dengan sumber daya yang menipis."
+        },
+        {
+          "type": "p",
+          "text": "Karena pendidikan menjadi urusan otonomi daerah, perubahan ini hanya berlaku di Inggris, bukan Wales, Skotlandia, atau Irlandia Utara."
+        }
+      ]
+    },
+    {
       "id": "post-1795964367702",
       "title": "Referendum Swiss: 54% Setuju Longgarkan Ekspor Senjata, Netralitas Dipertaruhkan",
       "category": "Internasional",
