@@ -1,4 +1,4 @@
-// Membuat halaman artikel statis untuk setiap postingan CMS.
+﻿// Membuat halaman artikel statis untuk setiap postingan CMS.
 // Tujuannya: judul, deskripsi, dan gambar sharing tetap benar saat dibuka
 // oleh Google, WhatsApp, Facebook, dan Telegram (yang tidak menjalankan JS).
 const fs = require('fs');
@@ -27,7 +27,7 @@ const kreditFoto = (a) => a.kreditFoto || 'Dokumentasi Faisal';
 const namaPenulis = (a) => (a.author && a.author.name) || 'Faisal Akbar';
 const peranPenulis = (a) => {
   const peran = (a.author && a.author.role) || 'Penulis Faisal';
-  return /pemilik|pemimpin redaksi|redaktur utama/i.test(peran) ? 'Redaksi Faisal' : peran;
+  return /pemilik|pemimpin/i.test(peran) ? 'Faisal' : peran;
 };
 const jumlahKata = (body) => (body || []).map((b) => b.text || '').join(' ').trim().split(/\s+/).filter(Boolean).length;
 const menitBaca = (body) => Math.max(1, Math.ceil(jumlahKata(body) / 200));
@@ -66,13 +66,10 @@ function artikelStatik(a) {
           <h1>${esc(a.title)}</h1>
           <p class="article-lead">${esc(a.excerpt)}</p>
           <div class="byline">
-            <img src="/assets/img/${esc((a.author && a.author.photo) || 'pemilik-profil-rapi.jpg')}" alt="Foto ${esc(penulis)}" />
-            <div class="byline-penulis"><strong>${esc(penulis)}</strong><span class="meta">${esc(peran)}</span></div>
             <div class="byline-waktu meta">${esc(waktuTerbit(a.published))} · ${menitBaca(a.body)} menit baca</div>
             <div class="share"><span>Bagikan</span><a href="${esc('https://api.whatsapp.com/send?text=' + encodeURIComponent(pesan))}" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp — bagikan artikel lewat WhatsApp">WhatsApp</a><a href="${esc('https://t.me/share/url?url=' + encodeURIComponent(alamat) + '&text=' + encodeURIComponent(a.title))}" target="_blank" rel="noopener noreferrer" aria-label="Telegram — bagikan artikel lewat Telegram">Telegram</a><a href="${esc('mailto:?subject=' + encodeURIComponent(a.title) + '&body=' + encodeURIComponent(alamat))}" aria-label="Email — bagikan lewat email">Email</a><a href="#" data-bagikan="link" aria-label="Link — salin tautan artikel">Link</a></div>
           </div>
           <div class="postingan-info">
-            <span>Penulis: <strong>Redaksi faisal.cms.com</strong></span>
             <span>Dirangkum dari: <strong>${esc(a.sumberRujukan || 'Belum dicantumkan')}</strong></span>
             <span>Diterbitkan: ${esc(waktuTerbit(a.published))} · Diperbarui: ${esc(waktuTerbit(a.updated || a.published))}</span>
           </div>
@@ -80,9 +77,9 @@ function artikelStatik(a) {
         <figure class="article-figure${a.imageFit === 'contain' ? ' foto-penuh' : ''}${a.potret ? ' foto-potret' : ''}"><img src="/${esc(gambar)}" alt="${esc(a.alt || 'Ilustrasi: ' + a.title)}" /><figcaption>Foto: ${esc(kreditFoto(a))}.</figcaption></figure>
         <div class="article-body" style="margin-top:28px">${isiArtikel(a)}</div>
         <div class="tags"><span class="tag">#${esc(a.category)}</span><span class="tag">#Faisal</span></div>
-        <div class="author-bio"><img src="/assets/img/${esc((a.author && a.author.photo) || 'pemilik-profil-rapi.jpg')}" alt="Foto ${esc(penulis)}" /><div><h3>${esc(penulis)}</h3><div class="meta">${esc(peran)}</div><p class="meta">Anggota redaksi Faisal yang menulis dan menyunting berita untuk portal ini.</p></div></div>
+        </div>
         <section class="comments"><h3 class="komentar-judul">Komentar</h3>
-          <p class="meta">Komentar tampil untuk semua pembaca dan dapat dimoderasi redaksi.</p>
+          <p class="meta">Komentar tampil untuk semua pembaca dan dapat dimoderasi admin.</p>
           <div class="comment-form">
             <label class="sr-only" for="nama-komentar">Nama</label>
             <input id="nama-komentar" type="text" placeholder="Nama Anda" maxlength="40" autocomplete="name" />
@@ -100,7 +97,7 @@ function artikelStatik(a) {
 function halamanArtikel(a) {
   const alamat = urlArtikel(a.id);
   const judul = `${a.title} — Faisal`;
-  const deskripsi = a.excerpt || 'Berita dari redaksi Faisal.';
+  const deskripsi = a.excerpt || 'Berita dari Faisal.';
   const gambar = `${ASAL}/${gambarArtikel(a)}`;
   const ld = JSON.stringify({
     '@context': 'https://schema.org',
@@ -132,7 +129,7 @@ function halamanArtikel(a) {
   return template
     .replace('<meta charset="utf-8" />', '<meta charset="utf-8" />\n  <base href="/" />')
     .replace('<title>Artikel — Faisal</title>', `<title>${esc(judul)}</title>`)
-    .replace('<meta name="description" content="Baca artikel pilihan redaksi Faisal." />', meta)
+    .replace('<meta name="description" content="Baca artikel pilihan Faisal." />', meta)
     .replace('<div id="article-root"></div>', `<div id="article-root">${artikelStatik(a)}</div>`);
 }
 
@@ -170,3 +167,9 @@ for (const a of posts) {
 }
 perbaruiSitemap();
 console.log(`${posts.length} halaman artikel statis dibuat.`);
+
+
+
+
+
+

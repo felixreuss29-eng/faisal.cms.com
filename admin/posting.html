@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="id">
 <head>
   <meta charset="utf-8" />
@@ -171,7 +171,7 @@
           alt: el('post-alt').value.trim() || judul,
           sumberRujukan: el('post-sumber').value.trim(),
           kreditFoto: el('post-kredit').value.trim() || 'Dokumentasi Faisal',
-          author: { name: 'Faisal Akbar', role: 'Pemilik & Pemimpin Redaksi', photo: 'pemilik-profil-rapi.jpg' },
+          author: { name: 'Faisal Akbar', role: 'Pemilik', photo: 'pemilik-profil-rapi.jpg' },
           published: new Date().toISOString(),
           updated: new Date().toISOString(),
           body: el('post-isi').value.trim().split(/\n+/).filter(Boolean).map((p) => ({ type: 'p', text: p.trim() }))
@@ -293,3 +293,4 @@
   </script>
 </body>
 </html>
+

@@ -1,6 +1,65 @@
 {
   "posts": [
     {
+      "id": "post-1796127632000",
+      "title": "Polisi Prancis Tangkap Enam Remaja Terkait Dugaan Rencana Penculikan Mbappe",
+      "category": "Internasional",
+      "excerpt": "Polisi Prancis menahan enam remaja berusia 15-18 tahun yang diduga terkait jaringan kriminal yang merencanakan penculikan Kylian Mbappe. Penyelidikan berawal dari percobaan pembobolan di Neuilly-sur-Seine.",
+      "image": "upload/post-1796127632000.jpg",
+      "alt": "Kylian Mbappe saat tampil bersama timnas Prancis.",
+      "sumberRujukan": "ANTARA News (merangkum Le Parisien) - https://www.antaranews.com/berita/5905383/prancis-tangkap-6-remaja-terkait-dugaan-rencana-penculikan-mbappe",
+      "kreditFoto": "ANTARA/Anadolu (via ANTARA News)",
+      "author": {
+        "name": "Faisal Akbar",
+        "role": "Pemilik",
+        "photo": "pemilik-profil-rapi.jpg"
+      },
+      "published": "2026-12-07T16:40:32.000Z",
+      "updated": "2026-12-07T16:40:32.000Z",
+      "body": [
+        {
+          "type": "p",
+          "text": "PARIS - Polisi Prancis menangkap enam remaja berusia 15 hingga 18 tahun karena diduga memiliki kaitan dengan jaringan kriminal yang merencanakan penculikan bintang Real Madrid, Kylian Mbappe. Informasi itu dilaporkan harian Le Parisien pada Senin (7/12/2026), sebagaimana dirangkum ANTARA."
+        },
+        {
+          "type": "h2",
+          "text": "Penangkapan di sekitar Paris"
+        },
+        {
+          "type": "p",
+          "text": "Para tersangka ditahan pada 30 November di Chelles, Andresy, dan Sartrouville, dekat Paris. Mereka diduga terlibat dalam tiga percobaan pembobolan rumah."
+        },
+        {
+          "type": "p",
+          "text": "Penyidik menduga kelompok itu mengoordinasikan kegiatan melalui aplikasi Snapchat dan mengikuti instruksi seorang pemuda berusia 18 tahun yang diidentifikasi sebagai Clement L. Pemuda tersebut disebut mengendalikan operasi dari dalam sel penjara."
+        },
+        {
+          "type": "h2",
+          "text": "Awal penyelidikan"
+        },
+        {
+          "type": "p",
+          "text": "Penyelidikan bermula pada 25 April, ketika tiga tersangka memasuki kompleks hunian mewah di Neuilly-sur-Seine, sebelah barat Paris. Mereka diduga hendak membobol apartemen milik seorang pembuat jam. Salah satu dari mereka membawa kotak kardus, tetapi seorang tetangga mencurigai aktivitas itu sehingga mereka melarikan diri dan meninggalkan kotak tersebut."
+        },
+        {
+          "type": "p",
+          "text": "Menurut Le Parisien, penyidik menemukan daftar berisi 26 alamat calon target. Selain Mbappe, daftar itu mencakup seorang pembuat jam, pemilik toko perhiasan, seorang rapper, serta sejumlah orang kaya lainnya."
+        },
+        {
+          "type": "h2",
+          "text": "Proses hukum"
+        },
+        {
+          "type": "p",
+          "text": "Clement L., yang dipenjara terkait kasus mucikari, ditetapkan sebagai tersangka pada Agustus dalam penyelidikan dugaan keterlibatan aktivitas kriminal tersebut. Lima dari enam tersangka yang ditangkap pada November telah dihadapkan kepada hakim penyidik di Nanterre. Sementara itu, tersangka termuda berusia 15 tahun dibebaskan dan diperkirakan akan dipanggil untuk pemeriksaan lanjutan."
+        },
+        {
+          "type": "p",
+          "text": "Mbappe, 27 tahun, memperkuat Real Madrid sejak 2024. Ia merupakan juara Piala Dunia 2018 dan pencetak gol terbanyak sepanjang sejarah Piala Dunia dengan 22 gol. Pada musim ini, ia mencatat 20 gol dari 21 pertandingan bersama Real Madrid."
+        }
+      ]
+    },
+    {
       "id": "post-1796019200000",
       "title": "Pemerintah Tetapkan 18 Hari Libur Nasional dan 8 Cuti Bersama pada 2027",
       "category": "Nasional",
@@ -11,7 +70,7 @@
       "kreditFoto": "Claudio Elias / Wikimedia Commons (Public domain) — https://commons.wikimedia.org/wiki/File:WallCalendar.jpg",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "published": "2026-11-30T06:13:20.000Z",
@@ -55,7 +114,7 @@
         },
         {
           "type": "p",
-          "text": "Redaksi menyarankan pembaca memastikan kembali jadwal melalui SKB resmi dan kebijakan tempat kerja masing-masing sebelum merencanakan perjalanan atau kegiatan keluarga."
+          "text": "Kami menyarankan pembaca memastikan kembali jadwal melalui SKB resmi dan kebijakan tempat kerja masing-masing sebelum merencanakan perjalanan atau kegiatan keluarga."
         }
       ]
     },
@@ -70,7 +129,7 @@
       "kreditFoto": "Thomas Bungalawan / Wikimedia Commons (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:Indonesia_Women's_NT_Training_(Group_Photographs).png (dikompres ke JPG)",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "published": "2026-11-30T06:13:40.000Z",
@@ -129,7 +188,7 @@
       "kreditFoto": "European Commission — Aurore Martignoni / Wikimedia Commons (CC BY 4.0) — https://commons.wikimedia.org/wiki/File:Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-380830.jpg",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "published": "2026-11-30T06:14:00.000Z",
@@ -177,7 +236,7 @@
         },
         {
           "type": "p",
-          "text": "Catatan redaksi: seluruh tuduhan dalam artikel ini berasal dari dokumen gugatan dan pernyataan kedua perusahaan. Belum ada putusan pengadilan yang menetapkan kebenaran masing-masing klaim."
+          "text": "Catatan: seluruh tuduhan dalam artikel ini berasal dari dokumen gugatan dan pernyataan kedua perusahaan. Belum ada putusan pengadilan yang menetapkan kebenaran masing-masing klaim."
         }
       ]
     },
@@ -192,7 +251,7 @@
       "kreditFoto": "Rutger van der Maar / Wikimedia Commons (CC BY 4.0) — https://commons.wikimedia.org/wiki/File:Ieper_-_Ypres_War_Victims_Monument.jpg",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "published": "2026-11-30T06:14:20.000Z",
@@ -255,7 +314,7 @@
       "kreditFoto": "Fitrah 9131 / Wikimedia Commons (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:The_atmosphere_of_a_junior_high_school_classroom_in_Indonesia.jpg",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "published": "2026-11-30T06:14:40.000Z",
@@ -314,7 +373,7 @@
       "kreditFoto": "Harrison Keely / Wikimedia Commons (CC BY 4.0)",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "published": "2026-11-29T14:59:40.389Z",
@@ -369,7 +428,7 @@
       "kreditFoto": "Conceptuel / Wikimedia Commons (CC0)",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "published": "2026-11-29T14:59:30.042Z",
@@ -424,7 +483,7 @@
       "kreditFoto": "Syced / Wikimedia Commons (CC0)",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "published": "2026-11-29T14:59:08.230Z",
@@ -479,7 +538,7 @@
       "kreditFoto": "Ruaraidh Gillies / Wikimedia Commons (CC BY-SA 2.0)",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "published": "2026-11-29T14:58:45.233Z",
@@ -530,7 +589,7 @@
       "kreditFoto": "SATELITBM / Wikimedia Commons (CC BY-SA 4.0)",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "published": "2026-11-29T14:58:13.556Z",
@@ -581,7 +640,7 @@
       "kreditFoto": "Mertbiol / Wikimedia Commons (CC0) — https://commons.wikimedia.org/wiki/File:First-floor_classroom,_Prior%27s_Field_School,_Surrey_-_September_2025.jpg",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "published": "2026-11-29T10:28:33.329Z",
@@ -653,7 +712,7 @@
         },
         {
           "type": "h2",
-          "text": "Catatan redaksi"
+          "text": "Catatan"
         },
         {
           "type": "p",
@@ -672,7 +731,7 @@
       "kreditFoto": "Stacey MacNaught / www.staceymacnaught.co.uk (CC BY 2.0)",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "published": "2026-11-28T18:54:45.863Z",
@@ -736,7 +795,7 @@
         },
         {
           "type": "p",
-          "text": "Absennya striker utama Brentford, Igor Thiago, akibat skorsing tidak menghalangi tamu. Wilson yang menggantikannya mencetak dua gol. Redaksi akan mengikuti perkembangan klasemen dan laga berikutnya melalui sumber yang dapat diverifikasi."
+          "text": "Absennya striker utama Brentford, Igor Thiago, akibat skorsing tidak menghalangi tamu. Wilson yang menggantikannya mencetak dua gol. Faisal akan mengikuti perkembangan klasemen dan laga berikutnya melalui sumber yang dapat diverifikasi."
         }
       ]
     },
@@ -752,7 +811,7 @@
       "kreditFoto": "Keluarga besar SMAN 7 Kota Malang",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "published": "2026-11-28T09:04:55.221Z",
@@ -823,7 +882,7 @@
       "kreditFoto": "Dokumentasi Faisal",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "published": "2026-11-27T19:41:39.591Z",
@@ -874,7 +933,7 @@
       "kreditFoto": "Ilustrasi",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "published": "2026-11-27T18:18:13.270Z",
@@ -925,7 +984,7 @@
       "kreditFoto": "Foto ilustrasi",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "published": "2026-11-27T15:18:51.161Z",
@@ -972,7 +1031,7 @@
       "kreditFoto": "Salman Haris",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "published": "2026-11-27T06:28:32.575Z",
@@ -1031,7 +1090,7 @@
       "kreditFoto": "Dokumentasi Faisal",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "published": "2026-11-26T13:57:48.579Z",
@@ -1099,7 +1158,7 @@
         },
         {
           "type": "p",
-          "text": "Pergerakan rupiah dipengaruhi banyak faktor yang dapat berubah cepat. Redaksi akan memperbarui berita ini jika ada perkembangan."
+          "text": "Pergerakan rupiah dipengaruhi banyak faktor yang dapat berubah cepat. Kami akan memperbarui berita ini jika ada perkembangan."
         }
       ]
     },
@@ -1114,7 +1173,7 @@
       "kreditFoto": "Koran Jakarta",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "published": "2026-11-26T12:51:42.995Z",
@@ -1178,7 +1237,7 @@
         },
         {
           "type": "p",
-          "text": "Redaksi akan memperbarui artikel ini apabila ada perkembangan resmi."
+          "text": "Kami akan memperbarui artikel ini apabila ada perkembangan resmi."
         }
       ]
     },
@@ -1193,7 +1252,7 @@
       "kreditFoto": "Real Madrid",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "published": "2026-11-26T09:01:12.883Z",
@@ -1244,7 +1303,7 @@
       "kreditFoto": "Raiza Azkaril / Pexels",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "published": "2026-11-26T07:21:37.529Z",
@@ -1303,7 +1362,7 @@
       "kreditFoto": "TIME timemagazine",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "published": "2026-11-26T06:49:34.438Z",
@@ -1367,7 +1426,7 @@
         },
         {
           "type": "p",
-          "text": "Jepang telah menyampaikan keberatan kepada AS atas rencana tarif baru terhadap Jepang dan 13 negara lain, kata juru bicara pemerintah Jepang pada Kamis. Di dalam negeri, tekanan juga terlihat di pasar keuangan: rupiah dibuka melemah 6 poin ke level Rp18.338 per dolar AS pada Kamis (26/11/2026), berdasarkan data Bloomberg. Redaksi tidak menyimpulkan bahwa pelemahan itu disebabkan oleh usulan tarif ini."
+          "text": "Jepang telah menyampaikan keberatan kepada AS atas rencana tarif baru terhadap Jepang dan 13 negara lain, kata juru bicara pemerintah Jepang pada Kamis. Di dalam negeri, tekanan juga terlihat di pasar keuangan: rupiah dibuka melemah 6 poin ke level Rp18.338 per dolar AS pada Kamis (26/11/2026), berdasarkan data Bloomberg. Kami tidak menyimpulkan bahwa pelemahan itu disebabkan oleh usulan tarif ini."
         },
         {
           "type": "h2",
@@ -1379,7 +1438,7 @@
         },
         {
           "type": "p",
-          "text": "Redaksi akan memperbarui artikel ini apabila ada pengumuman tertulis dari USTR, tanggapan diplomatik, atau perubahan data yang dapat diverifikasi."
+          "text": "Kami akan memperbarui artikel ini apabila ada pengumuman tertulis dari USTR, tanggapan diplomatik, atau perubahan data yang dapat diverifikasi."
         }
       ]
     },
@@ -1392,7 +1451,7 @@
       "alt": "Andi Amran Sulaiman dan Sugiono, dua calon wakil presiden yang diajukan Presiden Prabowo.",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "sumberRujukan": "detikNews, detikX, dan detikFoto (26 November 2026) — https://news.detik.com/berita/d-8771708/mpr-akan-umumkan-hasil-tes-kesehatan-2-cawapres-di-rapat-pleno-1-desember",
@@ -1458,7 +1517,7 @@
         },
         {
           "type": "p",
-          "text": "Hingga kini belum ada Wakil Presiden pengganti yang ditetapkan. Redaksi akan memperbarui artikel ini apabila MPR mengumumkan hasil rapat pleno 1 Desember, sidang paripurna 11 Desember, atau perkembangan resmi lainnya."
+          "text": "Hingga kini belum ada Wakil Presiden pengganti yang ditetapkan. Kami akan memperbarui artikel ini apabila MPR mengumumkan hasil rapat pleno 1 Desember, sidang paripurna 11 Desember, atau perkembangan resmi lainnya."
         }
       ]
     },
@@ -1471,7 +1530,7 @@
       "alt": "Ilustrasi kerja sama Indonesia dan Korea Selatan dalam pengembangan kecerdasan buatan atau Artificial Intelligence (AI).",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "sumberRujukan": "TVRI News dan The Jakarta Post",
@@ -1517,7 +1576,7 @@
         },
         {
           "type": "p",
-          "text": "Kolaborasi seperti ini berperan penting dalam menghadapi perubahan teknologi global. Redaksi akan terus mengikuti perkembangan kerja sama tersebut dan menyampaikan informasi yang dapat diverifikasi kepada pembaca."
+          "text": "Kolaborasi seperti ini berperan penting dalam menghadapi perubahan teknologi global. Faisal akan terus mengikuti perkembangan kerja sama tersebut dan menyampaikan informasi yang dapat diverifikasi kepada pembaca."
         }
       ]
     },
@@ -1530,7 +1589,7 @@
       "alt": "Cristiano Ronaldo, kapten Al Nassr, merayakan gol ke gawang Al Sadd di Al-Awwal Park, Riyadh.",
       "author": {
         "name": "Faisal Akbar",
-        "role": "Pemilik & Pemimpin Redaksi",
+        "role": "Pemilik",
         "photo": "pemilik-profil-rapi.jpg"
       },
       "sumberRujukan": "CNN Indonesia dan JawaPos",
@@ -1576,7 +1635,7 @@
         },
         {
           "type": "p",
-          "text": "Fase liga masih menyisakan sejumlah pertandingan, sehingga posisi tiap tim dapat berubah. Laga tunda melawan Al Wasl juga berpotensi memengaruhi peringkat akhir. Redaksi akan mengikuti perkembangan kompetisi ini melalui sumber yang dapat diverifikasi."
+          "text": "Fase liga masih menyisakan sejumlah pertandingan, sehingga posisi tiap tim dapat berubah. Laga tunda melawan Al Wasl juga berpotensi memengaruhi peringkat akhir. Faisal akan mengikuti perkembangan kompetisi ini melalui sumber yang dapat diverifikasi."
         }
       ]
     }

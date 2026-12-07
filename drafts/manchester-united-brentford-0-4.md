@@ -1,4 +1,4 @@
-# Draf artikel — Manchester United vs Brentford (belum dipublikasikan)
+﻿# Draf artikel — Manchester United vs Brentford (belum dipublikasikan)
 
 Status: **sudah dipublikasikan** sebagai revisi dari artikel dengan ID `post-1795892082325`. ID dan URL lama dipertahankan, menggantikan versi berjudul “Manchester United Kalah 0-4 dari Brentford di Old Trafford, Keterpurukan Pochettino Berlanjut”.
 
@@ -23,7 +23,7 @@ Brentford mengalahkan Manchester United 0-4 di Old Trafford, Sabtu (28/11/2026).
 
 ## Isi artikel
 
-**Penulis:** Redaksi faisal.cms.com  
+**Penulis:** faisal.cms.com  
 **Dirangkum dari:** Al Jazeera; detikSport  
 **Diterbitkan:** 29 November 2026 pukul 01.54 WIB (dipertahankan dari versi awal)  
 **Diperbarui:** 29 November 2026 pukul 02.08 WIB
@@ -56,7 +56,7 @@ Kemenangan ini menjadi kemenangan liga pertama Brentford di Old Trafford dalam 8
 
 United untuk pertama kalinya dalam 65 tahun kebobolan empat gol dalam tiga laga liga beruntun. Supporter juga menggelar aksi protes terhadap kepemilikan klub di dalam dan luar stadion sebelum serta saat pertandingan berlangsung.
 
-Absennya striker utama Brentford, Igor Thiago, akibat skorsing tidak menghalangi tamu. Wilson yang menggantikannya mencetak dua gol. Redaksi akan mengikuti perkembangan klasemen dan laga berikutnya melalui sumber yang dapat diverifikasi.
+Absennya striker utama Brentford, Igor Thiago, akibat skorsing tidak menghalangi tamu. Wilson yang menggantikannya mencetak dua gol. Faisal akan mengikuti perkembangan klasemen dan laga berikutnya melalui sumber yang dapat diverifikasi.
 
 ## Foto yang disarankan
 
@@ -94,7 +94,7 @@ Foto pertandingan dari Getty/PA berhak cipta, jadi saya tidak memakainya. Saya m
   "kreditFoto": "Stacey MacNaught / www.staceymacnaught.co.uk (CC BY 2.0)",
   "author": {
     "name": "Faisal Akbar",
-    "role": "Pemilik & Pemimpin Redaksi",
+    "role": "Pemilik",
     "photo": "pemilik-profil-rapi.jpg"
   },
   "published": "2026-11-28T18:54:45.863Z",
@@ -114,7 +114,9 @@ Foto pertandingan dari Getty/PA berhak cipta, jadi saya tidak memakainya. Saya m
     { "type": "p", "text": "Kemenangan ini menjadi kemenangan liga pertama Brentford di Old Trafford dalam 89 tahun. Mereka sebelumnya menang di stadion itu pada Februari 1937." },
     { "type": "h2", "text": "Rekor yang memburuk" },
     { "type": "p", "text": "United untuk pertama kalinya dalam 65 tahun kebobolan empat gol dalam tiga laga liga beruntun. Supporter juga menggelar aksi protes terhadap kepemilikan klub di dalam dan luar stadion sebelum serta saat pertandingan berlangsung." },
-    { "type": "p", "text": "Absennya striker utama Brentford, Igor Thiago, akibat skorsing tidak menghalangi tamu. Wilson yang menggantikannya mencetak dua gol. Redaksi akan mengikuti perkembangan klasemen dan laga berikutnya melalui sumber yang dapat diverifikasi." }
+    { "type": "p", "text": "Absennya striker utama Brentford, Igor Thiago, akibat skorsing tidak menghalangi tamu. Wilson yang menggantikannya mencetak dua gol. Faisal akan mengikuti perkembangan klasemen dan laga berikutnya melalui sumber yang dapat diverifikasi." }
   ]
 }
 ```
+
+

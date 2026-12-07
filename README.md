@@ -1,4 +1,4 @@
-# Faisal — Portal Berita & CMS
+﻿# Faisal — Portal Berita & CMS
 
 Versi web nyata dari desain `Faisal_Portal_Design.figcraft`. Statis, tanpa build step, siap diunggah ke GitHub Pages.
 
@@ -6,15 +6,15 @@ Versi web nyata dari desain `Faisal_Portal_Design.figcraft`. Statis, tanpa build
 
 ```
 index.html              Beranda (desktop/tablet/mobile, light & dark)
-berita.html             Seluruh berita redaksi + filter kategori
+berita.html             Seluruh berita admin + filter kategori
 artikel.html            Halaman artikel + estimasi baca otomatis (juga jadi dasar halaman statis)
 artikel/<id>/index.html Halaman artikel hasil generate saat deploy, lengkap dengan meta sharing
 scripts/generate-article-pages.js  Generator halaman artikel statis + sitemap
 kategori.html           Halaman kategori/daftar berita
 pencarian.html          Hasil pencarian (termasuk empty state)
 donasi.html             Dukungan sukarela untuk pemilik via DANA
-tentang.html            Tentang Faisal, prinsip redaksi, pemilik & kontak
-statis.html             Pedoman Media Siber, redaksi, hak jawab, privasi, cookie & peta situs
+tentang.html            Tentang Faisal, prinsip penulisan, pemilik & kontak
+statis.html             Pedoman Media Siber, admin, hak jawab, privasi, cookie & peta situs
 404.html                Halaman tidak ditemukan
 admin/
   login.html            Masuk
@@ -71,7 +71,7 @@ Jika ingin deploy manual tanpa Actions: **Settings → Pages → Deploy from a b
 
 ## Pembaruan berita
 
-Website ini **tidak lagi mengambil berita dari RSS pihak ketiga**, termasuk ANTARA News. Seluruh berita ditulis dan diterbitkan oleh redaksi Faisal.
+Website ini **tidak lagi mengambil berita dari RSS pihak ketiga**, termasuk ANTARA News. Seluruh berita ditulis dan diterbitkan oleh Faisal Akbar.
 
 Cara menambah berita:
 
@@ -121,7 +121,7 @@ Komentar dan angka kunjungan baru sama di semua perangkat setelah Supabase dihub
    ```
 
    **Jangan** memasukkan `service_role` / `secret key` ke repo; kunci itu hanya untuk server. `Publishable key` memang boleh dipublikasikan dan akan dipakai browser sebagai `apikey`. Kunci `anon` lama (diawali `eyJ`) juga masih berfungsi sampai awal 2027.
-5. Commit dan push. Setelah deploy, buka `admin/login.html`, masukkan email + kata sandi Supabase pemilik, lalu **Masuk ke ruang redaksi**. CMS memakai kata sandi saja; tidak ada kode 6 digit atau aplikasi autentikator. Buka dasbor admin → **Moderasi komentar** untuk menghapus komentar. Angka di dasbor dan "Dilihat N kali" langsung memakai data Supabase. Sesi dicek ulang ke Supabase setiap kali membuka halaman admin; centang **Ingat sesi** menyimpannya di perangkat itu; tanpa centangan, sesi berhenti saat browser ditutup.
+5. Commit dan push. Setelah deploy, buka `admin/login.html`, masukkan email + kata sandi Supabase pemilik, lalu **Masuk ke admin**. CMS memakai kata sandi saja; tidak ada kode 6 digit atau aplikasi autentikator. Buka dasbor admin → **Moderasi komentar** untuk menghapus komentar. Angka di dasbor dan "Dilihat N kali" langsung memakai data Supabase. Sesi dicek ulang ke Supabase setiap kali membuka halaman admin; centang **Ingat sesi** menyimpannya di perangkat itu; tanpa centangan, sesi berhenti saat browser ditutup.
 
 Sebelum langkah 4 selesai, halaman publik tetap berfungsi dengan catatan "Supabase belum terhubung": komentar dan kunjungan tersimpan lokal di browser masing-masing. **Halaman admin tidak bisa dimasuki siapa pun** sampai konfigurasi dan user pemilik tersedia.
 
@@ -152,16 +152,16 @@ Untuk mengaktifkan unggahan CMS tanpa PAT di browser:
 - Responsif 1440 / 768 / 390: hamburger, grid satu kolom di mobile, area sentuh minimal 44px, fokus keyboard terlihat.
 - State UI: skeleton tidak dipakai karena konten langsung tersedia; empty state (pencarian), error (email/kata sandi), sukses (reset sandi), toast, cookie banner, pop-up izin push, validasi form.
 - Status admin tidak hanya warna: setiap badge punya teks (Draf, Review, Revisi/Ditolak, Disetujui, Terbit) dan ikon titik. Sidebar CMS bisa diciutkan; filter status di daftar artikel berfungsi.
-- Halaman `statis.html` berisi Pedoman Media Siber, identitas redaksi, hak jawab, kebijakan privasi, karir, iklan, cookie, dan peta situs.
+- Halaman `statis.html` berisi Pedoman Media Siber, identitas situs, hak jawab, kebijakan privasi, karir, iklan, cookie, dan peta situs.
 - Komentar artikel tampil untuk semua pengunjung lewat Supabase (`faisal_komentar`), lengkap dengan nama, waktu WIB, dan tombol hapus untuk pemilik yang sudah masuk dengan akun Supabase. Jika Supabase belum terhubung, komentar jatuh ke penyimpanan lokal (`faisal-komentar-<id>`) dan diberi catatan demikian; tombol bagikan WhatsApp, Telegram, email, dan salin tautan tetap berfungsi nyata (WhatsApp memakai `api.whatsapp.com` tanpa nomor pribadi).
 - Statistik kunjungan: satu pengunjung dihitung sekali per hari per halaman (`faisal_statistik`, pengenal acak di browser). Dasbor menampilkan pengunjung hari ini, total pengunjung unik, jumlah tampilan artikel, kunjungan terbaru, jumlah pengikut, dan panel moderasi; kartu berita serta halaman artikel menampilkan "Dilihat N kali".
-- Pengikut penulis: tombol "Ikuti" hanya tampil di halaman profil lengkap (`tentang.html`) dan tersinkron lewat Supabase (`faisal_pengikut`); jumlah pengikut tampil di profil dan dasbor, tanpa daftar identitas pembaca. Peran "Pemilik & Pemimpin Redaksi" juga hanya tercantum di profil lengkap.
+- Pengikut penulis: tombol "Ikuti" hanya tampil di halaman profil lengkap (`tentang.html`) dan tersinkron lewat Supabase (`faisal_pengikut`); jumlah pengikut tampil di profil dan dasbor, tanpa daftar identitas pembaca. Peran "Pemilik" juga hanya tercantum di profil lengkap.
 - Notifikasi berita: Web Push lewat `sw.js` + Edge Function `kirim-notifikasi-`, dikirim otomatis setelah berita diterbitkan dari CMS. Bisa dimatikan dari footer.
 - Gambar lokal bertema berita, tidak lagi placeholder gunung. Semua kartu memakai foto lokal milik website; tidak ada placeholder khusus berita pihak ketiga. Foto artikel yang besar dikompres ke WebP (kualitas 82, dimensi tetap) agar lebih ringan di HP; referensi di `posts.json` ikut diperbarui.
-- Seluruh berita: tulisan redaksi di `assets/js/data.js` dan unggahan CMS di `assets/js/posts.json` → beranda/`berita.html`/kategori/pencarian/News Ticker. Tidak ada `news.json` dan tidak ada konten RSS pihak ketiga.
+- Seluruh berita: tulisan admin di `assets/js/data.js` dan unggahan CMS di `assets/js/posts.json` → beranda/`berita.html`/kategori/pencarian/News Ticker. Tidak ada `news.json` dan tidak ada konten RSS pihak ketiga.
 - Unggah postingan dari CMS: form admin → GitHub Contents API → `posts.json` + foto → tampil di beranda, `berita.html`, pencarian, dan halaman artikel.
 - Media sosial hanya Instagram `@faisalakbar0423`; Facebook, X/Twitter, dan YouTube dihapus karena belum tersedia.
-- Halaman `tentang.html` berisi misi, prinsip redaksi, tim, pemilik, dan kontak.
+- Halaman `tentang.html` berisi misi, prinsip penulisan, tim, pemilik, dan kontak.
 - Foto profil pemilik dipakai di sidebar CMS, halaman masuk, dan halaman tentang kami.
 - Audit Lighthouse otomatis: skor 100/100 untuk aksesibilitas, best practices, dan SEO pada halaman utama, artikel, kategori, serta dasbor (light dan dark).
 - Dukungan sukarela: halaman `donasi.html` menampilkan nomor DANA `0895323964130` a/n Faisal Akbar tanpa paket, nominal tetap, formulir, bukti wajib, status, atau riwayat. Email pemilik `felixreuss29@gmail.com` hanya sebagai kontak opsional. Semua artikel terbuka gratis tanpa kode akses.
@@ -183,10 +183,12 @@ Untuk mengaktifkan unggahan CMS tanpa PAT di browser:
 
 ## Lisensi
 
-Lihat `HAK-CIPTA.md`. Repo ini memakai **All Rights Reserved** (tanpa file `LICENSE`). Seluruh berita ditulis dan diterbitkan oleh redaksi Faisal; foto dari pihak ketiga tetap dikreditkan sesuai sumbernya. Tidak ada konten RSS pihak ketiga yang disalin ke website.
+Lihat `HAK-CIPTA.md`. Repo ini memakai **All Rights Reserved** (tanpa file `LICENSE`). Seluruh berita ditulis dan diterbitkan oleh Faisal Akbar; foto dari pihak ketiga tetap dikreditkan sesuai sumbernya. Tidak ada konten RSS pihak ketiga yang disalin ke website.
 
 ## Catatan
 
 Email pemilik yang dipakai untuk akun admin dan kontak opsional dukungan: `felixreuss29@gmail.com`. Dukungan sukarela: DANA `0895323964130` a/n Faisal Akbar (nomor akun penerima, bukan kontak pribadi). Instagram: `@faisalakbar0423`. TikTok: `@wangtaouzi0411` (nama tampil `felix reuss`). Nama yang ditampilkan di profil admin: Faisal Akbar.
 
 Karena situs ini statis di GitHub Pages, tidak ada pembayaran yang diproses otomatis oleh website, dan tidak ada data donasi yang disimpan. Faisal belum terdaftar sebagai perusahaan pers di Dewan Pers dan tidak menyatakan diri sebagai badan hukum; lihat `disclaimer.html`.
+
+

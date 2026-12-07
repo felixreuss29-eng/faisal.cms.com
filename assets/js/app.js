@@ -1,4 +1,4 @@
-/* ============================================================
+﻿/* ============================================================
    Faisal — perilaku web statis (GitHub Pages ready)
    ============================================================ */
 
@@ -56,7 +56,6 @@ function infoPostinganHTML(a, ringkas = false) {
   const terbit = formatWaktuTerbit(a.published);
   const diperbarui = formatWaktuTerbit(a.updated || a.published);
   return `<div class="postingan-info${ringkas ? ' ringkas' : ''}">
-    <span>Penulis: <strong>Redaksi faisal.cms.com</strong></span>
     <span>Dirangkum dari: <strong>${esc(sumberPostingan(a))}</strong></span>
     <span>Diterbitkan: ${esc(terbit)} · Diperbarui: ${esc(diperbarui)}</span>
   </div>`;
@@ -147,8 +146,8 @@ function tulisIkuti(daftar) {
 }
 function peranPenulis(a) {
   const peran = (a && a.author && a.author.role) || 'Penulis Faisal';
-  // Di halaman publik, peran pemilik/pemimpin redaksi hanya muncul di profil lengkap.
-  return /pemilik|pemimpin redaksi|redaktur utama/i.test(peran) ? 'Redaksi Faisal' : peran;
+  // Di halaman publik, peran pemilik/pemimpin admin hanya muncul di profil lengkap.
+  return /pemilik|pemimpin admin|redaktur utama/i.test(peran) ? 'Faisal' : peran;
 }
 function namaPenulis(a) {
   return (a && a.author && a.author.name) || 'Faisal Akbar';
@@ -324,7 +323,7 @@ function renderHeader(active = 'Beranda') {
       <div class="wrap">
         <span data-clock></span>
         <div class="utility-links">
-          <a href="tentang">Tentang Kami</a><a href="statis">Pedoman Media Siber</a><a href="statis">Redaksi</a>
+          <a href="tentang">Tentang Kami</a><a href="statis">Pedoman Media Siber</a><a href="statis">Faisal</a>
           <a href="statis">Karir</a><a href="statis">Iklan</a>
         </div>
       </div>
@@ -458,7 +457,7 @@ function renderFooter() {
   const host = document.querySelector('[data-site-footer]');
   if (!host) return;
   const cols = [
-    ['Perusahaan', ['Tentang Kami', 'Redaksi', 'Karir', 'Iklan']],
+    ['Perusahaan', ['Tentang Kami', 'Faisal', 'Karir', 'Iklan']],
     ['Layanan', ['Berita Terkini', 'Akun Pembaca', 'Dukungan', 'Arsip Berita']],
     ['Hukum', ['Syarat Penggunaan', 'Kebijakan Privasi', 'Koreksi & Hak Jawab', 'Pedoman Media Siber']],
     ['Ikuti Kami', ['Instagram @faisalakbar0423']]
@@ -485,14 +484,14 @@ function renderFooter() {
           ${cols.map(([t, links]) => `<div><h3>${t}</h3><ul>${links.map((l) => `<li><a href="${hrefFooter(l)}" ${eksternal(l) ? 'target="_blank" rel="noopener noreferrer"' : ''}>${l}</a></li>`).join('')}</ul></div>`).join('')}
         </div>
         <div class="footer-bottom">
-          <span>© 2026 Faisal. Redaksi: Faisal Akbar. Seluruh hak dilindungi.</span>
-          <span>Seluruh berita ditulis dan diterbitkan oleh redaksi Faisal.</span>
+          <span>© 2026 Faisal. Faisal Akbar. Seluruh hak dilindungi.</span>
+          <span>Seluruh berita ditulis dan diterbitkan oleh Faisal.</span>
         </div>
       </div>
     </footer>`;
 }
 
-/* ---------- Konten redaksi: seluruhnya berasal dari unggahan CMS pemilik ---------- */
+/* ---------- Konten admin: seluruhnya berasal dari unggahan CMS pemilik ---------- */
 let POSTINGAN = [];
 
 /* Tidak ada berita contoh, RSS, atau konten pihak ketiga. Satu-satunya
@@ -565,9 +564,9 @@ function renderBeritaPage() {
       <button class="chip active" type="button" data-berita-filter="Semua">Semua</button>
       ${kategori.map((k) => `<button class="chip" type="button" data-berita-filter="${esc(k)}">${esc(k)}</button>`).join('')}
     </div>
-    <p class="result-meta">Menampilkan seluruh berita yang diterbitkan redaksi Faisal.</p>
+    <p class="result-meta">Menampilkan seluruh berita yang diterbitkan Faisal.</p>
     <div class="grid-3" id="grid-berita">${semua.map(kartuTerkiniHTML).join('')}</div>
-    <p class="meta" style="margin-top:20px">Seluruh berita di situs ini ditulis dan diterbitkan oleh redaksi Faisal. Rujukan sumber dicantumkan pada artikel bila berasal dari bahan bacaan lain.</p>`;
+    <p class="meta" style="margin-top:20px">Seluruh berita di situs ini ditulis dan diterbitkan oleh Faisal. Rujukan sumber dicantumkan pada artikel bila berasal dari bahan bacaan lain.</p>`;
   updateDynamicTime();
   host.querySelectorAll('[data-berita-filter]').forEach((b) => b.addEventListener('click', () => {
     host.querySelectorAll('[data-berita-filter]').forEach((x) => x.classList.remove('active'));
@@ -586,8 +585,8 @@ function renderBeritaKategori() {
   const tampil = postinganTerbaru()
     .filter((a) => a.category === kategori)
     .slice(0, 3);
-  host.innerHTML = `<div class="section-head"><span class="section-mark"></span><h2 class="section-title">Berita ${esc(kategori.toLowerCase())} dari Redaksi Faisal</h2><a class="section-more" href="berita">Lihat semua →</a></div>
-    <p class="meta">Berita pada kategori ini ditulis dan diterbitkan oleh redaksi Faisal.</p>
+  host.innerHTML = `<div class="section-head"><span class="section-mark"></span><h2 class="section-title">Berita ${esc(kategori.toLowerCase())} dari Faisal</h2><a class="section-more" href="berita">Lihat semua →</a></div>
+    <p class="meta">Berita pada kategori ini ditulis dan diterbitkan oleh Faisal.</p>
     ${tampil.length
       ? `<div class="grid-3">${tampil.map(cardHTML).join('')}</div>`
       : '<p class="meta">Belum ada berita pada kategori ini. Unggah melalui menu <strong>Tulis Postingan</strong> di CMS.</p>'}`;
@@ -705,16 +704,16 @@ function renderHome() {
             <div><h3>Cakupan berita</h3><p>Faisal menyajikan kabar nasional, olahraga, teknologi, internasional, dan pendidikan dari Indonesia serta dunia.</p></div>
           </article>
           <article class="home-about-item">
-            <div><h3>Komitmen redaksi</h3><p>Informasi kami rangkum dari sumber yang kredibel. Untuk perkara hukum yang belum diputus pengadilan, kami menjunjung asas praduga tak bersalah.</p></div>
+            <div><h3>Komitmen</h3><p>Informasi kami rangkum dari sumber yang kredibel. Untuk perkara hukum yang belum diputus pengadilan, kami menjunjung asas praduga tak bersalah.</p></div>
           </article>
           <article class="home-about-item">
-            <div><h3>Koreksi &amp; hak jawab</h3><p>Jika menemukan kesalahan atau keberatan atas pemberitaan kami, silakan hubungi redaksi. Koreksi dicatat terbuka dan hak jawab kami beri ruang.</p></div>
+            <div><h3>Koreksi &amp; hak jawab</h3><p>Jika menemukan kesalahan atau keberatan atas pemberitaan kami, silakan hubungi kami. Koreksi dicatat terbuka dan hak jawab kami beri ruang.</p></div>
           </article>
         </div>
         <div class="home-about-actions">
           <a class="btn btn-primary" href="tentang">Profil lengkap →</a>
           <a class="btn btn-outline" href="berita">Baca berita →</a>
-          <a class="btn btn-outline" href="mailto:${OWNER_EMAIL}">Hubungi redaksi →</a>
+          <a class="btn btn-outline" href="mailto:${OWNER_EMAIL}">Hubungi kami →</a>
         </div>
       </div>
     </section>`;
@@ -747,7 +746,7 @@ function renderArticle() {
   const penulis = namaPenulis(a);
   const peran = peranPenulis(a);
   const bioTeks = penulis === 'Faisal Akbar'
-    ? 'Anggota redaksi Faisal yang menulis dan menyunting berita untuk portal ini.'
+    ? 'Penulis dan penyunting berita untuk portal ini.'
     : `Penulis Faisal. ${peran}.`;
   const isi = a.body.map((b) => {
     if (b.type === 'h2') return `<h2>${esc(b.text)}</h2>`;
@@ -765,8 +764,6 @@ function renderArticle() {
           <h1>${esc(a.title)}</h1>
           <p class="article-lead">${esc(a.excerpt)}</p>
           <div class="byline">
-            <img src="${img(a.author.photo)}" alt="Foto ${esc(penulis)}" />
-            <div class="byline-penulis"><strong>${esc(penulis)}</strong><span class="meta">${esc(peran)}</span></div>
             <div class="byline-waktu meta"><span data-relative="${a.published}">${waktuRelatif(a.published)}</span> · <b data-reading="${a.id}">${readingMinutes(a.body)} menit baca</b></div>
             <div class="share"><span>Bagikan</span><a href="#" data-bagikan="whatsapp" aria-label="WhatsApp — bagikan artikel lewat WhatsApp">WhatsApp</a><a href="#" data-bagikan="telegram" aria-label="Telegram — bagikan artikel lewat Telegram">Telegram</a><a href="#" data-bagikan="email" aria-label="Email — bagikan lewat email">Email</a><a href="#" data-bagikan="link" aria-label="Link — salin tautan artikel">Link</a></div>
           </div>
@@ -775,9 +772,9 @@ function renderArticle() {
         <figure class="article-figure${a.imageFit === 'contain' ? ' foto-penuh' : ''}${a.potret ? ' foto-potret' : ''}"><img src="${gambarArtikel(a)}" alt="${esc(a.alt || 'Ilustrasi: ' + a.title)}" /><figcaption>${dariAdmin ? 'Foto: ' + esc(kreditFoto(a)) + '.' : 'Ilustrasi artikel. Foto: Dokumentasi Faisal.'}</figcaption></figure>
         <div class="article-body" style="margin-top:28px">${isi}</div>
         <div class="tags"><span class="tag">#${esc(a.category)}</span><span class="tag">#Faisal</span></div>
-        <div class="author-bio"><img src="${img(a.author.photo)}" alt="Foto ${esc(penulis)}" /><div><h3>${esc(penulis)}</h3><div class="meta">${esc(peran)}</div><p class="meta">${esc(bioTeks)}</p></div></div>
+        </div>
         <section class="comments"><h3 class="komentar-judul">Komentar</h3>
-          <p class="meta" data-komentar-status>Komentar tampil untuk semua pembaca dan dapat dimoderasi redaksi.</p>
+          <p class="meta" data-komentar-status>Komentar tampil untuk semua pembaca dan dapat dimoderasi admin.</p>
           <div class="comment-form">
             <label class="sr-only" for="nama-komentar">Nama</label>
             <input id="nama-komentar" type="text" placeholder="Nama Anda" maxlength="40" autocomplete="name" />
@@ -845,7 +842,7 @@ function renderArticle() {
       const daftar = await FD.komentar(artikelId);
       tampilkanKomentar(daftar);
       if (statusKomentar) statusKomentar.textContent = FD.siap()
-        ? 'Komentar tampil untuk semua pembaca dan dapat dimoderasi redaksi.'
+        ? 'Komentar tampil untuk semua pembaca dan dapat dimoderasi admin.'
         : 'Supabase belum terhubung; komentar baru tersimpan di perangkat ini.';
     } catch (e) {
       judulKomentar.textContent = 'Komentar';
@@ -881,7 +878,7 @@ function renderCategory() {
   const utama = semua[0];
   const kartu = semua.map(cardHTML);
   host.innerHTML = `
-    <section class="category-band"><div class="wrap"><span class="kicker">Kategori</span><h1>${esc(kategori)}</h1><p>Berita dan analisis ${esc(kategori.toLowerCase())} dari redaksi Faisal.</p></div></section>
+    <section class="category-band"><div class="wrap"><span class="kicker">Kategori</span><h1>${esc(kategori)}</h1><p>Berita dan analisis ${esc(kategori.toLowerCase())} dari Faisal.</p></div></section>
     <div class="wrap">
       <div class="filter-bar">${daftarKategori.map((k) => `<a class="chip ${k === kategori ? 'active' : ''}" href="kategori?k=${encodeURIComponent(k)}">${k}</a>`).join('')}</div>
       ${utama ? `<div class="section"><h2 class="sr-only">Sorotan ${esc(kategori)}</h2><div class="split">
@@ -1002,7 +999,7 @@ function initAuth() {
         FD.keluarPemilik();
         gagal('Masuk gagal: ' + err.message);
       } finally {
-        if (tombol) { tombol.disabled = false; tombol.textContent = 'Masuk ke ruang redaksi →'; }
+        if (tombol) { tombol.disabled = false; tombol.textContent = 'Masuk ke admin →'; }
       }
     });
   }  const lupa = document.querySelector('#form-lupa');
@@ -1043,7 +1040,7 @@ function initAdminProfile() {
   profil.className = 'admin-profile';
   profil.innerHTML = `
     <img src="../assets/img/pemilik-profil-rapi.jpg" alt="Foto profil pemilik Faisal" />
-    <div><strong>Faisal Akbar</strong><span>Pemilik & Pemimpin Redaksi</span><span>felixreuss29@gmail.com</span></div>`;
+    <div><strong>Faisal Akbar</strong><span>Pemilik</span><span>felixreuss29@gmail.com</span></div>`;
   sidebar.insertBefore(profil, sidebar.querySelector('nav'));
 }
 
@@ -1276,7 +1273,7 @@ document.addEventListener('DOMContentLoaded', () => {
   perbaruiAngka();
   catatKunjunganSekali();
   if (document.body.dataset.admin !== '1') {
-    // Seluruh konten berasal dari redaksi Faisal. Unggahan CMS dimuat lebih
+    // Seluruh konten berasal dari Faisal. Unggahan CMS dimuat lebih
     // dulu, lalu semua daftar dan News Ticker dirender ulang.
     muatPostingan().then(() => {
       muatBerita();
@@ -1291,3 +1288,10 @@ document.addEventListener('DOMContentLoaded', () => {
   startClock();
   document.querySelectorAll('[data-theme-toggle]').forEach((b) => b.addEventListener('click', toggleTheme));
 });
+
+
+
+
+
+
+

@@ -1,8 +1,8 @@
-/* ============================================================
+﻿/* ============================================================
    Faisal — konfigurasi tampilan publik
    ============================================================
    Pengambilan berita dari RSS pihak ketiga sudah dinonaktifkan.
-   Seluruh berita berasal dari redaksi Faisal. File ini tetap dimuat
+   Seluruh berita berasal dari Faisal. File ini tetap dimuat
    agar halaman lama tidak menemukan skrip yang hilang, tetapi tidak
    lagi menyimpan pengaturan aktif.
    ============================================================ */
@@ -16,3 +16,4 @@
     vapidPublicKey: 'BF5TrNW_zdE56fa28VIQFmlWdLjRJZG1mZbcKXJKoZtQGidXTFHeQjGdjb_D1ATqQXA1K11oiOe77_MxT8VE2Mw'
   };
 })();
+
