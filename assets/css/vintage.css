@@ -223,7 +223,24 @@ body:not([data-admin]) .brand-domain {
   text-transform: uppercase;
   color: var(--tinta-2);
 }
-body:not([data-admin]) .masthead-rule { height: 7px; border-top: 1px solid var(--garis); border-bottom: 3px double var(--garis); margin-top: 16px; }
+body:not([data-admin]) .masthead-dateline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 14px;
+  padding: 8px 4px;
+  border-top: 1px solid var(--garis);
+  border-bottom: 1px solid var(--garis);
+  font-family: var(--font-editorial);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--tinta-2);
+}
+body:not([data-admin]) .masthead-dateline span { white-space: nowrap; }
+body:not([data-admin]) .masthead-rule { height: 5px; border-top: 3px double var(--garis); border-bottom: 1px solid var(--garis); margin-top: 0; }
 
 body:not([data-admin]) .site-nav.vintage-nav {
   display: flex;
@@ -343,6 +360,8 @@ body:not([data-admin]) .section-lead {
   line-height: 1.6;
   color: var(--tinta-2);
 }
+body:not([data-admin]) .front-page-stories .section-head { margin-bottom: 0; }
+body:not([data-admin]) .front-page-stories .grid-3 { border-top: 0; }
 
 /* ---------- Beranda: hero tiga kolom ---------- */
 body:not([data-admin]) .vintage-hero {
@@ -909,6 +928,7 @@ body:not([data-admin]) .mobile-nav {
   body:not([data-admin]) .masthead-ornamen { font-size: 13px; letter-spacing: 0.12em; gap: 10px; }
   body:not([data-admin]) .masthead-ornamen::before,
   body:not([data-admin]) .masthead-ornamen::after { width: 34px; }
+  body:not([data-admin]) .masthead-dateline { flex-wrap: wrap; justify-content: center; gap: 4px 12px; font-size: 12px; letter-spacing: 0.08em; }
   body:not([data-admin]) .ticker-label { font-size: 12px; letter-spacing: 0.1em; padding-right: 10px; }
   body:not([data-admin]) .section-head { flex-wrap: wrap; gap: 10px; }
   body:not([data-admin]) .section-more { margin-left: 0; width: 100%; }

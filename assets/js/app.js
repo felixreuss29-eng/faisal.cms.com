@@ -340,7 +340,7 @@ function renderHeader(active = 'Beranda') {
           </div>
           <form class="vintage-cari" data-search-form role="search">
             <label class="sr-only" for="site-search">Cari berita</label>
-            <input id="site-search" type="search" placeholder="Cari di Faisal News…" />
+            <input id="site-search" type="search" placeholder="Cari berita…" />
             <button type="submit">Cari</button>
           </form>
         </div>
@@ -348,9 +348,15 @@ function renderHeader(active = 'Beranda') {
     </div>
     <div class="vintage-masthead">
       <div class="wrap">
-        <div class="masthead-ornamen">${PENA_SVG}<span>Edisi Digital · Sejak 2026</span></div>
+        <div class="masthead-ornamen">${PENA_SVG}<span>Edisi Digital · Jakarta</span></div>
         <a class="brand-vintage" href="./" aria-label="Faisal News — beranda">FAISAL NEWS</a>
         <span class="brand-domain">faisalnews.web.id</span>
+        <div class="masthead-dateline" aria-label="Info edisi">
+          <span>Vol. 1</span>
+          <span>Edisi Digital</span>
+          <span>Sejak 2026</span>
+          <span>Bahasa Indonesia</span>
+        </div>
         <div class="masthead-rule"></div>
         <div class="header-util" data-no-translate>
           <a href="tentang">Tentang Kami</a>
@@ -387,7 +393,7 @@ function renderHeader(active = 'Beranda') {
     </nav>
     <div class="ticker" aria-label="Berita berjalan">
       <div class="wrap" style="display:flex;align-items:center;gap:14px;width:100%">
-        <span class="ticker-label">REAKSI</span>
+        <span class="ticker-label">KABAR</span>
         <div class="ticker-viewport"><div class="ticker-track" data-ticker></div></div>
         <button class="ticker-toggle" type="button" data-ticker-toggle aria-label="Jeda berita berjalan" aria-pressed="false">❚❚</button>
       </div>
@@ -516,11 +522,10 @@ function renderBeritaHarian() {
   if (!host) return;
   const semua = gabunganTerkini().slice(0, 3);
   if (!semua.length) {
-    host.innerHTML = '<div class="empty-state"><h3>Berita belum tersedia</h3><p>Unggah berita melalui <strong>Tulis Postingan</strong> di CMS.</p></div>';
+    host.innerHTML = '<div class="empty-state"><h3>Belum ada berita</h3><p>Berita yang terbit akan tampil di sini.</p></div>';
     return;
   }
-  host.innerHTML = `<div class="grid-3">${semua.map(kartuTerkiniHTML).join('')}</div>
-    <div class="lihat-semua-wrap"><a class="btn btn-outline" href="berita">Lihat semua berita →</a></div>`;
+  host.innerHTML = `<div class="grid-3">${semua.map(kartuTerkiniHTML).join('')}</div>`;
   updateDynamicTime();
 }
 function renderBeritaPage() {
