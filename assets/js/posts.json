@@ -1,6 +1,83 @@
 {
   "posts": [
     {
+      "id": "post-1797759900000",
+      "title": "BMKG Ingatkan Hujan Lebat Jabodetabek hingga Senin, Banjir Jakarta Surut dalam 4 Jam",
+      "category": "Nasional",
+      "excerpt": "BMKG memperingatkan Jabodetabek masih berpotensi diguyur hujan sedang hingga lebat pada 20–21 Desember 2026, disertai petir dan angin kencang. Gubernur DKI menyebut banjir Sabtu surut dalam tiga–empat jam.",
+      "image": "upload/post-1797759900000.jpg",
+      "alt": "Mobil melintasi jalan Jakarta yang tergenang air saat banjir 2013; foto arsip ini dipakai sebagai ilustrasi, bukan dokumentasi kejadian hari ini.",
+      "sumberRujukan": "ANTARA News – https://www.antaranews.com/berita/5929721/bmkg-jakarta-masih-berpotensi-hujan-lebat-hingga-senin | ANTARA News – https://www.antaranews.com/berita/5929649/pramono-curah-hujan-tinggi-sebabkan-jakarta-banjir-tapi-surut-dalam-empat-jam",
+      "kreditFoto": "VOA Indonesian Service / Wikimedia Commons (Public Domain, ilustrasi banjir Jakarta 2013) – https://commons.wikimedia.org/wiki/File:VOA_A_car_tries_to_drive_through_Jakarta%27s_flooded_streets.jpg",
+      "author": {
+        "name": "Faisal Akbar",
+        "role": "Pemilik",
+        "photo": "pemilik-profil-rapi.jpg"
+      },
+      "published": "2026-12-20T09:45:00.000Z",
+      "updated": "2026-12-20T09:45:00.000Z",
+      "body": [
+        {
+          "type": "p",
+          "text": "JAKARTA — Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) mengimbau warga Jabodetabek tetap waspada terhadap hujan intensitas sedang hingga lebat yang masih mungkin terjadi sampai Senin, 21 Desember 2026. Peringatan itu disampaikan setelah curah hujan tinggi memicu banjir dan genangan di sejumlah titik Jakarta, Sabtu (19/12)."
+        },
+        {
+          "type": "h2",
+          "text": "Prakiraan BMKG untuk 20–22 Desember"
+        },
+        {
+          "type": "p",
+          "text": "Plh Deputi Bidang Meteorologi BMKG Andri Ramadhani menyebut wilayah Jabodetabek secara umum masih berpotensi menerima hujan sedang hingga lebat, terutama pada 20–21 Desember. Intensitas diprakirakan menurun pada 22 Desember dan lebih didominasi hujan sedang."
+        },
+        {
+          "type": "quote",
+          "text": "Untuk 20-22 Desember 2026, wilayah Jabodetabek secara umum masih berpotensi mengalami hujan dengan intensitas sedang hingga lebat, terutama pada 20-21 Desember",
+          "cite": "Andri Ramadhani, Plh Deputi Meteorologi BMKG, lewat ANTARA News"
+        },
+        {
+          "type": "p",
+          "text": "BMKG juga mengingatkan bahwa dalam rentang waktu pendek, hujan lokal bisa meningkat hingga kategori sangat lebat atau ekstrem. Warga diminta mewaspadai kilat atau petir, angin kencang, serta risiko banjir, tanah longsor, dan bencana hidrometeorologi basah lainnya."
+        },
+        {
+          "type": "p",
+          "text": "Menurut BMKG, cuaca ekstrem sejak Sabtu dipicu kombinasi penguatan Monsun Asia, aktivitas Madden-Julian Oscillation (MJO), daerah konvergensi, dan belokan angin. Kandungan uap air yang tinggi turut mendukung pertumbuhan awan hujan secara intensif, dengan curah hujan tertinggi mencapai 155 mm per hari di Jakarta Pusat."
+        },
+        {
+          "type": "h2",
+          "text": "Empat ruas jalan dan delapan RT sempat tergenang"
+        },
+        {
+          "type": "p",
+          "text": "Badan Penanggulangan Bencana Daerah (BPBD) DKI Jakarta mencatat empat ruas jalan dan delapan RT sempat tergenang akibat hujan deras Sabtu sore. Genangan tersebar di dua RT Jakarta Timur, empat RT Jakarta Barat, dan dua RT Jakarta Selatan dengan ketinggian air 10–70 cm."
+        },
+        {
+          "type": "p",
+          "text": "Sejumlah titik yang terdampak antara lain Blok M di Jakarta Selatan serta kawasan Gelora Bung Karno (GBK) di Jakarta Pusat, dengan ketinggian air sekitar 30–40 cm."
+        },
+        {
+          "type": "h2",
+          "text": "Pramono: genangan surut dalam tiga–empat jam"
+        },
+        {
+          "type": "p",
+          "text": "Gubernur DKI Jakarta Pramono Anung mengatakan curah hujan Jakarta pada Sabtu mencapai 190 mm atau kategori tinggi. Angin kencang dan terhambatnya beberapa saluran air disebut menjadi penyebab banjir dan genangan."
+        },
+        {
+          "type": "quote",
+          "text": "Di Jakarta sekarang ini dengan curah hujan yang seperti itu, hanya tiga sampai empat jam semuanya sudah normal kembali",
+          "cite": "Gubernur DKI Jakarta Pramono Anung, lewat ANTARA News"
+        },
+        {
+          "type": "p",
+          "text": "Pramono mengapresiasi penanganan tim terkait dan mengingatkan cuaca ekstrem masih diperkirakan terjadi pada 19–21 Desember, terutama pada sore dan malam hari. Warga diminta memantau informasi resmi dan menghindari area rawan genangan saat hujan lebat."
+        },
+        {
+          "type": "p",
+          "text": "Catatan redaksi: seluruh angka dan pernyataan di atas bersumber dari laporan ANTARA News yang mengutip BMKG, BPBD DKI Jakarta, dan Pemerintah Provinsi DKI Jakarta. Foto yang ditampilkan adalah arsip Public Domain dari Wikimedia Commons sebagai ilustrasi, bukan foto kejadian terkini."
+        }
+      ]
+    },
+    {
       "id": "post-1796127632000",
       "title": "Polisi Prancis Tangkap Enam Remaja Terkait Dugaan Rencana Penculikan Mbappe",
       "category": "Internasional",
