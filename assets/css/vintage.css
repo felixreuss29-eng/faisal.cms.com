@@ -397,7 +397,9 @@ body:not([data-admin]) .hero-byline {
   padding-block: 10px; border-top: 1px solid var(--garis); border-bottom: 1px solid var(--garis);
   margin-bottom: 16px;
 }
-body:not([data-admin]) .hero-byline .meta { font-size: 17px; color: var(--tinta-2); }
+body:not([data-admin]) .hero-byline .meta { font-size: 17px; color: var(--tinta-2); max-width: 100%; overflow-wrap: anywhere; }
+body:not([data-admin]) .hero-copy,
+body:not([data-admin]) .hero-copy > * { max-width: 100%; overflow-wrap: anywhere; }
 body:not([data-admin]) .hero-byline b { color: var(--tinta); }
 body:not([data-admin]) .meta-sep { color: var(--garis); font-size: 14px; line-height: 1; }
 body:not([data-admin]) .baca-lanjut {
@@ -792,12 +794,20 @@ body:not([data-admin]) .postingan-sumber {
   font-family: var(--font-editorial); font-size: 15px; color: var(--tinta-2); line-height: 1.5;
 }
 body:not([data-admin]) .postingan-sumber { margin: 6px 0 0; }
+body:not([data-admin]) .vintage-hero > *,
+body:not([data-admin]) .hero-copy,
+body:not([data-admin]) .home-about,
+body:not([data-admin]) .home-about-copy,
+body:not([data-admin]) .site-footer,
+body:not([data-admin]) .footer-grid > div,
+body:not([data-admin]) .category-band,
+body:not([data-admin]) .category-band .wrap,
 body:not([data-admin]) .card,
 body:not([data-admin]) .card p,
 body:not([data-admin]) .article-figure figcaption,
 body:not([data-admin]) .postingan-info,
 body:not([data-admin]) .side-item div,
-body:not([data-admin]) .sidebar-item div { overflow-wrap: anywhere; word-break: break-word; }
+body:not([data-admin]) .sidebar-item div { min-width: 0; overflow-wrap: anywhere; word-break: break-word; }
 
 /* Cahaya lembut pada permukaan kertas, bukan bayangan berat. */
 body:not([data-admin]) [data-site-header],
