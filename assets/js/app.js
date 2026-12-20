@@ -309,12 +309,11 @@ function kategoriAktif() {
   if (KATEGORI_LAMA[pilihan]) return KATEGORI_LAMA[pilihan];
   return KATEGORI.includes(pilihan) ? pilihan : 'Nasional';
 }
-// Menu utama mengikuti koran: delapan rubrik tetap, tanpa menu dashboard.
-const NAV = ['Beranda', 'Nasional', 'Internasional', 'Teknologi', 'Olahraga', 'Ekonomi', 'Gaya Hidup', 'Tentang Kami'];
+// Menu utama.
+const NAV = ['Beranda', 'Nasional', 'Internasional', 'Teknologi', 'Olahraga', 'Tentang Kami'];
 const NAV_HREF = {
   'Beranda': './', 'Nasional': 'kategori?k=Nasional', 'Internasional': 'kategori?k=Internasional',
-  'Teknologi': 'kategori?k=Teknologi', 'Olahraga': 'kategori?k=Olahraga',
-  'Ekonomi': 'kategori?k=Ekonomi', 'Gaya Hidup': 'kategori?k=Gaya%20Hidup', 'Tentang Kami': 'tentang'
+  'Teknologi': 'kategori?k=Teknologi', 'Olahraga': 'kategori?k=Olahraga', 'Tentang Kami': 'tentang'
 };
 // Rubrik lama tetap dibuka melalui tautan cadangan di header/footer.
 const NAV_CADANGAN = [
@@ -763,7 +762,7 @@ function renderHome() {
       <div class="home-about-copy">
         <span class="kicker">Tentang Faisal News</span>
         <h2 id="judul-tentang-web">Berita yang jelas, sumber yang terang.</h2>
-        <p class="home-about-lead">Portal berita independen yang menyajikan kabar nasional, internasional, teknologi, olahraga, ekonomi, dan gaya hidup dengan bahasa yang mudah dipahami.</p>
+        <p class="home-about-lead">Portal berita independen yang menyajikan kabar nasional, internasional, teknologi, olahraga, dan pendidikan dengan bahasa yang mudah dipahami.</p>
         <div class="home-about-actions">
           <a class="btn btn-primary" href="tentang">Profil lengkap</a>
           <a class="btn btn-outline" href="koreksi">Koreksi &amp; hak jawab</a>
@@ -859,7 +858,6 @@ function renderArticle() {
         <div class="sidebar-section"><h2 class="section-title">Kategori</h2><div class="side-kategori">
           <a href="kategori?k=Nasional">Nasional</a><a href="kategori?k=Internasional">Internasional</a>
           <a href="kategori?k=Teknologi">Teknologi</a><a href="kategori?k=Olahraga">Olahraga</a>
-          <a href="kategori?k=Ekonomi">Ekonomi</a><a href="kategori?k=Gaya%20Hidup">Gaya Hidup</a>
           <a href="kategori?k=Pendidikan">Pendidikan</a>
         </div></div>
         <div class="sidebar-section"><h2 class="section-title">Buletin Faisal</h2><p class="buletin-catatan">Terima berita baru langsung di perangkat Anda.</p><a class="btn btn-outline" href="akun">Kelola notifikasi →</a></div>
