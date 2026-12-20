@@ -528,6 +528,25 @@ function renderBeritaHarian() {
   host.innerHTML = `<div class="grid-3">${semua.map(kartuTerkiniHTML).join('')}</div>`;
   updateDynamicTime();
 }
+
+function renderBeritaSingkat() {
+  const host = document.querySelector('#berita-singkat-list');
+  if (!host) return;
+  const daftar = postinganTerbaru().slice(1, 7);
+  if (!daftar.length) {
+    host.innerHTML = '<p class="meta">Belum ada berita singkat.</p>';
+    return;
+  }
+  host.innerHTML = `<ul class="brief-list">${daftar.map((a) => {
+    const alamat = `artikel/${encodeURIComponent(a.id)}/`;
+    return `<li class="brief-item">
+      <span class="brief-kategori">${esc(a.category)}</span>
+      <h3><a href="${alamat}">${esc(a.title)}</a></h3>
+      <span class="meta" data-relative="${a.published}">${waktuRelatif(a.published)}</span>
+    </li>`;
+  }).join('')}</ul>`;
+  updateDynamicTime();
+}
 function renderBeritaPage() {
   const host = document.querySelector('#berita-root');
   if (!host) return;
@@ -627,6 +646,7 @@ async function muatPostingan() {
   }
   renderHome();
   renderPostingan();
+  renderBeritaSingkat();
   if (document.querySelector('#article-root')) renderArticle();
   renderCategory();
   renderSearch();
