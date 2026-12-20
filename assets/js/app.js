@@ -415,51 +415,9 @@ function renderHeader(active = 'Beranda') {
 
 function rapikanNav() {
   const nav = document.querySelector('.site-nav');
-  if (!nav || getComputedStyle(nav).display === 'none') return;
-  let wadah = nav.querySelector('.nav-lainnya');
-  if (!wadah) {
-    wadah = document.createElement('div');
-    wadah.className = 'nav-lainnya';
-    wadah.hidden = true;
-    wadah.innerHTML = '<button class="nav-lainnya-btn" type="button" aria-expanded="false" aria-controls="nav-lainnya-menu">Lainnya ▾</button><div class="nav-lainnya-menu" id="nav-lainnya-menu" hidden></div>';
-    nav.appendChild(wadah);
-    const tombol = wadah.querySelector('button');
-    const menu = wadah.querySelector('.nav-lainnya-menu');
-    tombol.addEventListener('click', (e) => {
-      e.stopPropagation();
-      const buka = menu.hidden;
-      menu.hidden = !buka;
-      tombol.setAttribute('aria-expanded', String(buka));
-    });
-    document.addEventListener('click', (e) => {
-      if (!e.target.closest('.nav-lainnya')) {
-        menu.hidden = true;
-        tombol.setAttribute('aria-expanded', 'false');
-      }
-    });
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && !menu.hidden) {
-        menu.hidden = true;
-        tombol.setAttribute('aria-expanded', 'false');
-        tombol.focus();
-      }
-    });
-  }
-  const menu = wadah.querySelector('.nav-lainnya-menu');
-  Array.from(menu.querySelectorAll('a')).forEach((a) => nav.insertBefore(a, wadah));
-  wadah.hidden = false;
-  let geser = 0;
-  while (nav.scrollWidth > nav.clientWidth + 1 && geser < NAV.length) {
-    const tautan = Array.from(nav.children).filter((el) => el.tagName === 'A');
-    if (!tautan.length) break;
-    menu.insertBefore(tautan[tautan.length - 1], menu.firstChild);
-    geser++;
-  }
-  wadah.hidden = menu.children.length === 0;
-  if (wadah.hidden) {
-    menu.hidden = true;
-    wadah.querySelector('button').setAttribute('aria-expanded', 'false');
-  }
+  if (!nav) return;
+  const wadah = nav.querySelector('.nav-lainnya');
+  if (wadah) wadah.remove();
 }
 
 function renderFooter() {
