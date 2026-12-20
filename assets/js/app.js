@@ -751,12 +751,6 @@ function renderHome() {
         <span class="meta" data-reading="${utama.id}">${readingMinutes(utama.body)} menit baca</span>
       </div>
       <a class="baca-lanjut" href="${alamat}">Baca selengkapnya <span aria-hidden="true">→</span></a>
-    </div>
-    <div class="hero-populer">
-      <div class="hero-populer-head">
-        <h2>Terpopuler</h2>
-      </div>
-      ${populer.length ? rankedArtikelHTML(populer, 'Faisal') : '<p class="meta">Berita lain segera hadir.</p>'}
     </div>` : `
     <div class="hero-copy" style="grid-column:1/-1">
       <p class="hero-label"><span class="hero-label-dot" aria-hidden="true"></span>Selamat datang</p>

@@ -319,7 +319,7 @@ body:not([data-admin]) .section-lead {
 /* ---------- Beranda: hero tiga kolom ---------- */
 body:not([data-admin]) .vintage-hero {
   display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(270px, 0.78fr);
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
   margin-top: 24px;
   border-top: 3px double var(--garis);
   border-bottom: 3px double var(--garis);
@@ -406,6 +406,13 @@ body:not([data-admin]) .vintage-home-grid {
   display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 34px; align-items: start;
 }
 body:not([data-admin]) .vintage-home-side { border-left: 1px solid var(--garis); padding-left: 26px; margin-top: 42px; }
+body:not([data-admin]) .vintage-home-grid-tanpa-terkini { grid-template-columns: minmax(0, 1fr); gap: 0; margin-top: 28px; }
+body:not([data-admin]) .vintage-home-grid-tanpa-terkini .vintage-home-side {
+  border-left: 0; padding-left: 0; margin-top: 0;
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px 40px;
+  border-top: 1px solid var(--garis); padding-top: 22px;
+}
+body:not([data-admin]) .vintage-home-grid-tanpa-terkini .side-block { margin-bottom: 0; padding-bottom: 0; border-bottom: 0; }
 body:not([data-admin]) .side-block { border-bottom: 1px solid var(--garis); padding-bottom: 20px; margin-bottom: 20px; }
 body:not([data-admin]) .side-block:last-child { border-bottom: 0; margin-bottom: 0; }
 body:not([data-admin]) .side-block h2 {
@@ -842,6 +849,7 @@ body:not([data-admin]) .mobile-nav {
   body:not([data-admin]) .section-more { margin-left: 0; width: 100%; }
   body:not([data-admin]) .section-title { font-size: 28px; }
   body:not([data-admin]) .section-lead { font-size: 18px; line-height: 1.7; }
+  body:not([data-admin]) .vintage-home-grid-tanpa-terkini .vintage-home-side { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   body:not([data-admin]) .home-about { padding: 24px 18px; }
   body:not([data-admin]) .home-about h2 { font-size: 30px; }
   body:not([data-admin]) .home-about-lead { font-size: 19px; }
