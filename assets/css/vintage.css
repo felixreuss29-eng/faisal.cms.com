@@ -3,25 +3,25 @@
 /* Sistem desain koran klasik. Hanya halaman publik yang memuat file ini,
    sehingga seluruh tampilan admin tetap menggunakan gaya modern bawaan. */
 body:not([data-admin]) {
-  --kertas: #EDE1CB;
-  --kertas-2: #E2D2B7;
-  --tinta: #29231D;
-  --tinta-2: #4A3F33;
-  --garis: #88765E;
-  --aktif: #342C24;
+  --kertas: #F1E8D5;
+  --kertas-2: #E7D9C1;
+  --tinta: #241D17;
+  --tinta-2: #5A4B3C;
+  --garis: #8C7A61;
+  --aktif: #2E2620;
   --font-blackletter: 'UnifrakturCook', 'Old English Text MT', Georgia, serif;
   --font-judul: 'Playfair Display', Georgia, serif;
   --font-isi: 'Libre Baskerville', Georgia, serif;
   --font-editorial: 'Cormorant Garamond', Georgia, serif;
-  --permukaan-cahaya: linear-gradient(180deg, rgba(255, 251, 240, 0.5), rgba(255, 251, 240, 0) 68%);
-  --foto-filter: sepia(0.24) grayscale(0.1) contrast(1.02) brightness(1.04);
+  --permukaan-cahaya: linear-gradient(180deg, rgba(255, 252, 244, 0.55), rgba(255, 252, 244, 0) 68%);
+  --foto-filter: sepia(0.22) grayscale(0.08) contrast(1.02) brightness(1.03);
   --foto-filter-hover: sepia(0.04) grayscale(0) contrast(1.03) brightness(1.04);
 
   background-color: var(--kertas);
   background-image:
-    radial-gradient(1000px 520px at 50% -8%, rgba(255, 250, 237, 0.55), rgba(255, 250, 237, 0) 70%),
-    radial-gradient(rgba(101, 88, 73, 0.05) 0.6px, transparent 0.6px),
-    repeating-linear-gradient(0deg, rgba(101, 88, 73, 0.02) 0, rgba(101, 88, 73, 0.02) 1px, transparent 1px, transparent 5px);
+    radial-gradient(1000px 520px at 50% -8%, rgba(255, 250, 237, 0.6), rgba(255, 250, 237, 0) 70%),
+    radial-gradient(rgba(101, 88, 73, 0.045) 0.6px, transparent 0.6px),
+    repeating-linear-gradient(0deg, rgba(101, 88, 73, 0.018) 0, rgba(101, 88, 73, 0.018) 1px, transparent 1px, transparent 5px);
   background-size: 100% 100%, 5px 5px, 100% 5px;
   color: var(--tinta);
   font-family: var(--font-isi);
@@ -32,20 +32,20 @@ body:not([data-admin]) {
 }
 
 html[data-theme="dark"] body:not([data-admin]) {
-  --kertas: #2A241E;
-  --kertas-2: #332C24;
-  --tinta: #F3EAD8;
-  --tinta-2: #D8C9AF;
-  --garis: #8A765D;
-  --aktif: #E2D2B7;
-  --permukaan-cahaya: linear-gradient(180deg, rgba(255, 226, 180, 0.08), rgba(255, 226, 180, 0) 68%);
-  --foto-filter: sepia(0.18) grayscale(0.08) contrast(1.03) brightness(1.02);
-  --foto-filter-hover: sepia(0.03) grayscale(0) contrast(1.03) brightness(1.06);
+  --kertas: #1E1A16;
+  --kertas-2: #29231E;
+  --tinta: #F2E8D5;
+  --tinta-2: #CCBA9F;
+  --garis: #7D6B57;
+  --aktif: #F3E7D1;
+  --permukaan-cahaya: linear-gradient(180deg, rgba(255, 226, 180, 0.07), rgba(255, 226, 180, 0) 68%);
+  --foto-filter: sepia(0.16) grayscale(0.08) contrast(1.02) brightness(0.98);
+  --foto-filter-hover: sepia(0.03) grayscale(0) contrast(1.03) brightness(1.03);
 
   background-image:
-    radial-gradient(1000px 520px at 50% -8%, rgba(255, 226, 180, 0.1), rgba(255, 226, 180, 0) 70%),
-    radial-gradient(rgba(243, 234, 216, 0.035) 0.6px, transparent 0.6px),
-    repeating-linear-gradient(0deg, rgba(243, 234, 216, 0.015) 0, rgba(243, 234, 216, 0.015) 1px, transparent 1px, transparent 5px);
+    radial-gradient(1000px 520px at 50% -8%, rgba(255, 226, 180, 0.08), rgba(255, 226, 180, 0) 70%),
+    radial-gradient(rgba(243, 234, 216, 0.03) 0.6px, transparent 0.6px),
+    repeating-linear-gradient(0deg, rgba(243, 234, 216, 0.012) 0, rgba(243, 234, 216, 0.012) 1px, transparent 1px, transparent 5px);
 }
 
 body:not([data-admin]) *,
@@ -136,7 +136,7 @@ body:not([data-admin]) .sosial-mini a {
 }
 body:not([data-admin]) .sosial-mini a:hover { color: var(--aktif); border-color: var(--aktif); }
 
-body:not([data-admin]) .vintage-cari { display: flex; align-items: stretch; border: 1px solid var(--garis); background: rgba(255,255,255,0.18); }
+body:not([data-admin]) .vintage-cari { display: flex; align-items: stretch; border: 1px solid var(--garis); background: color-mix(in srgb, var(--kertas) 70%, transparent); }
 body:not([data-admin]) .vintage-cari input {
   width: 220px;
   border: 0;
@@ -222,7 +222,7 @@ body:not([data-admin]) .site-nav.vintage-nav > a:hover { background: var(--aktif
 body:not([data-admin]) .site-nav.vintage-nav > a[aria-current="page"] {
   box-shadow: inset 0 -4px 0 var(--aktif);
   color: var(--aktif);
-  background: rgba(52, 44, 36, 0.04);
+  background: color-mix(in srgb, var(--aktif) 5%, transparent);
 }
 body:not([data-admin]) .site-nav.vintage-nav > a[aria-current="page"]:hover { background: var(--aktif); color: var(--kertas); }
 
