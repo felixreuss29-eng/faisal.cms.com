@@ -163,7 +163,7 @@ body:not([data-admin]) .vintage-cari button {
 }
 body:not([data-admin]) .vintage-cari button:hover { background: var(--aktif); color: var(--kertas); }
 
-body:not([data-admin]) .vintage-masthead { text-align: center; padding: 24px 0 12px; position: relative; }
+body:not([data-admin]) .vintage-masthead { text-align: center; padding: 20px 0 10px; position: relative; }
 body:not([data-admin]) .masthead-ornamen {
   display: flex; align-items: center; justify-content: center; gap: 14px;
   color: var(--tinta-2); font-family: var(--font-editorial);
@@ -177,11 +177,11 @@ body:not([data-admin]) .masthead-ornamen svg { width: 20px; height: 20px; }
 
 body:not([data-admin]) .brand-vintage {
   display: inline-block;
-  margin: 10px 0 4px;
+  margin: 8px 0 4px;
   font-family: var(--font-blackletter);
-  font-size: clamp(58px, 9.5vw, 118px);
-  line-height: 0.92;
-  letter-spacing: 0.015em;
+  font-size: clamp(44px, 6.2vw, 78px);
+  line-height: 0.95;
+  letter-spacing: 0.01em;
   color: var(--aktif);
   transition: opacity 0.2s ease;
 }
@@ -189,9 +189,9 @@ body:not([data-admin]) .brand-vintage:hover { opacity: 0.82; }
 body:not([data-admin]) .brand-domain {
   display: block;
   font-family: var(--font-editorial);
-  font-size: 16px;
+  font-size: 14px;
   font-weight: 600;
-  letter-spacing: 0.32em;
+  letter-spacing: 0.28em;
   text-transform: uppercase;
   color: var(--tinta-2);
 }
@@ -815,8 +815,8 @@ body:not([data-admin]) .mobile-nav {
   body:not([data-admin]) .sosial-mini { display: none; }
   body:not([data-admin]) .vintage-cari { width: 100%; }
   body:not([data-admin]) .vintage-cari input { width: 100%; min-width: 0; }
-  body:not([data-admin]) .brand-vintage { font-size: clamp(52px, 16vw, 84px); }
-  body:not([data-admin]) .brand-domain { font-size: 13px; letter-spacing: 0.22em; }
+  body:not([data-admin]) .brand-vintage { font-size: clamp(40px, 12vw, 62px); }
+  body:not([data-admin]) .brand-domain { font-size: 12px; letter-spacing: 0.2em; }
   body:not([data-admin]) .vintage-hero > * { padding: 18px 16px; }
   body:not([data-admin]) .hero-copy h2 { font-size: 34px; line-height: 1.15; }
   body:not([data-admin]) .hero-copy .article-lead { font-size: 20px; line-height: 1.7; }
