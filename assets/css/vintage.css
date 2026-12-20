@@ -5,10 +5,24 @@
 body:not([data-admin]) {
   --kertas: #F1E8D5;
   --kertas-2: #E7D9C1;
-  --tinta: #241D17;
-  --tinta-2: #5A4B3C;
+  --tinta: #221B15;
+  --tinta-2: #4F4336;
   --garis: #8C7A61;
-  --aktif: #2E2620;
+  --aktif: #2C241E;
+  /* Override warna aksen bawaan agar tidak ada sisa merah di halaman publik */
+  --accent: #2E2620;
+  --accent-solid: #2E2620;
+  --accent-strong: #1E1813;
+  --accent-soft: #EAE0CA;
+  --accent-line: #8C7A61;
+  --border: #B8A78F;
+  --border-soft: #CFC2AA;
+  --bg: #F1E8D5;
+  --surface: #EDE2CC;
+  --surface-2: #F6F0E2;
+  --text: #241D17;
+  --text-soft: #3D3329;
+  --muted: #4F4336;
   --font-blackletter: 'UnifrakturCook', 'Old English Text MT', Georgia, serif;
   --font-judul: 'Playfair Display', Georgia, serif;
   --font-isi: 'Libre Baskerville', Georgia, serif;
@@ -38,6 +52,20 @@ html[data-theme="dark"] body:not([data-admin]) {
   --tinta-2: #CCBA9F;
   --garis: #7D6B57;
   --aktif: #F3E7D1;
+  /* Override warna aksen bawaan agar tidak ada sisa merah di halaman publik */
+  --accent: #F3E7D1;
+  --accent-solid: #F3E7D1;
+  --accent-strong: #FFF6E4;
+  --accent-soft: #2A241F;
+  --accent-line: #7D6B57;
+  --border: #6F604F;
+  --border-soft: #5A4E40;
+  --bg: #1E1A16;
+  --surface: #25201B;
+  --surface-2: #2D2621;
+  --text: #F2E8D5;
+  --text-soft: #E4D6C0;
+  --muted: #CCBA9F;
   --permukaan-cahaya: linear-gradient(180deg, rgba(255, 226, 180, 0.07), rgba(255, 226, 180, 0) 68%);
   --foto-filter: sepia(0.16) grayscale(0.08) contrast(1.02) brightness(0.98);
   --foto-filter-hover: sepia(0.03) grayscale(0) contrast(1.03) brightness(1.03);
