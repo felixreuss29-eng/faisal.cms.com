@@ -66,7 +66,7 @@ function artikelStatik(a) {
           <h1>${esc(a.title)}</h1>
           <p class="article-lead">${esc(a.excerpt)}</p>
           <div class="byline">
-            <div class="byline-waktu meta">${esc(waktuTerbit(a.published))} · ${menitBaca(a.body)} menit baca</div>
+            <div class="byline-waktu meta"><span class="byline-author">Oleh <b>${esc(penulis)}</b></span><span>${esc(waktuTerbit(a.published))}</span> · <b>${menitBaca(a.body)} menit baca</b></div>
             <div class="share"><span>Bagikan</span><a href="${esc('https://api.whatsapp.com/send?text=' + encodeURIComponent(pesan))}" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp — bagikan artikel lewat WhatsApp">WhatsApp</a><a href="${esc('https://t.me/share/url?url=' + encodeURIComponent(alamat) + '&text=' + encodeURIComponent(a.title))}" target="_blank" rel="noopener noreferrer" aria-label="Telegram — bagikan artikel lewat Telegram">Telegram</a><a href="${esc('mailto:?subject=' + encodeURIComponent(a.title) + '&body=' + encodeURIComponent(alamat))}" aria-label="Email — bagikan lewat email">Email</a><a href="#" data-bagikan="link" aria-label="Link — salin tautan artikel">Link</a></div>
           </div>
           <div class="postingan-info">
@@ -90,7 +90,11 @@ function artikelStatik(a) {
           <div id="daftar-komentar"><div class="empty-state" id="komentar-kosong"><h4>Belum ada komentar</h4><p>Jadilah yang pertama berbagi pandangan di artikel ini.</p></div></div>
         </section>
       </div>
-      <aside><div class="sidebar-section"><div class="section-head"><span class="section-mark"></span><h2 class="section-title" style="font-size:20px">Artikel Terkait</h2></div>${terkait}</div></aside>
+      <aside>
+        <div class="sidebar-section"><div class="section-head"><span class="section-mark"></span><h2 class="section-title">Artikel Terkait</h2></div>${terkait}</div>
+        <div class="sidebar-section"><h2 class="section-title">Kategori</h2><div class="side-kategori"><a href="/kategori?k=Nasional">Nasional</a><a href="/kategori?k=Internasional">Internasional</a><a href="/kategori?k=Teknologi">Teknologi</a><a href="/kategori?k=Olahraga">Olahraga</a><a href="/kategori?k=Ekonomi">Ekonomi</a><a href="/kategori?k=Gaya%20Hidup">Gaya Hidup</a><a href="/kategori?k=Pendidikan">Pendidikan</a></div></div>
+        <div class="sidebar-section"><h2 class="section-title">Buletin Faisal</h2><p class="buletin-catatan">Terima berita baru langsung di perangkat Anda.</p><a class="btn btn-outline" href="/akun">Kelola notifikasi →</a></div>
+      </aside>
     </div>`;
 }
 
