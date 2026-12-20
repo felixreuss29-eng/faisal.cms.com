@@ -758,14 +758,8 @@ function renderHome() {
       <p class="article-lead">Berita independen dan terpercaya. Unggahan pertama sedang disiapkan.</p>
       <a class="baca-lanjut" href="berita">Lihat arsip berita <span aria-hidden="true">→</span></a>
     </div>`;
-  hero.innerHTML = `
-    <section class="vintage-hero" aria-label="Sorotan utama Faisal News">${sorotan}</section>
-    ${iklanHTML('ad-leaderboard')}`;
-
-  const aboutHost = document.querySelector('#home-about');
-  if (aboutHost) {
-    aboutHost.innerHTML = `
-    <section class="home-about home-about-tanpa-foto" aria-labelledby="judul-tentang-web">
+  const tentangHTML = `
+    <section class="home-about home-about-tanpa-foto home-about-top" aria-labelledby="judul-tentang-web">
       <div class="home-about-copy">
         <span class="kicker">Tentang Faisal News</span>
         <h2 id="judul-tentang-web">Berita yang jelas, sumber yang terang.</h2>
@@ -777,7 +771,14 @@ function renderHome() {
         </div>
       </div>
     </section>`;
-  }
+
+  hero.innerHTML = `
+    ${iklanHTML('ad-leaderboard')}
+    ${tentangHTML}
+    <section class="vintage-hero" aria-label="Sorotan utama Faisal News">${sorotan}</section>`;
+
+  const aboutHost = document.querySelector('#home-about');
+  if (aboutHost) aboutHost.innerHTML = '';
   renderHomeSidebar();
   updateDynamicTime();
 }

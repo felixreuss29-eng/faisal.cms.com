@@ -439,8 +439,9 @@ body:not([data-admin]) .side-block-buletin .btn { width: 100%; justify-content: 
 /* Iklan kecil bergaya klasifikasi koran */
 body:not([data-admin]) .ad-label {
   font-family: var(--font-editorial); font-size: 12px; font-weight: 700; text-transform: uppercase;
-  letter-spacing: 0.2em; color: var(--tinta-2); margin-bottom: 8px;
+  letter-spacing: 0.2em; color: var(--tinta-2); margin-bottom: 8px; margin-top: 18px;
 }
+body:not([data-admin]) .home-about-top { margin-top: 24px; margin-bottom: 28px; }
 body:not([data-admin]) .ad-banner {
   border: 1px solid var(--garis); background: var(--kertas-2); padding: 12px 16px;
   display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
