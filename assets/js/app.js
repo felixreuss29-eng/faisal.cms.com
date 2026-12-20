@@ -674,15 +674,14 @@ async function muatPostingan() {
 function cardHTML(a) {
   const alamat = `artikel/${encodeURIComponent(a.id)}/`;
   return `<article class="card">
-    <a href="${alamat}"><img src="${gambarArtikel(a)}"${a.imageFit === 'contain' ? ' class="foto-penuh"' : ''} alt="${esc(a.alt || 'Ilustrasi: ' + a.title)}" loading="lazy" /></a>
-    <div class="card-tags"><span class="kicker">${esc(a.category)}</span> <span class="sumber-label">${esc(namaPenulis(a))}</span></div>
+    <a class="card-media" href="${alamat}" aria-label="Baca: ${esc(a.title)}"><img src="${gambarArtikel(a)}"${a.imageFit === 'contain' ? ' class="foto-penuh"' : ''} alt="${esc(a.alt || 'Ilustrasi: ' + a.title)}" loading="lazy" /></a>
+    <div class="card-tags"><span class="kicker">${esc(a.category)}</span> <span class="sumber-label">Oleh ${esc(namaPenulis(a))}</span></div>
     <h3><a href="${alamat}">${esc(a.title)}</a></h3>
-    ${a.excerpt ? `<p class="meta card-excerpt">${esc(a.excerpt)}</p>` : ''}
-    ${a.sumberRujukan ? `<p class="meta postingan-sumber">Dirangkum dari: ${esc(sumberPostingan(a))}</p>` : ''}
+    ${a.excerpt ? `<p class="card-excerpt">${esc(a.excerpt)}</p>` : ''}
+    ${a.sumberRujukan ? `<p class="postingan-sumber">Dirangkum dari: ${esc(sumberPostingan(a))}</p>` : ''}
     <div class="card-meta">
-      <span class="meta" data-relative="${a.published}">${waktuRelatif(a.published)}</span>
-      <span class="meta" data-reading="${a.id}">${readingMinutes(a.body)} menit baca</span>
-      <a class="card-read" href="${alamat}">Baca →</a>
+      <span class="meta card-time" data-relative="${a.published}">${waktuRelatif(a.published)}</span>
+      <a class="card-read" href="${alamat}">Baca selengkapnya <span aria-hidden="true">→</span></a>
     </div>
   </article>`;
 }
@@ -733,63 +732,58 @@ function renderHome() {
   if (!hero) return;
   const semua = postinganTerbaru();
   const utama = semua[0];
-  const populer = semua.slice(1, 7);
+  const populer = semua.slice(1, 6);
   const alamat = utama ? `artikel/${encodeURIComponent(utama.id)}/` : 'berita';
   const sorotan = utama ? `
     <figure class="hero-photo">
-      <a href="${alamat}"><img src="${gambarArtikel(utama)}"${utama.imageFit === 'contain' ? ' class="foto-penuh"' : ''} alt="${esc(utama.alt || 'Ilustrasi: ' + utama.title)}" /></a>
-      <figcaption>Foto: ${esc(kreditFoto(utama))}.</figcaption>
+      <a href="${alamat}" aria-label="Baca: ${esc(utama.title)}"><img src="${gambarArtikel(utama)}"${utama.imageFit === 'contain' ? ' class="foto-penuh"' : ''} alt="${esc(utama.alt || 'Ilustrasi: ' + utama.title)}" /></a>
+      <figcaption>Foto: ${esc(kreditFoto(utama))}</figcaption>
     </figure>
     <div class="hero-copy">
-      <span class="kicker">${esc(utama.category)} · Sorotan Utama</span>
+      <span class="kicker">${esc(utama.category)} · Berita Utama</span>
       <h2><a href="${alamat}">${esc(utama.title)}</a></h2>
       <p class="article-lead">${esc(utama.excerpt || 'Baca rangkuman lengkap di Faisal News.')}</p>
       <div class="hero-byline">
         <span class="meta">Oleh <b>${esc(namaPenulis(utama))}</b></span>
+        <span class="meta-sep" aria-hidden="true">·</span>
         <span class="meta" data-relative="${utama.published}">${waktuRelatif(utama.published)}</span>
+        <span class="meta-sep" aria-hidden="true">·</span>
         <span class="meta" data-reading="${utama.id}">${readingMinutes(utama.body)} menit baca</span>
       </div>
-      <a class="baca-lanjut" href="${alamat}">Baca berita lengkap →</a>
+      <a class="baca-lanjut" href="${alamat}">Baca selengkapnya <span aria-hidden="true">→</span></a>
     </div>
     <div class="hero-populer">
-      <h2>Terpopuler</h2>
+      <div class="hero-populer-head">
+        <h2>Terpopuler</h2>
+      </div>
       ${populer.length ? rankedArtikelHTML(populer, 'Faisal') : '<p class="meta">Berita lain segera hadir.</p>'}
     </div>` : `
     <div class="hero-copy" style="grid-column:1/-1">
-      <span class="kicker">Selamat datang</span>
+      <p class="hero-label"><span class="hero-label-dot" aria-hidden="true"></span>Selamat datang</p>
       <h2>Faisal News</h2>
       <p class="article-lead">Berita independen dan terpercaya. Unggahan pertama sedang disiapkan.</p>
-      <a class="baca-lanjut" href="berita">Lihat arsip berita →</a>
+      <a class="baca-lanjut" href="berita">Lihat arsip berita <span aria-hidden="true">→</span></a>
     </div>`;
   hero.innerHTML = `
     <section class="vintage-hero" aria-label="Sorotan utama Faisal News">${sorotan}</section>
-    ${iklanHTML('ad-leaderboard')}
+    ${iklanHTML('ad-leaderboard')}`;
+
+  const aboutHost = document.querySelector('#home-about');
+  if (aboutHost) {
+    aboutHost.innerHTML = `
     <section class="home-about home-about-tanpa-foto" aria-labelledby="judul-tentang-web">
       <div class="home-about-copy">
-        <span class="kicker">Kenali Faisal</span>
+        <span class="kicker">Tentang Faisal News</span>
         <h2 id="judul-tentang-web">Berita yang jelas, sumber yang terang.</h2>
-        <p class="home-about-lead">Faisal adalah portal berita Indonesia yang menyajikan kabar nasional, internasional, teknologi, olahraga, ekonomi, dan gaya hidup.</p>
-        <div class="home-about-list">
-          <article class="home-about-item">
-            <div><h3>Tentang website ini</h3><p>Faisal Akbar adalah mahasiswa Antar Bangsa, Jakarta Timur. Situs ini dibuat sebagai sarana belajar sekaligus menyampaikan berita tentang peristiwa di Indonesia dan dunia. Faisal menyajikannya dengan bahasa yang jelas, rujukan yang disebutkan, dan pembaruan bila ada perkembangan.</p></div>
-          </article>
-          <article class="home-about-item">
-            <div><h3>Cakupan berita</h3><p>Faisal menyajikan kabar nasional, olahraga, teknologi, internasional, ekonomi, dan gaya hidup dari Indonesia serta dunia.</p></div>
-          </article>
-          <article class="home-about-item">
-            <div><h3>Komitmen</h3><p>Informasi kami rangkum dari sumber yang kredibel. Untuk perkara hukum yang belum diputus pengadilan, kami menjunjung asas praduga tak bersalah.</p></div>
-          </article>
-          <article class="home-about-item">
-            <div><h3>Koreksi &amp; hak jawab</h3><p>Jika menemukan kesalahan atau keberatan atas pemberitaan kami, silakan hubungi kami. Koreksi dicatat terbuka dan hak jawab kami beri ruang.</p></div>
-          </article>
-        </div>
+        <p class="home-about-lead">Portal berita independen yang menyajikan kabar nasional, internasional, teknologi, olahraga, ekonomi, dan gaya hidup dengan bahasa yang mudah dipahami.</p>
         <div class="home-about-actions">
-          <a class="btn btn-primary" href="tentang">Profil lengkap →</a>
-          <a class="btn btn-outline" href="berita">Baca berita →</a>
-          <a class="btn btn-outline" href="mailto:${OWNER_EMAIL}">Hubungi kami →</a>
+          <a class="btn btn-primary" href="tentang">Profil lengkap</a>
+          <a class="btn btn-outline" href="koreksi">Koreksi &amp; hak jawab</a>
+          <a class="btn btn-outline" href="mailto:${OWNER_EMAIL}">Hubungi redaksi</a>
         </div>
       </div>
     </section>`;
+  }
   renderHomeSidebar();
   updateDynamicTime();
 }
