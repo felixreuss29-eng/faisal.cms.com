@@ -680,24 +680,42 @@ body:not([data-admin]) .mobile-nav-btn { margin-top: 16px; border: 1px solid var
 
 /* ---------- Pelengkap header & halaman statis ---------- */
 body:not([data-admin]) .header-util {
-  display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px 14px;
+  display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px 10px;
   min-height: 36px; font-family: var(--font-editorial); font-size: 15px; color: var(--tinta-2);
   margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(136, 118, 94, 0.45);
 }
 body:not([data-admin]) .header-util a,
 body:not([data-admin]) .header-util button,
 body:not([data-admin]) .header-util select {
-  border: 0; border-bottom: 1px solid transparent; background: transparent; padding: 4px 2px;
+  border: 0; background: transparent; padding: 6px 4px;
   font-family: var(--font-editorial); font-size: 15px; cursor: pointer; color: var(--tinta-2);
+  line-height: 1.2;
 }
 body:not([data-admin]) .header-util a:hover,
-body:not([data-admin]) .header-util button:hover { color: var(--aktif); border-color: var(--aktif); }
-body:not([data-admin]) .header-util .btn { border: 1px solid var(--aktif); padding: 7px 14px; color: var(--aktif); min-height: 38px; font-size: 14px; }
-body:not([data-admin]) .header-util .icon-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 34px; min-width: 34px; }
-body:not([data-admin]) .header-util .icon-btn svg { width: 19px; height: 19px; }
+body:not([data-admin]) .header-util button:hover { color: var(--aktif); }
+body:not([data-admin]) .header-util .btn { border: 1px solid var(--aktif); padding: 7px 14px; color: var(--aktif); min-height: 36px; font-size: 13px; letter-spacing: 0.08em; }
+body:not([data-admin]) .header-util .icon-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 36px; min-width: 36px; padding: 6px; border: 1px solid transparent; }
+body:not([data-admin]) .header-util .icon-btn:hover { border-color: var(--garis); }
+body:not([data-admin]) .header-util .icon-btn svg { width: 18px; height: 18px; display: block; }
 body:not([data-admin]) .header-util .notif-silang,
 body:not([data-admin]) .header-util .notif-titik { display: none; }
-body:not([data-admin]) .header-util select { border: 1px solid var(--garis); padding: 5px 8px; min-height: 36px; background: var(--kertas); font-size: 14px; }
+body:not([data-admin]) .header-util .language-wrap { display: inline-flex; align-items: center; }
+body:not([data-admin]) .header-util select {
+  border: 1px solid var(--garis); padding: 6px 28px 6px 10px; min-height: 36px; background: var(--kertas);
+  font-size: 14px; color: var(--tinta); min-width: 132px;
+}
+body:not([data-admin]) .header-util [data-akun-link] {
+  display: inline-flex; align-items: center; gap: 8px; padding: 6px 2px; font-weight: 600; color: var(--tinta);
+}
+body:not([data-admin]) .header-util .akun-avatar {
+  width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--garis);
+  display: inline-flex; align-items: center; justify-content: center; background: var(--kertas-2); color: var(--tinta);
+  flex: 0 0 auto;
+}
+body:not([data-admin]) .header-util .akun-avatar svg { width: 16px; height: 16px; }
+body:not([data-admin]) .header-util [data-akun-teks] { white-space: nowrap; }
 body:not([data-admin]) .menu-toggle { display: none !important; }
 body:not([data-admin]) .header-util > a[href="tentang"],
 body:not([data-admin]) .header-util > a[href="statis"] { display: none; }
@@ -794,6 +812,7 @@ body:not([data-admin]) .mobile-nav {
   body:not([data-admin]) .topbar-tagline { display: none; }
   body:not([data-admin]) .site-nav.vintage-nav { display: none; }
   body:not([data-admin]) .menu-toggle { display: inline-flex !important; }
+  body:not([data-admin]) .header-util [data-theme-toggle] { display: none !important; }
   body:not([data-admin]) .vintage-hero { grid-template-columns: minmax(0, 1fr); }
   body:not([data-admin]) .vintage-hero > * { border-right: 0; border-bottom: 1px solid var(--garis); padding: 22px 20px; }
   body:not([data-admin]) .vintage-hero > *:last-child { border-bottom: 0; }
