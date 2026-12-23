@@ -701,6 +701,31 @@ function iklanHTML(kelas) {
       </span>
     </div>`;
 }
+function eduviaIklanHTML() {
+  return `<aside class=\"eduvia-ad\" aria-label=\"Iklan Eduvia International Education\">
+      <p class=\"eduvia-ad-label\">Iklan</p>
+      <div class=\"eduvia-ad-banner\">
+        <a class=\"eduvia-ad-poster\" href=\"assets/img/iklan-eduvia.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Buka poster Eduvia ukuran penuh\">
+          <img src=\"assets/img/iklan-eduvia.jpg\" alt=\"Poster Eduvia International Education: layanan pendampingan kuliah di Turkiye dari Indonesia sampai ke kampus\" loading=\"lazy\" decoding=\"async\" width=\"1131\" height=\"1600\" />
+        </a>
+        <div class=\"eduvia-ad-content\">
+          <p class=\"eduvia-ad-brand\">Eduvia International Education</p>
+          <h2 class=\"eduvia-ad-title\">Kuliah di T\u00fcrkiye</h2>
+          <p class=\"eduvia-ad-subtitle\">Didampingi dari Indonesia sampai ke kampus</p>
+          <ul class=\"eduvia-ad-points\" aria-label=\"Layanan Eduvia\">
+            <li>Pilih universitas</li>
+            <li>Daftar &amp; administrasi</li>
+            <li>Tempat tinggal</li>
+          </ul>
+          <div class=\"eduvia-ad-actions\">
+            <a class=\"eduvia-ad-btn eduvia-ad-btn--primary\" href=\"https://wa.me/6281286484770?text=Halo%20Eduvia%2C%20saya%20ingin%20konsultasi%20kuliah%20di%20Turkiye\" target=\"_blank\" rel=\"sponsored noopener noreferrer\">Chat WhatsApp Admin 1</a>
+            <a class=\"eduvia-ad-btn eduvia-ad-btn--secondary\" href=\"https://wa.me/6282288745835?text=Halo%20Eduvia%2C%20saya%20ingin%20konsultasi%20kuliah%20di%20Turkiye\" target=\"_blank\" rel=\"sponsored noopener noreferrer\">Chat WhatsApp Admin 2</a>
+          </div>
+          <a class=\"eduvia-ad-poster-link\" href=\"assets/img/iklan-eduvia.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Lihat poster</a>
+        </div>
+      </div>
+    </aside>`;
+}
 function renderHomeSidebar() {
   const populer = document.querySelector('#side-populer');
   const terbaru = document.querySelector('#side-terbaru');
@@ -761,6 +786,7 @@ function renderHome() {
   hero.innerHTML = `
     ${iklanHTML('ad-leaderboard')}
     ${tentangHTML}
+    ${eduviaIklanHTML()}
     <section class="vintage-hero" aria-label="Sorotan utama Faisal News">${sorotan}</section>`;
 
   const aboutHost = document.querySelector('#home-about');

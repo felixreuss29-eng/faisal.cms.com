@@ -508,3 +508,70 @@ body:not([data-admin]) .lead { min-width: 0; overflow-wrap: anywhere; word-break
   body:not([data-admin]) .category-band h1 { font-size: 36px; }
   body:not([data-admin]) .category-band p { font-size: 17px; }
 }
+
+  /* ---------- Iklan Eduvia ---------- */
+  body:not([data-admin]) .eduvia-ad-label {
+    font-family: var(--font-pendukung);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: #1a1a1a;
+    text-align: center;
+    margin: 0 0 8px;
+  }
+  body:not([data-admin]) .eduvia-ad-banner {
+    background: linear-gradient(135deg, #0f2f5c 0%, #163a6b 48%, #1c4678 100%);
+    border: 1px solid #c8a24a;
+    color: #f8f3e8;
+  }
+  body:not([data-admin]) .eduvia-ad-brand {
+    color: #f0d78a;
+  }
+  body:not([data-admin]) .eduvia-ad-title {
+    font-family: var(--font-judul);
+    color: #fffaf0;
+  }
+  body:not([data-admin]) .eduvia-ad-subtitle {
+    color: #e7dcc5;
+  }
+  body:not([data-admin]) .eduvia-ad-points li {
+    color: #f6efe0;
+  }
+  body:not([data-admin]) a.eduvia-ad-btn {
+    text-decoration: none;
+  }
+  body:not([data-admin]) a.eduvia-ad-btn.eduvia-ad-btn--primary {
+    background: #d4af5a;
+    color: #16355f;
+    border-color: #d4af5a;
+  }
+  body:not([data-admin]) a.eduvia-ad-btn.eduvia-ad-btn--primary:hover {
+    background: #e0bf72;
+    color: #102a4d;
+  }
+  body:not([data-admin]) a.eduvia-ad-btn.eduvia-ad-btn--secondary {
+    background: transparent;
+    color: #f8f3e8;
+    border-color: rgba(248, 243, 232, 0.72);
+  }
+  body:not([data-admin]) a.eduvia-ad-btn.eduvia-ad-btn--secondary:hover {
+    background: rgba(248, 243, 232, 0.1);
+    color: #fffaf0;
+    border-color: #f8f3e8;
+  }
+  body:not([data-admin]) a.eduvia-ad-poster-link {
+    color: #f0d78a;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  body:not([data-admin]) a.eduvia-ad-poster-link:hover {
+    color: #fff3bf;
+  }
+  body:not([data-admin]) .eduvia-ad-poster {
+    background: #d9ccb0;
+  }
+  body:not([data-admin]) .eduvia-ad-poster img {
+    background: #f3ead8;
+    border-color: rgba(15, 47, 92, 0.12);
+  }
