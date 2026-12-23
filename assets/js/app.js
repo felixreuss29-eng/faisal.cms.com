@@ -354,7 +354,7 @@ function renderHeader(active = 'Beranda') {
     </div>
     <div class="vintage-masthead">
       <div class="wrap">
-        <div class="masthead-ornamen">${PENA_SVG}<span>Edisi Digital · Jakarta</span></div>
+        <div class="masthead-ornamen">${PENA_SVG}<span>Koran Digital · Jakarta</span></div>
         <a class="brand-vintage" href="./" aria-label="Faisal News — beranda">FAISAL NEWS</a>
         <span class="brand-domain">faisalnews.web.id</span>
         <div class="masthead-dateline" aria-label="Info edisi">
