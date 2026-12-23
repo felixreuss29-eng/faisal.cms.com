@@ -383,15 +383,6 @@ function renderHeader(active = 'Beranda') {
         </div>
       </div>
 
-      <div class="fn-infobar">
-        <div class="wrap fn-infobar-inner">
-          <span>Koran Digital Indonesia</span>
-          <span class="fn-dot" aria-hidden="true"></span>
-          <span>Edisi Digital</span>
-          <span class="fn-dot" aria-hidden="true"></span>
-          <span>faisalnews.web.id</span>
-        </div>
-      </div>
     </div>
 
     <nav class="mobile-nav hidden" aria-label="Navigasi mobile">
