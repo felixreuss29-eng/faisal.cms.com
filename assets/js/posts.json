@@ -1,6 +1,49 @@
 {
   "posts": [
     {
+      "id": "post-1798080000001",
+      "title": "PBB Sebut Ada Kemajuan Pembahasan Pembukaan Kembali Selat Hormuz",
+      "category": "Internasional",
+      "excerpt": "PBB menyebut ada kemajuan jelas dalam pembahasan kerangka kerja untuk memulihkan lalu lintas pelayaran di Selat Hormuz setelah pertemuan pejabat UNOPS dengan Menteri Luar Negeri Iran. Selat itu merupakan jalur utama ekspor minyak dan gas dunia.",
+      "image": "upload/post-1798080000001.jpg",
+      "alt": "Gedung Perserikatan Bangsa-Bangsa (PBB) di New York, Amerika Serikat.",
+      "sumberRujukan": "ANTARA News � https://www.antaranews.com/berita/5933774/pbb-ungkap-kemajuan-pembahasan-soal-pembukaan-kembali-selat-hormuz",
+      "kreditFoto": "ANTARA/Anadolu (via ANTARA) � foto Gedung PBB New York",
+      "author": {
+        "name": "Faisal Akbar",
+        "role": "Pemilik",
+        "photo": "pemilik-profil-rapi.jpg"
+      },
+      "published": "2026-12-23T02:30:00.000Z",
+      "updated": "2026-12-23T02:30:00.000Z",
+      "body": [
+        {
+          "type": "p",
+          "text": "Perserikatan Bangsa-Bangsa (PBB) menyampaikan adanya kemajuan dalam pembahasan kerangka kerja untuk memulihkan lalu lintas pelayaran di Selat Hormuz. Keterangan itu disampaikan Wakil Juru Bicara PBB Farhan Haq pada Selasa (22/12/2026), sebagaimana dilaporkan ANTARA."
+        },
+        {
+          "type": "p",
+          "text": "Haq menyebut Kepala Kantor PBB untuk Layanan Proyek (UNOPS) bertemu Menteri Luar Negeri Iran Abbas Araghchi dan menyampaikan bahwa terdapat kemajuan yang jelas dalam pembahasan mekanisme yang diusulkan PBB untuk Selat Hormuz. PBB juga menyatakan harapan agar situasi di kawasan tersebut dapat segera mereda."
+        },
+        {
+          "type": "h2",
+          "text": "Jalur energi penting dunia"
+        },
+        {
+          "type": "p",
+          "text": "Selat Hormuz merupakan jalur utama pengiriman minyak dan gas alam cair dunia. Lalu lintas pelayaran di selat tersebut terganggu parah sejak dimulainya operasi militer Amerika Serikat dan Israel terhadap Iran pada 28 Februari."
+        },
+        {
+          "type": "p",
+          "text": "Teheran menyatakan akan tetap memberlakukan pembatasan hingga tuntutannya terpenuhi, termasuk pencabutan blokade dan sanksi oleh Amerika Serikat. Meski sejumlah kapal masih dapat melintas, lalu lintas pelayaran di selat tersebut masih jauh di bawah tingkat sebelum konflik."
+        },
+        {
+          "type": "p",
+          "text": "Perkembangan ini menjadi perhatian global karena gangguan di Selat Hormuz berdampak pada pasokan energi dan stabilitas ekonomi. Pihak-pihak terkait masih membahas mekanisme agar pelayaran dapat kembali normal."
+        }
+      ]
+    },
+    {
       "id": "post-1797759900000",
       "title": "BMKG Ingatkan Hujan Lebat Jabodetabek hingga Senin, Banjir Jakarta Surut dalam 4 Jam",
       "category": "Nasional",

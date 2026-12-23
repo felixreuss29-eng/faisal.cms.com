@@ -66,7 +66,7 @@ function artikelStatik(a) {
           <h1>${esc(a.title)}</h1>
           <p class="article-lead">${esc(a.excerpt)}</p>
           <div class="byline">
-            <div class="byline-waktu meta"><span class="byline-author">Oleh <b>${esc(penulis)}</b></span><span>${esc(waktuTerbit(a.published))}</span> · <b>${menitBaca(a.body)} menit baca</b></div>
+            <div class="byline-waktu meta"><span>${esc(waktuTerbit(a.published))}</span> � <b>${menitBaca(a.body)} menit baca</b></div>
             <div class="share"><span>Bagikan</span><a href="${esc('https://api.whatsapp.com/send?text=' + encodeURIComponent(pesan))}" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp — bagikan artikel lewat WhatsApp">WhatsApp</a><a href="${esc('https://t.me/share/url?url=' + encodeURIComponent(alamat) + '&text=' + encodeURIComponent(a.title))}" target="_blank" rel="noopener noreferrer" aria-label="Telegram — bagikan artikel lewat Telegram">Telegram</a><a href="${esc('mailto:?subject=' + encodeURIComponent(a.title) + '&body=' + encodeURIComponent(alamat))}" aria-label="Email — bagikan lewat email">Email</a><a href="#" data-bagikan="link" aria-label="Link — salin tautan artikel">Link</a></div>
           </div>
           <div class="postingan-info">
