@@ -162,14 +162,14 @@ function tombolIkuti(nama, kelas = 'btn btn-outline btn-follow', denganJumlah = 
   const jumlah = denganJumlah
     ? `<span class="meta follow-count" data-jumlah-ikuti="${esc(id)}">— pengikut</span>`
     : '';
-  return `${jumlah}<button class="${kelas}" type="button" data-follow="${esc(id)}" aria-pressed="${aktif}" aria-label="${aktif ? 'Berhenti mengikuti ' : 'Ikuti '}${esc(id)}">${aktif ? '? Mengikuti' : '+ Ikuti'}</button>`;
+  return `${jumlah}<button class="${kelas}" type="button" data-follow="${esc(id)}" aria-pressed="${aktif}" aria-label="${aktif ? 'Berhenti mengikuti ' : 'Ikuti '}${esc(id)}">${aktif ? '✓ Mengikuti' : '+ Ikuti'}</button>`;
 }
 function sinkronTombolIkuti(nama, aktif) {
   document.querySelectorAll('[data-follow]').forEach((b) => {
     if (b.dataset.follow !== nama) return;
     b.setAttribute('aria-pressed', String(aktif));
     b.setAttribute('aria-label', (aktif ? 'Berhenti mengikuti ' : 'Ikuti ') + nama);
-    b.textContent = aktif ? '? Mengikuti' : '+ Ikuti';
+    b.textContent = aktif ? '✓ Mengikuti' : '+ Ikuti';
   });
 }
 function perbaruiJumlahIkuti(nama, jumlah) {
@@ -375,7 +375,7 @@ function renderHeader(active = 'Beranda') {
             <select id="pilih-bahasa" data-bahasa aria-label="Pilih bahasa" title="Terjemahan otomatis; teks asli tetap bahasa Indonesia."></select>
           </div>
           <a class="btn btn-outline" href="donasi">Dukungan</a>
-          <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-label="Buka menu" aria-expanded="false">?</button>
+          <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-label="Buka menu" aria-expanded="false">☰</button>
         </div>
       </div>
       <nav class="site-nav vintage-nav" aria-label="Navigasi utama">
@@ -385,7 +385,7 @@ function renderHeader(active = 'Beranda') {
     <nav class="mobile-nav hidden" aria-label="Navigasi mobile">
       <div class="mobile-nav-head">
         <span class="brand-name">FAISAL NEWS</span>
-        <button class="icon-btn" type="button" data-menu-tutup aria-label="Tutup menu">?</button>
+        <button class="icon-btn" type="button" data-menu-tutup aria-label="Tutup menu">✕</button>
       </div>
       ${NAV.map((n) => `<a href="${NAV_HREF[n]}">${n}</a>`).join('')}
       ${NAV_CADANGAN.map(([label, href]) => `<a href="${href}">${label}</a>`).join('')}
@@ -401,7 +401,7 @@ function renderHeader(active = 'Beranda') {
       <div class="wrap" style="display:flex;align-items:center;gap:14px;width:100%">
         <span class="ticker-label">KABAR</span>
         <div class="ticker-viewport"><div class="ticker-track" data-ticker></div></div>
-        <button class="ticker-toggle" type="button" data-ticker-toggle aria-label="Jeda berita berjalan" aria-pressed="false">??</button>
+        <button class="ticker-toggle" type="button" data-ticker-toggle aria-label="Jeda berita berjalan" aria-pressed="false">❚❚</button>
       </div>
     </div>`;
   host.querySelector('[data-search-form]').addEventListener('submit', (e) => {
@@ -620,7 +620,7 @@ function initTickerToggle() {
     const jeda = baris.classList.toggle('dijeda');
     tombol.setAttribute('aria-pressed', String(jeda));
     tombol.setAttribute('aria-label', jeda ? 'Lanjutkan berita berjalan' : 'Jeda berita berjalan');
-    tombol.textContent = jeda ? '?' : '??';
+    tombol.textContent = jeda ? '▶' : '❚❚';
   });
 }
 function muatBerita() {
@@ -670,7 +670,7 @@ function cardHTML(a) {
     ${a.sumberRujukan ? `<p class="postingan-sumber">Dirangkum dari: ${esc(sumberPostingan(a))}</p>` : ''}
     <div class="card-meta">
       <span class="meta card-time" data-relative="${a.published}">${waktuRelatif(a.published)}</span>
-      <a class="card-read" href="${alamat}">Baca selengkapnya <span aria-hidden="true">?</span></a>
+      <a class="card-read" href="${alamat}">Baca selengkapnya <span aria-hidden="true">→</span></a>
     </div>
   </article>`;
 }
