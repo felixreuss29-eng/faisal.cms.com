@@ -696,9 +696,9 @@ function iklanHTML(kelas) {
         <span class="ad-kicker">IKUTI &amp; KUNJUNGI FAISAL</span>
       </span>
       <span class="ad-links">
-        <a class="btn" href="https://www.instagram.com/faisalakbar0423/" target="_blank" rel="noopener noreferrer" aria-label="Buka Instagram Faisal">Instagram ?</a>
-        <a class="btn" href="https://www.tiktok.com/@wangtaouzi0411" target="_blank" rel="noopener noreferrer" aria-label="Buka TikTok Faisal (@wangtaouzi0411)">TikTok ?</a>
-        <a class="btn" href="https://portofolio.faisalnews.web.id/" target="_blank" rel="noopener noreferrer" aria-label="Buka portofolio Faisal">Portofolio ?</a>
+        <a class="btn" href="https://www.instagram.com/faisalakbar0423/" target="_blank" rel="noopener noreferrer" aria-label="Buka Instagram Faisal">Instagram ↗</a>
+        <a class="btn" href="https://www.tiktok.com/@wangtaouzi0411" target="_blank" rel="noopener noreferrer" aria-label="Buka TikTok Faisal (@wangtaouzi0411)">TikTok ↗</a>
+        <a class="btn" href="https://portofolio.faisalnews.web.id/" target="_blank" rel="noopener noreferrer" aria-label="Buka portofolio Faisal">Portofolio ↗</a>
       </span>
     </div>`;
 }
