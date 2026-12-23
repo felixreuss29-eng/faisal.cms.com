@@ -389,13 +389,23 @@ button { cursor: pointer; }
   color: #fff3bf;
 }
 @media (max-width: 760px) {
-  .eduvia-ad { margin: 18px auto 4px; }
-  .eduvia-ad-banner { grid-template-columns: 1fr; }
-  .eduvia-ad-poster { padding: 10px; }
-  .eduvia-ad-poster img { min-height: 160px; max-height: 240px; }
-  .eduvia-ad-content { padding: 18px 16px 16px; }
-  .eduvia-ad-actions { flex-direction: column; align-items: stretch; }
-  .eduvia-ad-btn { width: 100%; }
+  .eduvia-ad { margin: 14px auto 4px; }
+  .eduvia-ad-banner {
+    grid-template-columns: 112px minmax(0, 1fr);
+    align-items: stretch;
+  }
+  .eduvia-ad-poster { padding: 8px; }
+  .eduvia-ad-poster img { min-height: 120px; max-height: 150px; }
+  .eduvia-ad-content { padding: 14px 12px 12px; gap: 6px; }
+  .eduvia-ad-brand { font-size: 9px; letter-spacing: .12em; }
+  .eduvia-ad-title { font-size: 22px; }
+  .eduvia-ad-subtitle { font-size: 12px; line-height: 1.45; }
+  .eduvia-ad-points { gap: 4px 10px; margin-top: 2px; }
+  .eduvia-ad-points li { font-size: 11px; padding-left: 14px; }
+  .eduvia-ad-points li::before { width: 6px; height: 6px; top: 0.5em; }
+  .eduvia-ad-actions { flex-direction: column; align-items: stretch; gap: 8px; margin-top: 6px; }
+  .eduvia-ad-btn { width: 100%; min-height: 40px; padding: 9px 10px; font-size: 12px; }
+  .eduvia-ad-poster-link { font-size: 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .eduvia-ad-btn { transition: none; }
