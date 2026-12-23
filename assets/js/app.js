@@ -759,7 +759,8 @@ function renderHomeSidebar() {
 function renderHome() {
   const hero = document.querySelector('#hero');
   if (!hero) return;
-  hero.innerHTML = '';
+  hero.innerHTML = `
+    ${iklanHTML('ad-leaderboard')}`;
 
   const aboutHost = document.querySelector('#home-about');
   if (aboutHost) aboutHost.innerHTML = '';
