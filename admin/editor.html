@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="id">
 <head>
   <meta charset="utf-8" />
@@ -9,7 +9,7 @@
   <link rel="manifest" href="../site.webmanifest?v=32" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex, nofollow, noarchive" />
-  <title>Editor Artikel — Faisal CMS</title>
+  <title>Editor Artikel â€” Faisal CMS</title>
   <meta name="description" content="Editor naskah dan alur persetujuan artikel Faisal CMS." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,22 +21,22 @@
     <aside class="admin-sidebar">
       <span class="brand-name">Faisal CMS</span>
       <nav aria-label="Navigasi admin">
-        <a href="dasbor.html">▦ Dasbor</a><a href="daftar-artikel.html">▤ Artikel</a><a class="active" href="editor.html">✎ Editor</a>
-        <a href="posting.html">↑ Tulis Postingan</a><a href="../">← Lihat situs</a>
+        <a href="dasbor.html">â–¦ Dasbor</a><a href="daftar-artikel.html">â–¤ Artikel</a><a class="active" href="editor.html">âœŽ Editor</a>
+        <a href="posting.html">â†‘ Tulis Postingan</a><a href="../">â† Lihat situs</a>
       </nav>
     </aside>
     <div class="admin-main">
-      <header class="admin-topbar"><button class="icon-btn" type="button" data-sidebar-toggle aria-label="Ciutkan sidebar" aria-expanded="true">☰</button><h1>Editor Artikel</h1><div class="spacer"></div><span class="badge draft">Draf</span><button class="btn btn-outline" data-toast="Draf tersimpan">Simpan draf</button><button class="btn btn-primary" id="kirim-review">Kirim review</button></header>
+      <header class="admin-topbar"><button class="icon-btn" type="button" data-sidebar-toggle aria-label="Ciutkan sidebar" aria-expanded="true">â˜°</button><h1>Editor Artikel</h1><div class="spacer"></div><span class="badge draft">Draf</span><button class="btn btn-outline" data-toast="Draf tersimpan">Simpan draf</button><button class="btn btn-primary" id="kirim-review">Kirim review</button></header>
       <main class="admin-content">
-        <nav class="breadcrumb" aria-label="Breadcrumb">Admin › Artikel › Editor</nav>
+        <nav class="breadcrumb" aria-label="Breadcrumb">Admin â€º Artikel â€º Editor</nav>
         <div class="panel" style="margin-bottom:18px"><p class="meta"><strong>Catatan:</strong> halaman ini adalah pratinjau alur penulisan. Untuk menerbitkan tulisan ke website, gunakan <a href="posting.html">Tulis Postingan</a>.</p></div>
         <div class="admin-card" style="margin-top:0">
           <div class="form-field"><label for="judul">Judul</label><input id="judul" value="KPU Tetapkan Jadwal Pilkada 2027, Ini Rangkaian Tahapannya" /></div>
           <div class="form-field"><label for="ringkasan">Ringkasan</label><input id="ringkasan" value="Kalender pemilihan kepala daerah berikutnya mencakup pencalonan hingga pelantikan." /></div>
-          <div class="form-field"><label for="sumber">Sumber rujukan <span aria-hidden="true">*</span></label><input id="sumber" placeholder="Contoh: KPU RI — https://www.kpu.go.id/…" required /><span class="meta">Wajib sebelum kirim review. Dicantumkan sebagai “Dirangkum dari: …” pada artikel yang terbit.</span></div>
+          <div class="form-field"><label for="sumber">Sumber rujukan <span aria-hidden="true">*</span></label><input id="sumber" placeholder="Contoh: KPU RI â€” https://www.kpu.go.id/â€¦" required /><span class="meta">Wajib sebelum kirim review. Dicantumkan sebagai â€œDirangkum dari: â€¦â€ pada artikel yang terbit.</span></div>
           <div class="form-field"><label for="kredit">Kredit foto (opsional)</label><input id="kredit" placeholder="Contoh: Dokumentasi Faisal / Nama fotografer" /><span class="meta">Isi hanya jika Anda memiliki izin penggunaan foto tersebut. Foto dari pihak lain tidak diunggah ulang tanpa izin.</span></div>
           <div class="form-field"><label for="kategori">Kategori</label><select id="kategori"><option>Nasional</option><option>Olahraga</option><option>Teknologi</option><option>Internasional</option><option>Pendidikan</option></select></div>
-          <div class="form-field"><label for="isi">Isi artikel</label><textarea id="isi">Komisi Pemilihan Umum telah menetapkan kalender penyelenggaraan pemilihan kepala daerah tahun 2027, mulai dari pemutakhiran data pemilih hingga pelantikan kepala daerah terpilih.</textarea><span class="meta">Tulis rangkuman dengan bahasa sendiri; jangan salin isi sumber secara utuh. Untuk perkara hukum yang belum diputus, gunakan kata “diduga” dan sebutkan sumber keterangan. Estimasi baca: <b id="estimasi-baca">— menit baca</b> · dihitung otomatis dari jumlah kata.</span></div>
+          <div class="form-field"><label for="isi">Isi artikel</label><textarea id="isi">Komisi Pemilihan Umum telah menetapkan kalender penyelenggaraan pemilihan kepala daerah tahun 2027, mulai dari pemutakhiran data pemilih hingga pelantikan kepala daerah terpilih.</textarea><span class="meta">Tulis rangkuman dengan bahasa sendiri; jangan salin isi sumber secara utuh. Untuk perkara hukum yang belum diputus, gunakan kata â€œdidugaâ€ dan sebutkan sumber keterangan. Estimasi baca: <b id="estimasi-baca">â€” menit baca</b> Â· dihitung otomatis dari jumlah kata.</span></div>
           <span class="error hidden" id="editor-error" role="alert">Sumber rujukan wajib diisi sebelum artikel dikirim untuk review.</span>
         </div>
         <section class="admin-card">
@@ -44,8 +44,8 @@
           <table><thead><tr><th>Tahap</th><th>Oleh</th><th>Waktu</th><th>Status</th></tr></thead><tbody>
             <tr><td>Draf</td><td>Faisal Akbar</td><td><span data-relative="2026-11-25T04:10:00+07:00"></span></td><td><span class="badge published">Selesai</span></td></tr>
             <tr><td>Review</td><td>Faisal Akbar</td><td><span data-relative="2026-11-25T06:00:00+07:00"></span></td><td><span class="badge review">Menunggu</span></td></tr>
-            <tr><td>Disetujui</td><td>Redaktur Pelaksana</td><td>—</td><td><span class="badge draft">Belum</span></td></tr>
-            <tr><td>Terbit</td><td>Penerbit</td><td>—</td><td><span class="badge draft">Belum</span></td></tr>
+            <tr><td>Disetujui</td><td>Redaktur Pelaksana</td><td>â€”</td><td><span class="badge draft">Belum</span></td></tr>
+            <tr><td>Terbit</td><td>Penerbit</td><td>â€”</td><td><span class="badge draft">Belum</span></td></tr>
           </tbody></table>
         </section>
       </main>
@@ -55,7 +55,7 @@
   <script src="../assets/js/supabase-config.js?v=107"></script>
   <script src="../assets/js/config.js?v=107"></script>
   <script src="../assets/js/supabase.js?v=107"></script>
-  <script src="../assets/js/data.js?v=107"></script><script src="../assets/js/app.js?v=111"></script>
+  <script src="../assets/js/data.js?v=107"></script><script src="../assets/js/app.js?v=112"></script>
   <script>
   (function () {
     var tombol = document.getElementById('kirim-review');

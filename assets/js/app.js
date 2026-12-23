@@ -1,5 +1,5 @@
 /* ============================================================
-   Faisal ó perilaku web statis (GitHub Pages ready)
+   Faisal ‚Äî perilaku web statis (GitHub Pages ready)
    ============================================================ */
 
 const WPM = 200;
@@ -57,7 +57,7 @@ function infoPostinganHTML(a, ringkas = false) {
   const diperbarui = formatWaktuTerbit(a.updated || a.published);
   return `<div class="postingan-info${ringkas ? ' ringkas' : ''}">
     <span>Dirangkum dari: <strong>${esc(sumberPostingan(a))}</strong></span>
-    <span>Diterbitkan: ${esc(terbit)} ∑ Diperbarui: ${esc(diperbarui)}</span>
+    <span>Diterbitkan: ${esc(terbit)} ¬∑ Diperbarui: ${esc(diperbarui)}</span>
   </div>`;
 }
 function jumlahKata(blocks) {
@@ -70,7 +70,7 @@ function readingMinutes(blocks) {
 function updateDynamicTime() {
   const sekarang = new Date();
   document.querySelectorAll('[data-clock]').forEach((el) => {
-    el.textContent = `${formatTanggal(sekarang)}  ∑  ${formatJam(sekarang)} WIB`;
+    el.textContent = `${formatTanggal(sekarang)}  ¬∑  ${formatJam(sekarang)} WIB`;
   });
   document.querySelectorAll('[data-relative]').forEach((el) => {
     el.textContent = waktuRelatif(el.dataset.relative, sekarang);
@@ -160,7 +160,7 @@ function tombolIkuti(nama, kelas = 'btn btn-outline btn-follow', denganJumlah = 
   const id = String(nama || 'Faisal').trim() || 'Faisal';
   const aktif = !!bacaIkuti()[id];
   const jumlah = denganJumlah
-    ? `<span class="meta follow-count" data-jumlah-ikuti="${esc(id)}">ó pengikut</span>`
+    ? `<span class="meta follow-count" data-jumlah-ikuti="${esc(id)}">‚Äî pengikut</span>`
     : '';
   return `${jumlah}<button class="${kelas}" type="button" data-follow="${esc(id)}" aria-pressed="${aktif}" aria-label="${aktif ? 'Berhenti mengikuti ' : 'Ikuti '}${esc(id)}">${aktif ? '? Mengikuti' : '+ Ikuti'}</button>`;
 }
@@ -174,7 +174,7 @@ function sinkronTombolIkuti(nama, aktif) {
 }
 function perbaruiJumlahIkuti(nama, jumlah) {
   const angka = jumlah === null || jumlah === undefined ? NaN : Number(jumlah);
-  const teks = Number.isFinite(angka) && angka >= 0 ? `${angka} pengikut` : 'ó pengikut';
+  const teks = Number.isFinite(angka) && angka >= 0 ? `${angka} pengikut` : '‚Äî pengikut';
   document.querySelectorAll('[data-jumlah-ikuti]').forEach((el) => {
     if (el.dataset.jumlahIkuti === nama) el.textContent = teks;
   });
@@ -346,7 +346,7 @@ function renderHeader(active = 'Beranda') {
           </div>
           <form class="vintage-cari" data-search-form role="search">
             <label class="sr-only" for="site-search">Cari berita</label>
-            <input id="site-search" type="search" placeholder="Cari beritaÖ" />
+            <input id="site-search" type="search" placeholder="Cari berita‚Ä¶" />
             <button type="submit">Cari</button>
           </form>
         </div>
@@ -355,7 +355,7 @@ function renderHeader(active = 'Beranda') {
     <div class="vintage-masthead">
       <div class="wrap">
         <div class="masthead-ornamen">${PENA_SVG}<span>Koran Digital</span></div>
-        <a class="brand-vintage" href="./" aria-label="Faisal News ó beranda">FAISAL NEWS</a>
+        <a class="brand-vintage" href="./" aria-label="Faisal News ‚Äî beranda">FAISAL NEWS</a>
         <span class="brand-domain">faisalnews.web.id</span>
         <div class="masthead-dateline" aria-label="Info edisi">
           <span>Vol. 1</span>
@@ -461,7 +461,7 @@ function renderFooter() {
           <div>
             <span class="brand-name">FAISAL NEWS</span>
             <span class="brand-domain">faisalnews.web.id</span>
-            <span class="footer-slogan">Faisal News ó Karena Informasi adalah Kekuatan.</span>
+            <span class="footer-slogan">Faisal News ‚Äî Karena Informasi adalah Kekuatan.</span>
             <p class="footer-kontak">Kontak: <a href="mailto:${OWNER_EMAIL}">${OWNER_EMAIL}</a><br />Redaksi menerima saran, koreksi, dan hak jawab.</p>
             ${sosial}
             <a class="footer-translate" href="https://translate.google.com/translate?sl=id&amp;tl=en&amp;u=${encodeURIComponent(location.href)}">Terjemahkan halaman (semua bahasa)</a>
@@ -470,7 +470,7 @@ function renderFooter() {
           ${cols.map(([t, links]) => `<div><h3>${t}</h3><ul>${links.map((l) => `<li><a href="${hrefFooter(l)}" ${eksternal(l) ? 'target="_blank" rel="noopener noreferrer"' : ''}>${l}</a></li>`).join('')}</ul></div>`).join('')}
         </div>
         <div class="footer-bottom">
-          <span>© 2026 Faisal News ∑ Faisal Akbar. Seluruh hak dilindungi.</span>
+          <span>¬© 2026 Faisal News ¬∑ Faisal Akbar. Seluruh hak dilindungi.</span>
           <span>Seluruh berita ditulis dan diterbitkan oleh Faisal.</span>
         </div>
       </div>
@@ -604,7 +604,7 @@ function perbaruiTicker() {
     .slice(0, 6)
     .map((a) => ({ judul: a.title, id: a.id }));
   if (!daftar.length) return;
-  const isi = daftar.map((x) => `<a class="ticker-item" href="artikel/${encodeURIComponent(x.id)}/">${esc(x.judul)}</a><span class="ticker-dot" aria-hidden="true">ï</span>`).join('');
+  const isi = daftar.map((x) => `<a class="ticker-item" href="artikel/${encodeURIComponent(x.id)}/">${esc(x.judul)}</a><span class="ticker-dot" aria-hidden="true">‚Ä¢</span>`).join('');
   // Dua grup identik supaya animasi -50% kembali mulus tanpa jeda.
   // Grup kedua semi-transparan untuk pembaca layar, jadi tautannya tidak bisa difokuskan.
   const isiPasif = isi.replace(/<a /g, '<a tabindex="-1" ');
@@ -681,7 +681,7 @@ function rankedArtikelHTML(daftar, label = 'Faisal') {
     const alamat = `artikel/${encodeURIComponent(a.id)}/`;
     return `<li><span class="rank">${String(i + 1).padStart(2, '0')}</span><div class="ranked-thumb">
       <a href="${alamat}"><img src="${gambarArtikel(a)}"${a.imageFit === 'contain' ? ' class="foto-penuh"' : ''} alt="Thumbnail ${esc(a.title)}" loading="lazy" /></a>
-      <div><h3><a href="${alamat}">${esc(a.title)}</a></h3><span class="meta">${esc(label)} ∑ <span data-relative="${a.published}">${waktuRelatif(a.published)}</span></span></div>
+      <div><h3><a href="${alamat}">${esc(a.title)}</a></h3><span class="meta">${esc(label)} ¬∑ <span data-relative="${a.published}">${waktuRelatif(a.published)}</span></span></div>
     </div></li>`;
   }).join('')}</ol>`;
 }
@@ -710,7 +710,7 @@ function eduviaIklanHTML() {
         </a>
         <div class=\"eduvia-ad-content\">
           <p class=\"eduvia-ad-brand\">Eduvia International Education</p>
-          <h2 class=\"eduvia-ad-title\">Kuliah di T\u00fcrkiye</h2>
+          <h2 class=\"eduvia-ad-title\">Kuliah di T√ºrkiye</h2>
           <p class=\"eduvia-ad-subtitle\">Didampingi dari Indonesia sampai ke kampus</p>
           <ul class=\"eduvia-ad-points\" aria-label=\"Layanan Eduvia\">
             <li>Pilih universitas</li>
@@ -753,12 +753,12 @@ function renderHome() {
       <figcaption>Foto: ${esc(kreditFoto(utama))}</figcaption>
     </figure>
     <div class="hero-copy">
-      <span class="kicker">${esc(utama.category)} ∑ Berita Utama</span>
+      <span class="kicker">${esc(utama.category)} ¬∑ Berita Utama</span>
       <h2><a href="${alamat}">${esc(utama.title)}</a></h2>
       <p class="article-lead">${esc(utama.excerpt || 'Baca rangkuman lengkap di Faisal News.')}</p>
       <div class="hero-byline">
         <span class="meta" data-relative="${utama.published}">${waktuRelatif(utama.published)}</span>
-        <span class="meta-sep" aria-hidden="true">∑</span>
+        <span class="meta-sep" aria-hidden="true">¬∑</span>
         <span class="meta" data-reading="${utama.id}">${readingMinutes(utama.body)} menit baca</span>
       </div>
       <a class="baca-lanjut" href="${alamat}">Baca selengkapnya <span aria-hidden="true">?</span></a>
@@ -813,7 +813,7 @@ function renderArticle() {
     return;
   }
   document.body.dataset.page = KATEGORI.includes(a.category) ? a.category : 'Beranda';
-  document.title = `${a.title} ó Faisal`;
+  document.title = `${a.title} ‚Äî Faisal`;
   document.querySelectorAll('.site-nav a, .mobile-nav a').forEach((link) => {
     if (link.textContent.trim() === a.category) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
@@ -826,13 +826,13 @@ function renderArticle() {
     : `Penulis Faisal. ${peran}.`;
   const isi = a.body.map((b) => {
     if (b.type === 'h2') return `<h2>${esc(b.text)}</h2>`;
-    if (b.type === 'quote') return `<blockquote class="pull-quote"><p>ì${esc(b.text)}î</p><cite>ó ${esc(b.cite)}</cite></blockquote>`;
+    if (b.type === 'quote') return `<blockquote class="pull-quote"><p>‚Äú${esc(b.text)}‚Äù</p><cite>‚Äî ${esc(b.cite)}</cite></blockquote>`;
     // CMS menerima satu baris per paragraf. Pisahkan juga bila penulis
     // menekan Enter sekali agar artikel tidak jadi satu blok panjang.
     return String(b.text).split(/\n+/).map((bagian) => `<p>${esc(bagian.trim())}</p>`).join('');
   }).join('');
   host.innerHTML = `
-    <div class="breadcrumb"><a href="./">Beranda</a> õ <a href="kategori?k=${encodeURIComponent(a.category)}">${esc(a.category)}</a> õ ${esc(a.title)}</div>
+    <div class="breadcrumb"><a href="./">Beranda</a> ‚Ä∫ <a href="kategori?k=${encodeURIComponent(a.category)}">${esc(a.category)}</a> ‚Ä∫ ${esc(a.title)}</div>
     <div class="article-layout">
       <div>
         <header class="article-head">
@@ -840,8 +840,8 @@ function renderArticle() {
           <h1>${esc(a.title)}</h1>
           <p class="article-lead">${esc(a.excerpt)}</p>
           <div class="byline">
-            <div class="byline-waktu meta"><span>${esc(formatWaktuTerbit(a.published))}</span> ∑ <b data-reading="${a.id}">${readingMinutes(a.body)} menit baca</b></div>
-            <div class="share"><span>Bagikan</span><a href="#" data-bagikan="whatsapp" aria-label="WhatsApp ó bagikan artikel lewat WhatsApp">WhatsApp</a><a href="#" data-bagikan="telegram" aria-label="Telegram ó bagikan artikel lewat Telegram">Telegram</a><a href="#" data-bagikan="email" aria-label="Email ó bagikan lewat email">Email</a><a href="#" data-bagikan="link" aria-label="Link ó salin tautan artikel">Link</a></div>
+            <div class="byline-waktu meta"><span>${esc(formatWaktuTerbit(a.published))}</span> ¬∑ <b data-reading="${a.id}">${readingMinutes(a.body)} menit baca</b></div>
+            <div class="share"><span>Bagikan</span><a href="#" data-bagikan="whatsapp" aria-label="WhatsApp ‚Äî bagikan artikel lewat WhatsApp">WhatsApp</a><a href="#" data-bagikan="telegram" aria-label="Telegram ‚Äî bagikan artikel lewat Telegram">Telegram</a><a href="#" data-bagikan="email" aria-label="Email ‚Äî bagikan lewat email">Email</a><a href="#" data-bagikan="link" aria-label="Link ‚Äî salin tautan artikel">Link</a></div>
           </div>
           ${dariAdmin ? infoPostinganHTML(a) : ''}
         </header>
@@ -855,7 +855,7 @@ function renderArticle() {
             <label class="sr-only" for="nama-komentar">Nama</label>
             <input id="nama-komentar" type="text" placeholder="Nama Anda" maxlength="40" autocomplete="name" />
             <label class="sr-only" for="komentar">Komentar</label>
-            <textarea id="komentar" placeholder="Bagikan pandangan Anda tentang artikel iniÖ" maxlength="1000"></textarea>
+            <textarea id="komentar" placeholder="Bagikan pandangan Anda tentang artikel ini‚Ä¶" maxlength="1000"></textarea>
             <div class="row"><button class="btn btn-primary" type="button" data-kirim-komentar>Kirim komentar</button></div>
           </div>
           <div id="daftar-komentar">
@@ -905,7 +905,7 @@ function renderArticle() {
       const inisial = String(k.nama || 'P').trim().charAt(0).toUpperCase();
       const node = document.createElement('div');
       node.className = 'comment';
-      node.innerHTML = `<span class="comment-avatar" data-no-translate aria-hidden="true">${esc(inisial)}</span><div><h4>${esc(k.nama || 'Pembaca')} ∑ <span class="meta" data-relative="${esc(k.waktu)}">${waktuRelatif(k.waktu)}</span></h4><p>${esc(k.teks)}</p><a class="kicker" href="statis#hak-jawab">Laporkan</a>${FD && FD.statusPemilik() ? ` <button class="kicker komentar-aksi" type="button" data-hapus-komentar="${esc(k.id)}">Hapus</button>` : ''}</div>`;
+      node.innerHTML = `<span class="comment-avatar" data-no-translate aria-hidden="true">${esc(inisial)}</span><div><h4>${esc(k.nama || 'Pembaca')} ¬∑ <span class="meta" data-relative="${esc(k.waktu)}">${waktuRelatif(k.waktu)}</span></h4><p>${esc(k.teks)}</p><a class="kicker" href="statis#hak-jawab">Laporkan</a>${FD && FD.statusPemilik() ? ` <button class="kicker komentar-aksi" type="button" data-hapus-komentar="${esc(k.id)}">Hapus</button>` : ''}</div>`;
       wadahKomentar.appendChild(node);
     });
     wadahKomentar.querySelectorAll('[data-hapus-komentar]').forEach((b) => b.addEventListener('click', async () => {
@@ -951,7 +951,7 @@ function renderCategory() {
   if (!host) return;
   const daftarKategori = KATEGORI;
   const kategori = kategoriAktif();
-  document.title = kategori + ' ó Faisal News';
+  document.title = kategori + ' ‚Äî Faisal News';
   document.querySelectorAll('.site-nav a, .mobile-nav a').forEach((a) => {
     if (a.textContent.trim() === kategori) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
@@ -986,7 +986,7 @@ function renderSearch() {
       <div class="category-band" style="margin-top:0; padding-top:0;">
         <span class="kicker">Pencarian</span>
         <h1>Hasil Pencarian</h1>
-        <p>${q ? `${hasil.length} hasil untuk ì${esc(q)}î.` : 'Masukkan kata kunci pada kolom pencarian di atas.'}</p>
+        <p>${q ? `${hasil.length} hasil untuk ‚Äú${esc(q)}‚Äù.` : 'Masukkan kata kunci pada kolom pencarian di atas.'}</p>
       </div>
       ${q && !hasil.length ? `<div class="empty-state" style="margin-top:20px;"><h3>Tidak ada hasil</h3><p>Coba kata kunci lain atau buka arsip berita.</p><a class="btn btn-outline" href="berita" style="margin-top:14px;">Buka arsip berita</a></div>` : ''}
       ${hasil.length ? `<section class="section"><div class="section-head"><span class="section-mark"></span><h2 class="section-title">Berita ditemukan</h2></div><div class="grid-3">${hasil.map(cardHTML).join('')}</div></section>` : ''}
@@ -1011,7 +1011,7 @@ function initOverlays() {
         return;
       }
       b.disabled = true;
-      b.textContent = 'MengaktifkanÖ';
+      b.textContent = 'Mengaktifkan‚Ä¶';
       try {
         if (FD && typeof FD.aktifkanNotifikasi === 'function') await FD.aktifkanNotifikasi();
         localStorage.setItem('faisal-push', 'aktif');
@@ -1074,7 +1074,7 @@ function initAuth() {
         return gagal('Supabase belum terhubung. Isi Project URL dan anon key di assets/js/supabase-config.js terlebih dahulu.');
       }
       const tombol = login.querySelector('button[type="submit"]');
-      if (tombol) { tombol.disabled = true; tombol.textContent = 'Memeriksa kata sandiÖ'; }
+      if (tombol) { tombol.disabled = true; tombol.textContent = 'Memeriksa kata sandi‚Ä¶'; }
       try {
         await FD.masukPemilik(email, sandi, ingat);
         if (!await FD.sesiPemilik()) throw new Error('Sesi pemilik tidak dapat diverifikasi. Coba lagi.');
@@ -1204,7 +1204,7 @@ async function initModerasi() {
         return;
       }
       daftar.innerHTML = komentar.map((k) => `<div class="moderasi-item">
-        <div><strong>${esc(k.nama)}</strong> <span class="meta">∑ ${esc(k.artikel_id)} ∑ <span data-relative="${esc(k.waktu)}">${waktuRelatif(k.waktu)}</span></span><p>${esc(k.teks)}</p></div>
+        <div><strong>${esc(k.nama)}</strong> <span class="meta">¬∑ ${esc(k.artikel_id)} ¬∑ <span data-relative="${esc(k.waktu)}">${waktuRelatif(k.waktu)}</span></span><p>${esc(k.teks)}</p></div>
         ${FD.statusPemilik() ? `<button class="btn btn-outline" type="button" data-hapus-komentar="${esc(k.id)}">Hapus</button>` : ''}
       </div>`).join('');
       updateDynamicTime();
@@ -1248,7 +1248,7 @@ async function initModerasi() {
   const pengikut = document.querySelector('[data-stat="pengikut"]');
   if (pengikut && FD && typeof FD.jumlahPengikut === 'function') {
     try { pengikut.textContent = String(await FD.jumlahPengikut('Faisal Akbar')); }
-    catch (e) { pengikut.textContent = 'ó'; }
+    catch (e) { pengikut.textContent = '‚Äî'; }
   }
 }
 
@@ -1270,7 +1270,7 @@ function initSEO() {
   const asal = 'https://faisalnews.web.id';
   const bersih = location.pathname.replace(/\/index\.html$/, '/').replace(/\.html$/, '');
   let alamat = asal + (bersih === '/' ? '/' : bersih);
-  let judul = document.title || 'Faisal ó Berita Independen & Terpercaya';
+  let judul = document.title || 'Faisal ‚Äî Berita Independen & Terpercaya';
   let deskripsi = document.querySelector('meta[name="description"]')?.content
     || 'Portal berita independen dan tepercaya dari Faisal.';
   let gambar = asal + '/assets/img/hero.jpg';
@@ -1285,7 +1285,7 @@ function initSEO() {
     const a = postinganTerbaru().find((x) => x.id === idArtikelDariURL());
     if (a) {
       alamat = asal + '/artikel/' + encodeURIComponent(a.id) + '/';
-      judul = a.title + ' ó Faisal';
+      judul = a.title + ' ‚Äî Faisal';
       deskripsi = a.excerpt || deskripsi;
       gambar = asal + '/' + gambarArtikel(a).replace(/^\//, '');
       skema = {
