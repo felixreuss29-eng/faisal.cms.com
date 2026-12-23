@@ -854,3 +854,45 @@ body:not([data-admin]) .fn-header{
   top: 0;
   z-index: 500;
 }
+
+/* Social ad compact overrides */
+body:not([data-admin]) .ad-banner--social{
+  background: linear-gradient(120deg, #163a63 0%, #245285 45%, #1a4a7a 100%) !important;
+  color:#fff !important;
+  border:1px solid #c8a24a !important;
+  min-height:56px !important;
+  padding:10px 16px !important;
+  width:min(100%,560px) !important;
+  align-items:center !important;
+  justify-content:space-between !important;
+  gap:14px !important;
+}
+body:not([data-admin]) .ad-banner--social .ad-kicker{ color:#f3e7bf !important; }
+body:not([data-admin]) .ad-banner--social .ad-copy{ color:#fff !important; }
+body:not([data-admin]) .ad-banner--social .ad-links--icons{ display:flex !important; gap:10px !important; }
+body:not([data-admin]) .ad-banner--social .ad-social-btn{
+  width:42px !important; height:42px !important;
+  min-height:42px !important;
+  padding:0 !important;
+  border-radius:999px !important;
+  background: rgba(255,255,255,0.12) !important;
+  border:1px solid rgba(255,255,255,0.28) !important;
+  color:#fff !important;
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  text-decoration:none !important;
+}
+body:not([data-admin]) .ad-banner--social .ad-social-btn:hover{
+  background: rgba(255,255,255,0.22) !important;
+  color:#fff !important;
+  transform: translateY(-3px) scale(1.06);
+}
+body:not([data-admin]) .ad-banner--social .ad-social-btn svg{ width:20px; height:20px; display:block; }
+body:not([data-admin]) .ad-banner--social .ad-shimmer{ display:block !important; }
+@media (prefers-reduced-motion: no-preference){
+  body:not([data-admin]) .ad-banner--social .ad-social-btn{ animation: adIconFloat 2.4s ease-in-out infinite !important; }
+  body:not([data-admin]) .ad-banner--social .ad-social-btn:nth-child(2){ animation-delay:.25s !important; }
+  body:not([data-admin]) .ad-banner--social .ad-social-btn:nth-child(3){ animation-delay:.5s !important; }
+  body:not([data-admin]) .ad-banner--social .ad-shimmer{ animation: adShimmer 3.2s ease-in-out infinite !important; }
+}

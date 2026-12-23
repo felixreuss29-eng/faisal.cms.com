@@ -703,16 +703,17 @@ function rankedArtikelHTML(daftar, label = 'Faisal') {
 
 /* ---------- Beranda ---------- */
 function iklanHTML(kelas) {
+  const ikonPortofolio = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a15 15 0 0 1 0 18"/><path d="M12 3a15 15 0 0 0 0 18"/></svg>';
   return `<div class="ad-label">Iklan</div>
-    <div class="ad-banner ${kelas}" role="group" aria-label="Ikuti dan kunjungi Faisal">
+    <div class="ad-banner ${kelas} ad-banner--social" role="group" aria-label="Ikuti dan kunjungi Faisal">
       <span class="ad-shimmer" aria-hidden="true"></span>
       <span class="ad-copy">
         <span class="ad-kicker">IKUTI &amp; KUNJUNGI FAISAL</span>
       </span>
-      <span class="ad-links">
-        <a class="btn" href="https://www.instagram.com/faisalakbar0423/" target="_blank" rel="noopener noreferrer" aria-label="Buka Instagram Faisal">Instagram ↗</a>
-        <a class="btn" href="https://www.tiktok.com/@wangtaouzi0411" target="_blank" rel="noopener noreferrer" aria-label="Buka TikTok Faisal (@wangtaouzi0411)">TikTok ↗</a>
-        <a class="btn" href="https://portofolio.faisalnews.web.id/" target="_blank" rel="noopener noreferrer" aria-label="Buka portofolio Faisal">Portofolio ↗</a>
+      <span class="ad-links ad-links--icons">
+        <a class="ad-social-btn" href="https://www.instagram.com/faisalakbar0423/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Faisal" title="Instagram">${IKON_INSTAGRAM}<span class="sr-only">Instagram</span></a>
+        <a class="ad-social-btn" href="https://www.tiktok.com/@wangtaouzi0411" target="_blank" rel="noopener noreferrer" aria-label="TikTok Faisal" title="TikTok">${IKON_TIKTOK}<span class="sr-only">TikTok</span></a>
+        <a class="ad-social-btn" href="https://portofolio.faisalnews.web.id/" target="_blank" rel="noopener noreferrer" aria-label="Portofolio Faisal" title="Portofolio">${ikonPortofolio}<span class="sr-only">Portofolio</span></a>
       </span>
     </div>`;
 }

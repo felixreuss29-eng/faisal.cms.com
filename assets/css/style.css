@@ -855,3 +855,75 @@ body.guard-checking main, body.guard-checking .admin-shell { visibility: hidden;
   .site-footer li { font-size: 12px; overflow-wrap: anywhere; }
   .footer-bottom { font-size: 11px; gap: 8px; }
 }
+
+/* ===== Social ad compact (Instagram/TikTok/Portfolio) ===== */
+.ad-banner--social{
+  width: min(100%, 560px) !important;
+  min-height: 56px !important;
+  padding: 10px 16px !important;
+  gap: 14px !important;
+  margin: 14px auto 6px !important;
+  border-radius: 10px !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+}
+.ad-banner--social .ad-copy{ gap:2px; }
+.ad-banner--social .ad-kicker{
+  font-size: 10px !important;
+  letter-spacing: .18em !important;
+  white-space: nowrap;
+}
+.ad-links--icons{
+  display:flex;
+  align-items:center;
+  gap:10px !important;
+}
+.ad-social-btn{
+  width:42px;
+  height:42px;
+  border-radius:999px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.28);
+  color:#fff !important;
+  text-decoration:none !important;
+  transition: transform .2s ease, background .2s ease, border-color .2s ease;
+  animation: adIconFloat 2.4s ease-in-out infinite;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+.ad-social-btn:nth-child(2){ animation-delay: .25s; }
+.ad-social-btn:nth-child(3){ animation-delay: .5s; }
+.ad-social-btn svg{ width:20px; height:20px; display:block; }
+.ad-social-btn:hover{
+  transform: translateY(-3px) scale(1.06);
+  background: rgba(255,255,255,0.22);
+  border-color: rgba(255,255,255,0.6);
+}
+@keyframes adIconFloat{
+  0%,100%{ transform: translateY(0) scale(1); }
+  50%{ transform: translateY(-4px) scale(1.04); }
+}
+.ad-banner--social .ad-shimmer{
+  background: linear-gradient(100deg, transparent 20%, rgba(255,255,255,.22) 45%, rgba(255,255,255,.05) 55%, transparent 80%) !important;
+  animation: adShimmer 3.2s ease-in-out infinite !important;
+}
+@media (max-width: 760px){
+  .ad-banner--social{
+    width: min(100%, 420px) !important;
+    min-height: 52px !important;
+    padding: 10px 12px !important;
+    gap: 10px !important;
+  }
+  .ad-banner--social .ad-kicker{ font-size: 9px !important; letter-spacing:.12em !important; }
+  .ad-social-btn{ width:38px; height:38px; }
+  .ad-social-btn svg{ width:18px; height:18px; }
+}
+@media (max-width: 420px){
+  .ad-banner--social{ flex-wrap:wrap; justify-content:center !important; }
+  .ad-banner--social .ad-copy{ width:100%; justify-content:center; text-align:center; }
+}
+@media (prefers-reduced-motion: reduce){
+  .ad-social-btn{ animation:none !important; }
+}
