@@ -589,8 +589,9 @@ function renderBeritaKategori() {
   const tampil = postinganTerbaru()
     .filter((a) => a.category === kategori)
     .slice(0, 3);
-  host.innerHTML = `<div class="section-head"><span class="section-mark"></span><h2 class="section-title">Rubrik ${esc(kategori)}</h2><a class="section-more" href="berita">Arsip berita ?</a></div>
+  host.innerHTML = `<div class="section-head"><span class="section-mark"></span><h2 class="section-title">Rubrik ${esc(kategori)}</h2><a class="section-more" href="berita">Arsip berita →</a></div>
     <p class="meta" style="margin:0 0 14px;">Liputan rubrik ${esc(kategori.toLowerCase())} dari redaksi Faisal News.</p>
+    ${eduviaIklanHTML()}
     ${tampil.length
       ? `<div class="grid-3">${tampil.map(cardHTML).join('')}</div>`
       : '<p class="meta">Belum ada berita pada rubrik ini.</p>'}`;
