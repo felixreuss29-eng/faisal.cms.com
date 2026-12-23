@@ -1,4 +1,4 @@
-﻿# Pekaitan News — Portal Berita & CMS
+﻿# Faisal — Portal Berita & CMS
 
 Versi web nyata dari desain `Faisal_Portal_Design.figcraft`. Statis, tanpa build step, siap diunggah ke GitHub Pages.
 
@@ -13,7 +13,7 @@ scripts/generate-article-pages.js  Generator halaman artikel statis + sitemap
 kategori.html           Halaman kategori/daftar berita
 pencarian.html          Hasil pencarian (termasuk empty state)
 donasi.html             Dukungan sukarela untuk pemilik via DANA
-tentang.html            Tentang Pekaitan News, prinsip penulisan, pemilik & kontak
+tentang.html            Tentang Faisal, prinsip penulisan, pemilik & kontak
 statis.html             Pedoman Media Siber, admin, hak jawab, privasi, cookie & peta situs
 404.html                Halaman tidak ditemukan
 admin/
@@ -174,7 +174,7 @@ Untuk mengaktifkan unggahan CMS tanpa PAT di browser:
 3. **WYSIWYG & upload media** — editor lama masih `textarea` dan berlabel pratinjau; unggah foto nyata ada di `posting.html`, tetapi belum ada rich text atau pengelola aset.
 4. **Alur persetujuan persisten** — tabel alur hanya contoh; tombol "Kirim review" belum mengubah data/status di server maupun menyimpan riwayat.
 5. **Komentar & statistik bersama** — kode dan SQL sudah siap, tetapi `assets/js/supabase-config.js` masih kosong dan `supabase-setup.sql` belum dijalankan. Sebelum dihubungkan, komentar dan angka kunjungan hanya tersimpan di perangkat masing-masing. Panel moderasi juga baru bisa menghapus komentar setelah akun pemilik Supabase dibuat. Belum ada anti-spam otomatis selain batas panjang teks/nama.
-6. **SEO & metadata lengkap** — `robots.txt`, `sitemap.xml`, canonical, Open Graph, Twitter card, dan JSON-LD (NewsArticle/WebSite) sudah memakai `https://pekaitannews.web.id`. Daftarkan sitemap ke Google Search Console setelah domain stabil.
+6. **SEO & metadata lengkap** — `robots.txt`, `sitemap.xml`, canonical, Open Graph, Twitter card, dan JSON-LD (NewsArticle/WebSite) sudah memakai `https://faisalnews.web.id`. Daftarkan sitemap ke Google Search Console setelah domain stabil.
 7. **Analitik & iklan** — slot iklan masih placeholder; belum ada integrasi ads/analytics.
 8. **QA lanjutan** — audit Lighthouse otomatis sudah dijalankan (aksesibilitas, best practices, SEO = 100 pada halaman utama, artikel, kategori, dan dasbor; light & dark). Namun uji pembaca layar manual dan tinjauan visual manusia pada 1440/768/390 belum dilakukan.
 9. **Desain yang belum tersalin penuh** — layout tablet admin 768 dan beberapa state UI baru belum direbuild di file desain setelah perubahan warna.

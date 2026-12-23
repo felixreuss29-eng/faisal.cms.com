@@ -5,7 +5,7 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
-const ASAL = 'https://pekaitannews.web.id';
+const ASAL = 'https://faisalnews.web.id';
 const postsPath = path.join(ROOT, 'assets/js/posts.json');
 const templatePath = path.join(ROOT, 'artikel.html');
 const sitemapPath = path.join(ROOT, 'sitemap.xml');
@@ -23,11 +23,11 @@ const gambarArtikel = (a) => {
   const nama = a.image || 'hero.jpg';
   return nama.startsWith('assets/') ? nama : `assets/img/${nama}`;
 };
-const kreditFoto = (a) => a.kreditFoto || 'Dokumentasi Pekaitan News';
+const kreditFoto = (a) => a.kreditFoto || 'Dokumentasi Faisal';
 const namaPenulis = (a) => (a.author && a.author.name) || 'Faisal Akbar';
 const peranPenulis = (a) => {
-  const peran = (a.author && a.author.role) || 'Penulis Pekaitan News';
-  return /pemilik|pemimpin/i.test(peran) ? 'Pekaitan News' : peran;
+  const peran = (a.author && a.author.role) || 'Penulis Faisal';
+  return /pemilik|pemimpin/i.test(peran) ? 'Faisal' : peran;
 };
 const jumlahKata = (body) => (body || []).map((b) => b.text || '').join(' ').trim().split(/\s+/).filter(Boolean).length;
 const menitBaca = (body) => Math.max(1, Math.ceil(jumlahKata(body) / 200));
@@ -101,7 +101,7 @@ function artikelStatik(a) {
 function halamanArtikel(a) {
   const alamat = urlArtikel(a.id);
   const judul = `${a.title} — Faisal`;
-  const deskripsi = a.excerpt || 'Berita dari Pekaitan News.';
+  const deskripsi = a.excerpt || 'Berita dari Faisal.';
   const gambar = `${ASAL}/${gambarArtikel(a)}`;
   const ld = JSON.stringify({
     '@context': 'https://schema.org',
@@ -123,7 +123,7 @@ function halamanArtikel(a) {
   <meta property="og:type" content="article" />
   <meta property="og:url" content="${esc(alamat)}" />
   <meta property="og:image" content="${esc(gambar)}" />
-  <meta property="og:site_name" content="Pekaitan News" />
+  <meta property="og:site_name" content="Faisal" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${esc(judul)}" />
   <meta name="twitter:description" content="${esc(deskripsi)}" />

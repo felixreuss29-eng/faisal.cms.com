@@ -1,5 +1,5 @@
 /* ============================================================
-   Pekaitan News — pilihan bahasa & terjemahan otomatis halaman
+   Faisal — pilihan bahasa & terjemahan otomatis halaman
    ============================================================ */
 (function () {
   'use strict';

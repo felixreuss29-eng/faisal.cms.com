@@ -1,5 +1,5 @@
 ﻿/* ============================================================
-   Pekaitan News — halaman akun pembaca.
+   Faisal — halaman akun pembaca.
    Daftar/masuk lewat Supabase Auth, lalu menampilkan berita
    terbaru dan status notifikasi. Kata sandi tidak pernah
    disimpan di repositori website.
@@ -100,7 +100,7 @@
       <section class="panel akun-card">
         <span class="badge published">Akun aktif</span>
         <h2 class="panel-title">Berita untuk Anda</h2>
-        <p class="meta">Masuk sebagai <strong>${esc(email)}</strong>. Berita terbaru dari Pekaitan News ada di bawah.</p>
+        <p class="meta">Masuk sebagai <strong>${esc(email)}</strong>. Berita terbaru dari Faisal ada di bawah.</p>
         <div class="akun-notif">
           <div><strong>Notifikasi berita</strong><p class="meta" id="akun-notif-status">Memeriksa status…</p></div>
           <button class="btn btn-outline" type="button" id="akun-notif-btn">Aktifkan</button>
