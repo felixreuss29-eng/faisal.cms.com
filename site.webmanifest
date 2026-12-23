@@ -1,12 +1,12 @@
 {
-  "name": "Faisal â€” Berita Independen & Terpercaya",
+  "name": "Faisal News — Koran Digital",
   "short_name": "Faisal",
-  "description": "Portal berita Indonesia yang menyajikan kabar dengan bahasa yang jelas dan sumber yang disebutkan.",
+  "description": "Koran digital independen yang menyajikan kabar dengan bahasa jelas dan sumber yang disebutkan.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#EDE1CB",
-  "theme_color": "#342C24",
+  "background_color": "#EDE4D0",
+  "theme_color": "#211D17",
   "lang": "id",
   "icons": [
     { "src": "assets/img/favicon.png", "sizes": "64x64", "type": "image/png", "purpose": "any" },
