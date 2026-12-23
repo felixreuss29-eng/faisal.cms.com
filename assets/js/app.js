@@ -333,61 +333,73 @@ function renderHeader(active = 'Beranda') {
   if (!host) return;
   const tautanNav = (n) => `<a href="${NAV_HREF[n]}"${n === active ? ' aria-current="page"' : ''}>${n}</a>`;
   host.innerHTML = `
-    <div class="vintage-topbar" data-no-translate>
-      <div class="wrap">
-        <div class="topbar-kiri">
-          <span class="topbar-tanggal" data-clock></span>
-          <span class="topbar-tagline">Berita Independen &amp; Terpercaya</span>
-        </div>
-        <div class="topbar-kanan">
-          <div class="sosial-mini">
-            <a href="https://www.instagram.com/faisalakbar0423/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Faisal" title="Instagram">${IKON_INSTAGRAM}<span>Instagram</span></a>
-            <a href="https://www.tiktok.com/@wangtaouzi0411" target="_blank" rel="noopener noreferrer" aria-label="TikTok Faisal" title="TikTok">${IKON_TIKTOK}<span>TikTok</span></a>
+    <div class="fn-header" data-fn-header>
+      <div class="fn-utility" data-no-translate>
+        <div class="wrap fn-utility-inner">
+          <div class="fn-utility-left">
+            <span class="fn-edition">Koran Digital Indonesia</span>
+            <span class="fn-dot" aria-hidden="true"></span>
+            <span class="fn-date" data-clock></span>
           </div>
-          <form class="vintage-cari" data-search-form role="search">
-            <label class="sr-only" for="site-search">Cari berita</label>
-            <input id="site-search" type="search" placeholder="Cari berita…" />
-            <button type="submit">Cari</button>
-          </form>
+          <div class="fn-utility-right">
+            <a href="tentang">Tentang Kami</a>
+            <a href="statis">Pedoman Media Siber</a>
+            <a href="akun" data-akun-link aria-label="Masuk atau daftar akun pembaca" title="Masuk atau daftar akun pembaca"><span class="akun-avatar" aria-hidden="true">${IKON_PENGGUNA}</span><span data-akun-teks>Masuk</span></a>
+            <button class="icon-btn notif-btn" type="button" data-notif-toggle aria-pressed="false" aria-label="Aktifkan notifikasi berita" title="Aktifkan notifikasi berita"><span class="notif-lonceng" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span><span class="sr-only" data-notif-teks>Aktifkan notifikasi berita</span></button>
+            <button class="icon-btn tema-btn" type="button" data-theme-toggle aria-label="Aktifkan mode gelap"><span class="ikon-tema" aria-hidden="true">${IKON_BULAN}</span></button>
+            <div class="language-wrap" data-no-translate>
+              <label class="sr-only" for="pilih-bahasa">Pilih bahasa</label>
+              <select id="pilih-bahasa" data-bahasa aria-label="Pilih bahasa" title="Terjemahan otomatis; teks asli tetap bahasa Indonesia."></select>
+            </div>
+            <a class="fn-support-link" href="donasi">Dukungan</a>
+          </div>
         </div>
       </div>
-    </div>
-    <div class="vintage-masthead">
-      <div class="wrap">
-        <div class="masthead-ornamen">${PENA_SVG}<span>Koran Digital</span></div>
-        <a class="brand-vintage" href="./" aria-label="Faisal News — beranda">FAISAL NEWS</a>
-        <span class="brand-domain">faisalnews.web.id</span>
-        <div class="masthead-dateline" aria-label="Info edisi">
-          <span>Vol. 1</span>
+
+      <div class="fn-mainbar">
+        <div class="wrap fn-mainbar-inner">
+          <a class="fn-brand" href="./" aria-label="Faisal News - beranda">
+            <span class="fn-brand-name">FAISAL NEWS</span>
+            <span class="fn-brand-tag">Koran Digital</span>
+          </a>
+
+          <nav class="site-nav vintage-nav fn-nav" aria-label="Navigasi utama">
+            ${NAV.map(tautanNav).join('')}
+            <button class="fn-search-toggle" type="button" data-search-toggle aria-label="Buka pencarian" aria-expanded="false" aria-controls="fn-search-panel">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16.5 16.5 4 4"/></svg>
+            </button>
+          </nav>
+
+          <button class="icon-btn menu-toggle fn-menu-toggle" type="button" data-menu-toggle aria-label="Buka menu" aria-expanded="false">☰</button>
+        </div>
+        <div class="fn-search-panel" id="fn-search-panel" hidden>
+          <div class="wrap">
+            <form class="fn-search-form" data-search-form role="search">
+              <label class="sr-only" for="site-search">Cari berita</label>
+              <input id="site-search" type="search" placeholder="Cari berita..." />
+              <button type="submit">Cari</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <div class="fn-infobar">
+        <div class="wrap fn-infobar-inner">
+          <span>Koran Digital Indonesia</span>
+          <span class="fn-dot" aria-hidden="true"></span>
           <span>Edisi Digital</span>
-          <span>Sejak 2026</span>
-          <span>Bahasa Indonesia</span>
-        </div>
-        <div class="masthead-rule"></div>
-        <div class="header-util" data-no-translate>
-          <a href="tentang">Tentang Kami</a>
-          <a href="statis">Pedoman Media Siber</a>
-          <a href="akun" data-akun-link aria-label="Masuk atau daftar akun pembaca" title="Masuk atau daftar akun pembaca"><span class="akun-avatar" aria-hidden="true">${IKON_PENGGUNA}</span><span data-akun-teks>Masuk</span></a>
-          <button class="icon-btn notif-btn" type="button" data-notif-toggle aria-pressed="false" aria-label="Aktifkan notifikasi berita" title="Aktifkan notifikasi berita"><span class="notif-lonceng" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span><span class="sr-only" data-notif-teks>Aktifkan notifikasi berita</span></button>
-          <button class="icon-btn tema-btn" type="button" data-theme-toggle aria-label="Aktifkan mode gelap"><span class="ikon-tema" aria-hidden="true">${IKON_BULAN}</span></button>
-          <div class="language-wrap" data-no-translate>
-            <label class="sr-only" for="pilih-bahasa">Pilih bahasa</label>
-            <select id="pilih-bahasa" data-bahasa aria-label="Pilih bahasa" title="Terjemahan otomatis; teks asli tetap bahasa Indonesia."></select>
-          </div>
-          <a class="btn btn-outline" href="donasi">Dukungan</a>
-          <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-label="Buka menu" aria-expanded="false">☰</button>
+          <span class="fn-dot" aria-hidden="true"></span>
+          <span>faisalnews.web.id</span>
         </div>
       </div>
-      <nav class="site-nav vintage-nav" aria-label="Navigasi utama">
-        ${NAV.map(tautanNav).join('')}
-      </nav>
     </div>
+
     <nav class="mobile-nav hidden" aria-label="Navigasi mobile">
       <div class="mobile-nav-head">
         <span class="brand-name">FAISAL NEWS</span>
         <button class="icon-btn" type="button" data-menu-tutup aria-label="Tutup menu">✕</button>
       </div>
-      ${NAV.map((n) => `<a href="${NAV_HREF[n]}">${n}</a>`).join('')}
+      ${NAV.map((n) => `<a href="${NAV_HREF[n]}"${n === active ? ' aria-current="page"' : ''}>${n}</a>`).join('')}
       ${NAV_CADANGAN.map(([label, href]) => `<a href="${href}">${label}</a>`).join('')}
       <a href="akun">Akun pembaca</a>
       <a href="donasi">Dukungan</a>
@@ -397,9 +409,10 @@ function renderHeader(active = 'Beranda') {
       </div>
       <button class="mobile-nav-btn" type="button" data-theme-toggle><span class="ikon-tema" aria-hidden="true">${IKON_BULAN}</span><span data-theme-teks>Mode gelap</span></button>
     </nav>
+
     <div class="ticker" aria-label="Berita berjalan">
       <div class="wrap" style="display:flex;align-items:center;gap:14px;width:100%">
-        <span class="ticker-label">KABAR</span>
+        <span class="ticker-label">BREAKING NEWS</span>
         <div class="ticker-viewport"><div class="ticker-track" data-ticker></div></div>
         <button class="ticker-toggle" type="button" data-ticker-toggle aria-label="Jeda berita berjalan" aria-pressed="false">❚❚</button>
       </div>
@@ -409,6 +422,16 @@ function renderHeader(active = 'Beranda') {
     const q = host.querySelector('#site-search').value.trim();
     location.href = `pencarian${q ? '?q=' + encodeURIComponent(q) : ''}`;
   });
+  const searchToggle = host.querySelector('[data-search-toggle]');
+  const searchPanel = host.querySelector('#fn-search-panel');
+  if (searchToggle && searchPanel) {
+    searchToggle.addEventListener('click', () => {
+      const buka = searchPanel.hasAttribute('hidden');
+      searchPanel.toggleAttribute('hidden', !buka);
+      searchToggle.setAttribute('aria-expanded', String(buka));
+      if (buka) host.querySelector('#site-search')?.focus();
+    });
+  }
   const menu = host.querySelector('.mobile-nav');
   const tombolMenu = host.querySelector('[data-menu-toggle]');
   const tutupMenu = () => {
