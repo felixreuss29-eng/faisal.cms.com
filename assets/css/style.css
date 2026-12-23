@@ -928,3 +928,12 @@ body.guard-checking main, body.guard-checking .admin-shell { visibility: hidden;
 @media (prefers-reduced-motion: reduce){
   .ad-social-btn{ animation:none !important; }
 }
+
+/* Eduvia ad in article sidebar */
+.sidebar .eduvia-ad{ margin: 0 0 20px; max-width: 100%; }
+.sidebar .eduvia-ad-banner{ grid-template-columns: 1fr; }
+.sidebar .eduvia-ad-poster{ padding:8px; }
+.sidebar .eduvia-ad-poster img{ min-height: 140px; max-height: 200px; }
+.sidebar .eduvia-ad-content{ padding: 14px 14px 12px; }
+.sidebar .eduvia-ad-actions{ flex-direction: column; align-items: stretch; }
+.sidebar .eduvia-ad-btn{ width:100%; }

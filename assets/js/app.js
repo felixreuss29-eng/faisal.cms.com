@@ -837,6 +837,7 @@ function renderArticle() {
         </section>
       </div>
       <aside>
+        ${eduviaIklanHTML()}
         <div class="sidebar-section"><div class="section-head"><span class="section-mark"></span><h2 class="section-title">Berita Terkait</h2></div>
           ${postinganTerbaru().filter((x) => x.id !== a.id).slice(0, 4).map((x) => `<div class="sidebar-item"><a href="artikel/${encodeURIComponent(x.id)}/"><img src="${gambarArtikel(x)}"${x.imageFit === 'contain' ? ' class="foto-penuh"' : ''} alt="Thumbnail ${esc(x.title)}" loading="lazy" /></a><div><span class="kicker">${esc(x.category)}</span><h3><a href="artikel/${encodeURIComponent(x.id)}/">${esc(x.title)}</a></h3><span class="meta" data-relative="${x.published}">${waktuRelatif(x.published)}</span></div></div>`).join('')}
         </div>
