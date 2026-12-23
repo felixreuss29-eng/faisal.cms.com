@@ -370,7 +370,6 @@ function renderHeader(active = 'Beranda') {
               <div class="fn-more-menu" data-fn-more-menu></div>
             </div>
             <button class="fn-search-toggle" type="button" data-search-toggle aria-label="Buka pencarian" aria-expanded="false" aria-controls="fn-search-panel">
-              <span class="fn-search-label">PENCARIAN</span>
               <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16.5 16.5 4 4"/></svg>
             </button>
           </nav>
