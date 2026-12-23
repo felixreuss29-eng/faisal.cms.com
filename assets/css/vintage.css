@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap');
 
 /* ============================================================
-   FAISAL NEWS — Classic Vintage Newspaper
+   FAISAL NEWS ï¿½ Classic Vintage Newspaper
    Desain dipisahkan dari logika aplikasi. Halaman admin tidak memakai file ini.
    ============================================================ */
 body:not([data-admin]) {
@@ -457,43 +457,52 @@ body:not([data-admin]) .lead { min-width: 0; overflow-wrap: anywhere; word-break
 }
 @media (max-width: 560px) {
   body:not([data-admin]) .wrap { width: calc(100% - 28px); }
-  body:not([data-admin]) .vintage-topbar .wrap { justify-content: center; gap: 8px; padding-block: 8px; }
+  body:not([data-admin]) .vintage-topbar .wrap { justify-content: center; gap: 6px; padding-block: 8px; }
   body:not([data-admin]) .topbar-kiri { justify-content: center; width: 100%; }
   body:not([data-admin]) .topbar-kanan { width: 100%; justify-content: center; }
-  body:not([data-admin]) .vintage-masthead { padding: 16px 0 8px; }
+  body:not([data-admin]) .vintage-masthead { padding: 14px 0 6px; }
   body:not([data-admin]) .sosial-mini { display: none; }
   body:not([data-admin]) .vintage-cari { width: 100%; }
-  body:not([data-admin]) .vintage-cari input { width: 100%; min-width: 0; }
+  body:not([data-admin]) .vintage-cari input { width: 100%; min-width: 0; font-size: 14px; }
   body:not([data-admin]) .brand-vintage { font-size: clamp(40px, 12vw, 62px); }
-  body:not([data-admin]) .brand-domain { font-size: 11px; letter-spacing: 0.2em; }
+  body:not([data-admin]) .brand-domain { font-size: 11px; letter-spacing: 0.18em; }
   body:not([data-admin]) .masthead-ornamen { font-size: 11px; letter-spacing: 0.1em; gap: 8px; }
   body:not([data-admin]) .masthead-ornamen::before,
   body:not([data-admin]) .masthead-ornamen::after { width: 28px; }
-  body:not([data-admin]) .masthead-dateline { flex-wrap: wrap; justify-content: center; gap: 4px 10px; font-size: 11px; letter-spacing: 0.06em; padding: 8px 0; }
-  body:not([data-admin]) .vintage-hero > * { padding: 18px 0; }
-  body:not([data-admin]) .hero-copy h2 { font-size: 32px; line-height: 1.12; }
-  body:not([data-admin]) .hero-copy .article-lead { font-size: 18px; line-height: 1.75; }
+  body:not([data-admin]) .masthead-dateline { flex-wrap: wrap; justify-content: center; gap: 4px 10px; font-size: 10px; letter-spacing: 0.06em; padding: 7px 0; }
+  body:not([data-admin]) .header-util { gap: 6px 8px; font-size: 13px; margin-top: 8px; padding-top: 8px; justify-content: center; }
+  body:not([data-admin]) .header-util .language-wrap { display: none; }
+  body:not([data-admin]) .header-util .btn { padding: 6px 10px; font-size: 11px; min-height: 34px; }
+  body:not([data-admin]) .header-util [data-akun-teks] { display: none; }
+  body:not([data-admin]) .vintage-hero > * { padding: 16px 0; }
+  body:not([data-admin]) .hero-copy h2 { font-size: 30px; line-height: 1.14; margin: 8px 0 10px; }
+  body:not([data-admin]) .hero-copy .article-lead { font-size: 17px; line-height: 1.75; }
   body:not([data-admin]) .meta-sep { display: none; }
-  body:not([data-admin]) .hero-byline { gap: 4px 12px; }
+  body:not([data-admin]) .hero-byline { gap: 4px 10px; padding-block: 8px; }
   body:not([data-admin]) .grid-3 { grid-template-columns: minmax(0, 1fr); }
-  body:not([data-admin]) .grid-3 > .card { padding: 18px 0; border-right: 0 !important; }
+  body:not([data-admin]) .grid-3 > .card { padding: 16px 0; border-right: 0 !important; }
+  body:not([data-admin]) .card h3 { font-size: 22px; }
+  body:not([data-admin]) .card-excerpt { font-size: 16px; }
   body:not([data-admin]) .brief-list { grid-template-columns: minmax(0, 1fr); }
   body:not([data-admin]) .brief-item { padding: 14px 0; border-right: 0 !important; }
-  body:not([data-admin]) .article-head h1 { font-size: 34px; }
-  body:not([data-admin]) .article-lead { font-size: 19px; }
-  body:not([data-admin]) .byline { justify-content: flex-start; text-align: left; }
+  body:not([data-admin]) .article-head h1 { font-size: 32px; }
+  body:not([data-admin]) .article-lead { font-size: 18px; }
+  body:not([data-admin]) .byline { justify-content: flex-start; text-align: left; gap: 10px; }
+  body:not([data-admin]) .share { width: 100%; }
   body:not([data-admin]) .article-body p { text-align: left; font-size: 17px; line-height: 1.9; }
-  body:not([data-admin]) .article-body p:first-of-type::first-letter { font-size: 56px; }
-  body:not([data-admin]) .footer-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  body:not([data-admin]) .article-body p:first-of-type::first-letter { font-size: 54px; }
+  body:not([data-admin]) .footer-grid { grid-template-columns: minmax(0, 1fr); gap: 18px; }
   body:not([data-admin]) .footer-bottom { flex-direction: column; }
-  body:not([data-admin]) .header-util { gap: 8px 8px; font-size: 14px; margin-top: 8px; padding-top: 8px; }
-  body:not([data-admin]) .header-util .language-wrap { display: none; }
   body:not([data-admin]) .section-head { flex-wrap: wrap; gap: 8px; }
   body:not([data-admin]) .section-more { margin-left: 0; width: 100%; }
-  body:not([data-admin]) .section-title { font-size: 26px; }
-  body:not([data-admin]) .home-about { padding: 20px 0; }
-  body:not([data-admin]) .home-about h2 { font-size: 28px; }
+  body:not([data-admin]) .section-title { font-size: 24px; }
+  body:not([data-admin]) .home-about { padding: 18px 0; }
+  body:not([data-admin]) .home-about h2 { font-size: 26px; }
   body:not([data-admin]) .home-about-lead { font-size: 17px; }
-  body:not([data-admin]) .ad-banner { padding: 12px; }
+  body:not([data-admin]) .ad-banner { padding: 10px 12px; gap: 10px; }
+  body:not([data-admin]) .ad-links { gap: 8px; }
+  body:not([data-admin]) .ad-links a, body:not([data-admin]) .ad-banner .ad-links .btn { padding: 7px 10px; font-size: 12px; min-height: 36px; }
   body:not([data-admin]) .card-read { margin-left: 0; width: 100%; }
+  body:not([data-admin]) .category-band h1 { font-size: 36px; }
+  body:not([data-admin]) .category-band p { font-size: 17px; }
 }
