@@ -589,11 +589,11 @@ function renderBeritaKategori() {
   const tampil = postinganTerbaru()
     .filter((a) => a.category === kategori)
     .slice(0, 3);
-  host.innerHTML = `<div class="section-head"><span class="section-mark"></span><h2 class="section-title">Berita ${esc(kategori.toLowerCase())} dari Faisal</h2><a class="section-more" href="berita">Lihat semua →</a></div>
-    <p class="meta">Berita pada kategori ini ditulis dan diterbitkan oleh Faisal.</p>
+  host.innerHTML = `<div class="section-head"><span class="section-mark"></span><h2 class="section-title">Rubrik ${esc(kategori)}</h2><a class="section-more" href="berita">Arsip berita →</a></div>
+    <p class="meta" style="margin:0 0 14px;">Liputan rubrik ${esc(kategori.toLowerCase())} dari redaksi Faisal News.</p>
     ${tampil.length
       ? `<div class="grid-3">${tampil.map(cardHTML).join('')}</div>`
-      : '<p class="meta">Belum ada berita pada kategori ini. Unggah melalui menu <strong>Tulis Postingan</strong> di CMS.</p>'}`;
+      : '<p class="meta">Belum ada berita pada rubrik ini.</p>'}`;
   updateDynamicTime();
 }
 function perbaruiTicker() {
@@ -927,7 +927,7 @@ function renderCategory() {
   if (!host) return;
   const daftarKategori = KATEGORI;
   const kategori = kategoriAktif();
-  document.title = kategori + ' — Faisal';
+  document.title = kategori + ' — Faisal News';
   document.querySelectorAll('.site-nav a, .mobile-nav a').forEach((a) => {
     if (a.textContent.trim() === kategori) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
@@ -936,18 +936,18 @@ function renderCategory() {
   const utama = semua[0];
   const kartu = semua.map(cardHTML);
   host.innerHTML = `
-    <section class="category-band"><div class="wrap"><span class="kicker">Kategori</span><h1>${esc(kategori)}</h1><p>Berita dan analisis ${esc(kategori.toLowerCase())} dari Faisal.</p></div></section>
+    <section class="category-band"><div class="wrap"><span class="kicker">Rubrik</span><h1>${esc(kategori)}</h1><p>Liputan dan arsip rubrik ${esc(kategori.toLowerCase())} dari Faisal News.</p></div></section>
     <div class="wrap">
-      <div class="filter-bar">${daftarKategori.map((k) => `<a class="chip ${k === kategori ? 'active' : ''}" href="kategori?k=${encodeURIComponent(k)}">${k}</a>`).join('')}</div>
+      <div class="filter-bar" aria-label="Pilih rubrik">${daftarKategori.map((k) => `<a class="chip ${k === kategori ? 'active' : ''}" href="kategori?k=${encodeURIComponent(k)}">${k}</a>`).join('')}</div>
       ${utama ? `<div class="section"><h2 class="sr-only">Sorotan ${esc(kategori)}</h2><div class="split">
-        <article class="lead"><a href="artikel/${encodeURIComponent(utama.id)}/"><img src="${gambarArtikel(utama)}"${utama.imageFit === 'contain' ? ' class="foto-penuh"' : ''} alt="${esc(utama.alt || 'Ilustrasi: ' + utama.title)}" /></a><span class="kicker">Utama</span><h3><a href="artikel/${encodeURIComponent(utama.id)}/">${esc(utama.title)}</a></h3></article>
-        <div class="side-block" style="border:0;padding:0;margin:0">${rankedArtikelHTML(semua.slice(1, 4), kategori)}</div>
+        <article class="lead"><a href="artikel/${encodeURIComponent(utama.id)}/"><img src="${gambarArtikel(utama)}"${utama.imageFit === 'contain' ? ' class="foto-penuh"' : ''} alt="${esc(utama.alt || 'Ilustrasi: ' + utama.title)}" /></a><span class="kicker">Berita Utama Rubrik</span><h3><a href="artikel/${encodeURIComponent(utama.id)}/">${esc(utama.title)}</a></h3><p class="meta card-excerpt" style="margin-top:8px;">${esc(utama.excerpt || '')}</p></article>
+        <div>${rankedArtikelHTML(semua.slice(1, 5), kategori)}</div>
       </div></div>` : ''}
-      <div class="section"><div class="section-head"><span class="section-mark"></span><h2 class="section-title">Berita ${esc(kategori)}</h2></div><div class="grid-3">${kartu.length ? kartu.join('') : '<p class="meta">Belum ada berita pada kategori ini. Unggah melalui menu <strong>Tulis Postingan</strong> di CMS.</p>'}</div></div>
+      <div class="section"><div class="section-head"><span class="section-mark"></span><h2 class="section-title">Arsip ${esc(kategori)}</h2></div><div class="grid-3">${kartu.length ? kartu.join('') : '<p class="meta">Belum ada berita pada rubrik ini.</p>'}</div></div>
       ${utama ? '<button class="load-more" type="button">Muat lebih banyak</button>' : ''}
     </div>`;
   const tombol = host.querySelector('.load-more');
-  if (tombol) tombol.addEventListener('click', () => toast('Menampilkan artikel berikutnya…'));
+  if (tombol) tombol.addEventListener('click', () => toast('Menampilkan artikel berikutnya.'));
 }
 
 /* ---------- Pencarian ---------- */
@@ -958,11 +958,14 @@ function renderSearch() {
   const kunci = q.toLowerCase();
   const hasil = q ? postinganTerbaru().filter((a) => (a.title + a.category + a.excerpt).toLowerCase().includes(kunci)) : [];
   host.innerHTML = `
-    <div class="wrap" style="padding-top:32px">
-      <h1 style="font-family:var(--font-judul);font-weight:700;font-size:36px;margin:0">Pencarian</h1>
-      <p class="result-meta">${q ? `${hasil.length} hasil untuk “${esc(q)}”` : 'Masukkan kata kunci pada kolom pencarian di atas.'}</p>
-      ${q && !hasil.length ? `<div class="empty-state"><h3>Tidak ada hasil</h3><p>Coba kata kunci lain atau lihat berita terkini.</p><a class="btn btn-outline" href="berita">Lihat berita terkini</a></div>` : ''}
-      ${hasil.length ? `<section class="section"><div class="section-head"><span class="section-mark"></span><h2 class="section-title">Hasil pencarian</h2></div><div class="grid-3">${hasil.map(cardHTML).join('')}</div></section>` : ''}
+    <div class="wrap" style="padding-top:28px">
+      <div class="category-band" style="margin-top:0; padding-top:0;">
+        <span class="kicker">Pencarian</span>
+        <h1>Hasil Pencarian</h1>
+        <p>${q ? `${hasil.length} hasil untuk “${esc(q)}”.` : 'Masukkan kata kunci pada kolom pencarian di atas.'}</p>
+      </div>
+      ${q && !hasil.length ? `<div class="empty-state" style="margin-top:20px;"><h3>Tidak ada hasil</h3><p>Coba kata kunci lain atau buka arsip berita.</p><a class="btn btn-outline" href="berita" style="margin-top:14px;">Buka arsip berita</a></div>` : ''}
+      ${hasil.length ? `<section class="section"><div class="section-head"><span class="section-mark"></span><h2 class="section-title">Berita ditemukan</h2></div><div class="grid-3">${hasil.map(cardHTML).join('')}</div></section>` : ''}
     </div>`;
   updateDynamicTime();
 }
