@@ -759,23 +759,7 @@ function renderHomeSidebar() {
 function renderHome() {
   const hero = document.querySelector('#hero');
   if (!hero) return;
-  const tentangHTML = `
-    <section class="home-about home-about-tanpa-foto home-about-top" aria-labelledby="judul-tentang-web">
-      <div class="home-about-copy">
-        <span class="kicker">Tentang Faisal News</span>
-        <h2 id="judul-tentang-web">Berita yang jelas, sumber yang terang.</h2>
-        <p class="home-about-lead">Portal berita independen yang menyajikan kabar nasional, internasional, teknologi, olahraga, dan pendidikan dengan bahasa yang mudah dipahami.</p>
-        <div class="home-about-actions">
-          <a class="btn btn-primary" href="tentang">Profil lengkap</a>
-          <a class="btn btn-outline" href="koreksi">Koreksi &amp; hak jawab</a>
-          <a class="btn btn-outline" href="mailto:${OWNER_EMAIL}">Hubungi redaksi</a>
-        </div>
-      </div>
-    </section>`;
-
-  hero.innerHTML = `
-    ${iklanHTML('ad-leaderboard')}
-    ${tentangHTML}`;
+  hero.innerHTML = '';
 
   const aboutHost = document.querySelector('#home-about');
   if (aboutHost) aboutHost.innerHTML = '';
