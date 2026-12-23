@@ -301,19 +301,25 @@ async function initNotifikasi() {
 }
 
 /* ---------- Header & footer ---------- */
-const KATEGORI = ['Nasional', 'Olahraga', 'Teknologi', 'Internasional', 'Pendidikan'];
-// Tautan lama tetap masuk ke Nasional agar tidak menghasilkan halaman kosong.
-const KATEGORI_LAMA = { Politik: 'Nasional', Ekonomi: 'Nasional', Hukum: 'Nasional', 'Gaya Hidup': 'Nasional' };
+const KATEGORI = ['Nasional', 'Internasional', 'Politik', 'Ekonomi', 'Teknologi', 'Olahraga', 'Pendidikan'];
+const KATEGORI_LAMA = { Hukum: 'Nasional', 'Gaya Hidup': 'Nasional' };
 function kategoriAktif() {
   const pilihan = new URLSearchParams(location.search).get('k');
   if (KATEGORI_LAMA[pilihan]) return KATEGORI_LAMA[pilihan];
   return KATEGORI.includes(pilihan) ? pilihan : 'Nasional';
 }
-// Menu utama.
-const NAV = ['Beranda', 'Nasional', 'Internasional', 'Teknologi', 'Olahraga', 'Tentang Kami'];
+// Menu utama (indeks koran).
+const NAV = ['Beranda', 'Nasional', 'Internasional', 'Politik', 'Ekonomi', 'Teknologi', 'Olahraga', 'Tentang Kami'];
 const NAV_HREF = {
-  'Beranda': './', 'Nasional': 'kategori?k=Nasional', 'Internasional': 'kategori?k=Internasional',
-  'Teknologi': 'kategori?k=Teknologi', 'Olahraga': 'kategori?k=Olahraga', 'Tentang Kami': 'tentang'
+  'Beranda': './',
+  'Nasional': 'kategori?k=Nasional',
+  'Internasional': 'kategori?k=Internasional',
+  'Politik': 'kategori?k=Politik',
+  'Ekonomi': 'kategori?k=Ekonomi',
+  'Teknologi': 'kategori?k=Teknologi',
+  'Olahraga': 'kategori?k=Olahraga',
+  'Pendidikan': 'kategori?k=Pendidikan',
+  'Tentang Kami': 'tentang'
 };
 // Rubrik lama tetap dibuka melalui tautan cadangan di header/footer.
 const NAV_CADANGAN = [
