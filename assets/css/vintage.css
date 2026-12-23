@@ -1032,3 +1032,45 @@ body:not([data-admin]) .fn-search-label{ display:inline !important; }
 @media (max-width: 980px){
   body:not([data-admin]) .fn-nav{ display:none !important; }
 }
+
+/* Social ad mobile fix */
+@media (max-width: 760px){
+  body:not([data-admin]) .ad-banner--social{
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: nowrap !important;
+    gap:10px !important;
+    padding:10px 12px !important;
+  }
+  body:not([data-admin]) .ad-banner--social .ad-copy{
+    width:auto !important;
+    flex:0 1 auto;
+    text-align:left !important;
+  }
+  body:not([data-admin]) .ad-banner--social .ad-links--icons{
+    width:auto !important;
+    flex:0 0 auto;
+    display:flex !important;
+    gap:8px !important;
+  }
+  body:not([data-admin]) .ad-banner--social .ad-social-btn{
+    width:38px !important;
+    height:38px !important;
+    min-width:38px !important;
+    padding:0 !important;
+  }
+  body:not([data-admin]) .ad-banner--social .ad-social-btn svg{
+    width:18px !important;
+    height:18px !important;
+    display:block !important;
+  }
+}
+@media (max-width: 420px){
+  body:not([data-admin]) .ad-banner--social{
+    flex-wrap:wrap !important;
+    justify-content:center !important;
+  }
+  body:not([data-admin]) .ad-banner--social .ad-copy{ width:100% !important; text-align:center !important; }
+  body:not([data-admin]) .ad-banner--social .ad-links--icons{ justify-content:center !important; }
+}
