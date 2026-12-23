@@ -365,7 +365,12 @@ function renderHeader(active = 'Beranda') {
 
           <nav class="site-nav vintage-nav fn-nav" aria-label="Navigasi utama">
             ${NAV.map(tautanNav).join('')}
+            <div class="fn-more" data-fn-more hidden>
+              <button class="fn-more-toggle" type="button" data-fn-more-toggle aria-expanded="false" aria-haspopup="true">LAINNYA</button>
+              <div class="fn-more-menu" data-fn-more-menu></div>
+            </div>
             <button class="fn-search-toggle" type="button" data-search-toggle aria-label="Buka pencarian" aria-expanded="false" aria-controls="fn-search-panel">
+              <span class="fn-search-label">PENCARIAN</span>
               <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16.5 16.5 4 4"/></svg>
             </button>
           </nav>
@@ -440,10 +445,57 @@ function renderHeader(active = 'Beranda') {
 }
 
 function rapikanNav() {
-  const nav = document.querySelector('.site-nav');
+  const nav = document.querySelector('.site-nav.fn-nav');
   if (!nav) return;
-  const wadah = nav.querySelector('.nav-lainnya');
-  if (wadah) wadah.remove();
+  const more = nav.querySelector('[data-fn-more]');
+  const menu = nav.querySelector('[data-fn-more-menu]');
+  const toggle = nav.querySelector('[data-fn-more-toggle]');
+  const search = nav.querySelector('[data-search-toggle]');
+  if (!more || !menu || !toggle || !search) return;
+
+  while (menu.firstElementChild) {
+    nav.insertBefore(menu.firstElementChild, more);
+  }
+  more.hidden = true;
+  more.classList.remove('is-open');
+  toggle.setAttribute('aria-expanded', 'false');
+
+  if (window.innerWidth <= 980) return;
+
+  const fits = () => nav.scrollWidth <= nav.clientWidth + 2;
+  if (fits()) return;
+
+  more.hidden = false;
+  const links = Array.from(nav.querySelectorAll(':scope > a'));
+  for (let i = links.length - 1; i > 0 && !fits(); i--) {
+    menu.insertBefore(links[i], menu.firstElementChild);
+  }
+  if (!menu.children.length) more.hidden = true;
+}
+
+function initMoreNav() {
+  const nav = document.querySelector('.site-nav.fn-nav');
+  if (!nav) return;
+  const more = nav.querySelector('[data-fn-more]');
+  const toggle = nav.querySelector('[data-fn-more-toggle]');
+  const menu = nav.querySelector('[data-fn-more-menu]');
+  if (!more || !toggle || !menu || toggle.dataset.bound) return;
+  toggle.dataset.bound = '1';
+  toggle.addEventListener('click', (e) => {
+    e.preventDefault();
+    const open = more.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+  document.addEventListener('click', (e) => {
+    if (!more.contains(e.target)) {
+      more.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+  window.addEventListener('resize', () => {
+    clearTimeout(window.__fnMoreT);
+    window.__fnMoreT = setTimeout(rapikanNav, 80);
+  });
 }
 
 function renderFooter() {
@@ -1310,6 +1362,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initAdminGuard();
   initTheme();
   renderHeader(document.body.dataset.page || 'Beranda');
+  initMoreNav();
+  rapikanNav();
   perbaruiTampilanAkun();
   rapikanNav();
   window.addEventListener('resize', rapikanNav);
