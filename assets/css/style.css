@@ -937,3 +937,13 @@ body.guard-checking main, body.guard-checking .admin-shell { visibility: hidden;
 .sidebar .eduvia-ad-content{ padding: 14px 14px 12px; }
 .sidebar .eduvia-ad-actions{ flex-direction: column; align-items: stretch; }
 .sidebar .eduvia-ad-btn{ width:100%; }
+
+/* Social ad tidy in sidebar */
+.sidebar .ad-banner--social{
+  width:100% !important;
+  max-width:100% !important;
+  margin: 0 0 18px !important;
+  padding:10px 12px !important;
+  justify-content:space-between !important;
+}
+.sidebar .ad-label{ margin-top:0; }
