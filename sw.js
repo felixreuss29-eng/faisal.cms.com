@@ -16,7 +16,7 @@ self.addEventListener('push', (event) => {
   }
   const judul = String(data.judul || 'Berita baru dari Faisal').slice(0, 120);
   const isi = String(data.ringkasan || 'Ada berita baru. Baca sekarang.').slice(0, 240);
-  const ikon = new URL('assets/img/favicon.png?v=31', self.registration.scope).href;
+  const ikon = new URL('assets/img/favicon.png?v=32', self.registration.scope).href;
   const tujuan = new URL(data.url || SITUS + 'artikel', self.location.origin).href;
   event.waitUntil(self.registration.showNotification(judul, {
     body: isi,
