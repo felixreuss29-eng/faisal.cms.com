@@ -759,6 +759,7 @@ function renderHome() {
     </section>`;
 
   hero.innerHTML = `
+    ${iklanHTML('ad-leaderboard')}
     ${tentangHTML}`;
 
   const aboutHost = document.querySelector('#home-about');
