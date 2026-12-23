@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin/
 Disallow: /admin
 
-Sitemap: https://faisalnews.web.id/sitemap.xml
+Sitemap: https://pekaitannews.web.id/sitemap.xml

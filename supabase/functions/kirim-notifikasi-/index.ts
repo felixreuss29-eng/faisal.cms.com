@@ -1,4 +1,4 @@
-// Faisal — kirim Web Push saat berita baru diterbitkan.
+// Pekaitan News — kirim Web Push saat berita baru diterbitkan.
 // SUPABASE_URL, SUPABASE_ANON_KEY, dan SUPABASE_SERVICE_ROLE_KEY otomatis
 // tersedia di runtime Edge Function. VAPID_* diisi di Secrets dashboard.
 
@@ -74,8 +74,8 @@ Deno.serve(async (req: Request) => {
 
     const payload = JSON.stringify({
       judul,
-      ringkasan: ringkasan || 'Ada berita baru dari Faisal. Baca sekarang.',
-      url: 'https://faisalnews.web.id/artikel/' + encodeURIComponent(id) + '/'
+      ringkasan: ringkasan || 'Ada berita baru dari Pekaitan News. Baca sekarang.',
+      url: 'https://pekaitannews.web.id/artikel/' + encodeURIComponent(id) + '/'
     });
 
     tahap = 'kirim notifikasi';

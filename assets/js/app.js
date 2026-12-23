@@ -1,5 +1,5 @@
 ﻿/* ============================================================
-   Faisal — perilaku web statis (GitHub Pages ready)
+   Pekaitan News — perilaku web statis (GitHub Pages ready)
    ============================================================ */
 
 const WPM = 200;
@@ -50,7 +50,7 @@ function sumberPostingan(a) {
   return (a && a.sumberRujukan) ? String(a.sumberRujukan) : 'Belum dicantumkan';
 }
 function kreditFoto(a) {
-  return (a && a.kreditFoto) ? String(a.kreditFoto) : 'Dokumentasi Faisal';
+  return (a && a.kreditFoto) ? String(a.kreditFoto) : 'Dokumentasi Pekaitan News';
 }
 function infoPostinganHTML(a, ringkas = false) {
   const terbit = formatWaktuTerbit(a.published);
@@ -145,9 +145,9 @@ function tulisIkuti(daftar) {
   try { localStorage.setItem(KUNCI_IKUTI, JSON.stringify(daftar)); } catch { /* abai */ }
 }
 function peranPenulis(a) {
-  const peran = (a && a.author && a.author.role) || 'Penulis Faisal';
+  const peran = (a && a.author && a.author.role) || 'Penulis Pekaitan News';
   // Di halaman publik, peran pemilik/pemimpin admin hanya muncul di profil lengkap.
-  return /pemilik|pemimpin admin|redaktur utama/i.test(peran) ? 'Faisal' : peran;
+  return /pemilik|pemimpin admin|redaktur utama/i.test(peran) ? 'Pekaitan News' : peran;
 }
 function namaPenulis(a) {
   return (a && a.author && a.author.name) || 'Faisal Akbar';
@@ -157,7 +157,7 @@ function gambarArtikel(a) {
   return nama.startsWith('assets/') ? nama : img(nama);
 }
 function tombolIkuti(nama, kelas = 'btn btn-outline btn-follow', denganJumlah = false) {
-  const id = String(nama || 'Faisal').trim() || 'Faisal';
+  const id = String(nama || 'Pekaitan News').trim() || 'Pekaitan News';
   const aktif = !!bacaIkuti()[id];
   const jumlah = denganJumlah
     ? `<span class="meta follow-count" data-jumlah-ikuti="${esc(id)}">— pengikut</span>`
@@ -341,8 +341,8 @@ function renderHeader(active = 'Beranda') {
         </div>
         <div class="topbar-kanan">
           <div class="sosial-mini">
-            <a href="https://www.instagram.com/faisalakbar0423/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Faisal" title="Instagram">${IKON_INSTAGRAM}<span>Instagram</span></a>
-            <a href="https://www.tiktok.com/@wangtaouzi0411" target="_blank" rel="noopener noreferrer" aria-label="TikTok Faisal" title="TikTok">${IKON_TIKTOK}<span>TikTok</span></a>
+            <a href="https://www.instagram.com/faisalakbar0423/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Pekaitan News" title="Instagram">${IKON_INSTAGRAM}<span>Instagram</span></a>
+            <a href="https://www.tiktok.com/@wangtaouzi0411" target="_blank" rel="noopener noreferrer" aria-label="TikTok Pekaitan News" title="TikTok">${IKON_TIKTOK}<span>TikTok</span></a>
           </div>
           <form class="vintage-cari" data-search-form role="search">
             <label class="sr-only" for="site-search">Cari berita</label>
@@ -355,8 +355,8 @@ function renderHeader(active = 'Beranda') {
     <div class="vintage-masthead">
       <div class="wrap">
         <div class="masthead-ornamen">${PENA_SVG}<span>Koran Digital</span></div>
-        <a class="brand-vintage" href="./" aria-label="Faisal News — beranda">FAISAL NEWS</a>
-        <span class="brand-domain">faisalnews.web.id</span>
+        <a class="brand-vintage" href="./" aria-label="Pekaitan News — beranda">PEKAITAN NEWS</a>
+        <span class="brand-domain">pekaitannews.web.id</span>
         <div class="masthead-dateline" aria-label="Info edisi">
           <span>Vol. 1</span>
           <span>Edisi Digital</span>
@@ -384,7 +384,7 @@ function renderHeader(active = 'Beranda') {
     </div>
     <nav class="mobile-nav hidden" aria-label="Navigasi mobile">
       <div class="mobile-nav-head">
-        <span class="brand-name">FAISAL NEWS</span>
+        <span class="brand-name">PEKAITAN NEWS</span>
         <button class="icon-btn" type="button" data-menu-tutup aria-label="Tutup menu">✕</button>
       </div>
       ${NAV.map((n) => `<a href="${NAV_HREF[n]}">${n}</a>`).join('')}
@@ -436,32 +436,32 @@ function renderFooter() {
   const host = document.querySelector('[data-site-footer]');
   if (!host) return;
   const cols = [
-    ['Tentang Kami', ['Tentang Faisal', 'Pedoman Media Siber', 'Koreksi & Hak Jawab', 'Halaman Resmi']],
+    ['Tentang Kami', ['Tentang Pekaitan News', 'Pedoman Media Siber', 'Koreksi & Hak Jawab', 'Halaman Resmi']],
     ['Rubrik', [...NAV.filter((n) => n !== 'Beranda'), ...NAV_CADANGAN.map(([label]) => label)]],
     ['Hukum', ['Kebijakan Privasi', 'Disclaimer', 'Koreksi & Hak Jawab']],
-    ['Kontak', ['Email Faisal', 'Instagram', 'TikTok', 'Dukungan']]
+    ['Kontak', ['Email Redaksi', 'Instagram', 'TikTok', 'Dukungan']]
   ];
   const tautan = {
-    'Tentang Faisal': 'tentang', 'Pedoman Media Siber': 'statis', 'Koreksi & Hak Jawab': 'koreksi',
+    'Tentang Pekaitan News': 'tentang', 'Pedoman Media Siber': 'statis', 'Koreksi & Hak Jawab': 'koreksi',
     'Halaman Resmi': 'statis', 'Kebijakan Privasi': 'kebijakan-privasi', 'Disclaimer': 'disclaimer',
-    'Email Faisal': 'mailto:' + OWNER_EMAIL, 'Instagram': 'https://www.instagram.com/faisalakbar0423/',
+    'Email Redaksi': 'mailto:' + OWNER_EMAIL, 'Instagram': 'https://www.instagram.com/faisalakbar0423/',
     'TikTok': 'https://www.tiktok.com/@wangtaouzi0411', 'Dukungan': 'donasi',
     'Berita Terkini': 'berita', 'Pendidikan': 'kategori?k=Pendidikan', 'Arsip': 'berita'
   };
   const hrefFooter = (label) => tautan[label] || NAV_HREF[label] || 'statis';
   const eksternal = (label) => (hrefFooter(label)).startsWith('http');
   const sosial = `<div class="sosial-mini">
-      <a href="${tautan.Instagram}" target="_blank" rel="noopener noreferrer" aria-label="Instagram Faisal" title="Instagram">${IKON_INSTAGRAM}<span>Instagram</span></a>
-      <a href="${tautan.TikTok}" target="_blank" rel="noopener noreferrer" aria-label="TikTok Faisal" title="TikTok">${IKON_TIKTOK}<span>TikTok</span></a>
+      <a href="${tautan.Instagram}" target="_blank" rel="noopener noreferrer" aria-label="Instagram Pekaitan News" title="Instagram">${IKON_INSTAGRAM}<span>Instagram</span></a>
+      <a href="${tautan.TikTok}" target="_blank" rel="noopener noreferrer" aria-label="TikTok Pekaitan News" title="TikTok">${IKON_TIKTOK}<span>TikTok</span></a>
     </div>`;
   host.innerHTML = `
     <footer class="site-footer">
       <div class="wrap">
         <div class="footer-grid">
           <div>
-            <span class="brand-name">FAISAL NEWS</span>
-            <span class="brand-domain">faisalnews.web.id</span>
-            <span class="footer-slogan">Faisal News — Karena Informasi adalah Kekuatan.</span>
+            <span class="brand-name">PEKAITAN NEWS</span>
+            <span class="brand-domain">pekaitannews.web.id</span>
+            <span class="footer-slogan">Pekaitan News — Karena Informasi adalah Kekuatan.</span>
             <p class="footer-kontak">Kontak: <a href="mailto:${OWNER_EMAIL}">${OWNER_EMAIL}</a><br />Redaksi menerima saran, koreksi, dan hak jawab.</p>
             ${sosial}
             <a class="footer-translate" href="https://translate.google.com/translate?sl=id&amp;tl=en&amp;u=${encodeURIComponent(location.href)}">Terjemahkan halaman (semua bahasa)</a>
@@ -470,8 +470,8 @@ function renderFooter() {
           ${cols.map(([t, links]) => `<div><h3>${t}</h3><ul>${links.map((l) => `<li><a href="${hrefFooter(l)}" ${eksternal(l) ? 'target="_blank" rel="noopener noreferrer"' : ''}>${l}</a></li>`).join('')}</ul></div>`).join('')}
         </div>
         <div class="footer-bottom">
-          <span>© 2026 Faisal News · Faisal Akbar. Seluruh hak dilindungi.</span>
-          <span>Seluruh berita ditulis dan diterbitkan oleh Faisal.</span>
+          <span>© 2026 Pekaitan News · Faisal Akbar. Seluruh hak dilindungi.</span>
+          <span>Seluruh berita ditulis dan diterbitkan oleh Pekaitan News.</span>
         </div>
       </div>
     </footer>`;
@@ -570,7 +570,7 @@ function renderBeritaPage() {
     </div>
     <p class="result-meta">Menampilkan seluruh berita yang diterbitkan Faisal.</p>
     <div class="grid-3" id="grid-berita">${semua.map(kartuTerkiniHTML).join('')}</div>
-    <p class="meta" style="margin-top:20px">Seluruh berita di situs ini ditulis dan diterbitkan oleh Faisal. Rujukan sumber dicantumkan pada artikel bila berasal dari bahan bacaan lain.</p>`;
+    <p class="meta" style="margin-top:20px">Seluruh berita di situs ini ditulis dan diterbitkan oleh Pekaitan News. Rujukan sumber dicantumkan pada artikel bila berasal dari bahan bacaan lain.</p>`;
   updateDynamicTime();
   host.querySelectorAll('[data-berita-filter]').forEach((b) => b.addEventListener('click', () => {
     host.querySelectorAll('[data-berita-filter]').forEach((x) => x.classList.remove('active'));
@@ -590,7 +590,7 @@ function renderBeritaKategori() {
     .filter((a) => a.category === kategori)
     .slice(0, 3);
   host.innerHTML = `<div class="section-head"><span class="section-mark"></span><h2 class="section-title">Rubrik ${esc(kategori)}</h2><a class="section-more" href="berita">Arsip berita →</a></div>
-    <p class="meta" style="margin:0 0 14px;">Liputan rubrik ${esc(kategori.toLowerCase())} dari redaksi Faisal News.</p>
+    <p class="meta" style="margin:0 0 14px;">Liputan rubrik ${esc(kategori.toLowerCase())} dari redaksi Pekaitan News.</p>
     ${tampil.length
       ? `<div class="grid-3">${tampil.map(cardHTML).join('')}</div>`
       : '<p class="meta">Belum ada berita pada rubrik ini.</p>'}`;
@@ -689,15 +689,15 @@ function rankedArtikelHTML(daftar, label = 'Faisal') {
 /* ---------- Beranda ---------- */
 function iklanHTML(kelas) {
   return `<div class="ad-label">Iklan</div>
-    <div class="ad-banner ${kelas}" role="group" aria-label="Ikuti dan kunjungi Faisal">
+    <div class="ad-banner ${kelas}" role="group" aria-label="Ikuti dan kunjungi Pekaitan News">
       <span class="ad-shimmer" aria-hidden="true"></span>
       <span class="ad-copy">
-        <span class="ad-kicker">IKUTI &amp; KUNJUNGI FAISAL</span>
+        <span class="ad-kicker">IKUTI &amp; KUNJUNGI PEKAITAN NEWS</span>
       </span>
       <span class="ad-links">
-        <a class="btn" href="https://www.instagram.com/faisalakbar0423/" target="_blank" rel="noopener noreferrer" aria-label="Buka Instagram Faisal">Instagram ↗</a>
-        <a class="btn" href="https://www.tiktok.com/@wangtaouzi0411" target="_blank" rel="noopener noreferrer" aria-label="Buka TikTok Faisal (@wangtaouzi0411)">TikTok ↗</a>
-        <a class="btn" href="https://portofolio.faisalnews.web.id/" target="_blank" rel="noopener noreferrer" aria-label="Buka portofolio Faisal">Portofolio ↗</a>
+        <a class="btn" href="https://www.instagram.com/faisalakbar0423/" target="_blank" rel="noopener noreferrer" aria-label="Buka Instagram Pekaitan News">Instagram ↗</a>
+        <a class="btn" href="https://www.tiktok.com/@wangtaouzi0411" target="_blank" rel="noopener noreferrer" aria-label="Buka TikTok Pekaitan News (@wangtaouzi0411)">TikTok ↗</a>
+        <a class="btn" href="https://portofolio.pekaitannews.web.id/" target="_blank" rel="noopener noreferrer" aria-label="Buka portofolio Faisal">Portofolio ↗</a>
       </span>
     </div>`;
 }
@@ -730,7 +730,7 @@ function renderHome() {
     <div class="hero-copy">
       <span class="kicker">${esc(utama.category)} · Berita Utama</span>
       <h2><a href="${alamat}">${esc(utama.title)}</a></h2>
-      <p class="article-lead">${esc(utama.excerpt || 'Baca rangkuman lengkap di Faisal News.')}</p>
+      <p class="article-lead">${esc(utama.excerpt || 'Baca rangkuman lengkap di Pekaitan News.')}</p>
       <div class="hero-byline">
         <span class="meta" data-relative="${utama.published}">${waktuRelatif(utama.published)}</span>
         <span class="meta-sep" aria-hidden="true">·</span>
@@ -740,14 +740,14 @@ function renderHome() {
     </div>` : `
     <div class="hero-copy" style="grid-column:1/-1">
       <p class="hero-label"><span class="hero-label-dot" aria-hidden="true"></span>Selamat datang</p>
-      <h2>Faisal News</h2>
+      <h2>Pekaitan News</h2>
       <p class="article-lead">Berita independen dan terpercaya. Unggahan pertama sedang disiapkan.</p>
       <a class="baca-lanjut" href="berita">Lihat arsip berita <span aria-hidden="true">→</span></a>
     </div>`;
   const tentangHTML = `
     <section class="home-about home-about-tanpa-foto home-about-top" aria-labelledby="judul-tentang-web">
       <div class="home-about-copy">
-        <span class="kicker">Tentang Faisal News</span>
+        <span class="kicker">Tentang Pekaitan News</span>
         <h2 id="judul-tentang-web">Berita yang jelas, sumber yang terang.</h2>
         <p class="home-about-lead">Portal berita independen yang menyajikan kabar nasional, internasional, teknologi, olahraga, dan pendidikan dengan bahasa yang mudah dipahami.</p>
         <div class="home-about-actions">
@@ -761,7 +761,7 @@ function renderHome() {
   hero.innerHTML = `
     ${iklanHTML('ad-leaderboard')}
     ${tentangHTML}
-    <section class="vintage-hero" aria-label="Sorotan utama Faisal News">${sorotan}</section>`;
+    <section class="vintage-hero" aria-label="Sorotan utama Pekaitan News">${sorotan}</section>`;
 
   const aboutHost = document.querySelector('#home-about');
   if (aboutHost) aboutHost.innerHTML = '';
@@ -797,7 +797,7 @@ function renderArticle() {
   const peran = peranPenulis(a);
   const bioTeks = penulis === 'Faisal Akbar'
     ? 'Penulis dan penyunting berita untuk portal ini.'
-    : `Penulis Faisal. ${peran}.`;
+    : `Penulis Pekaitan News. ${peran}.`;
   const isi = a.body.map((b) => {
     if (b.type === 'h2') return `<h2>${esc(b.text)}</h2>`;
     if (b.type === 'quote') return `<blockquote class="pull-quote"><p>“${esc(b.text)}”</p><cite>— ${esc(b.cite)}</cite></blockquote>`;
@@ -819,7 +819,7 @@ function renderArticle() {
           </div>
           ${dariAdmin ? infoPostinganHTML(a) : ''}
         </header>
-        <figure class="article-figure${a.imageFit === 'contain' ? ' foto-penuh' : ''}${a.potret ? ' foto-potret' : ''}"><img src="${gambarArtikel(a)}" alt="${esc(a.alt || 'Ilustrasi: ' + a.title)}" /><figcaption>${dariAdmin ? 'Foto: ' + esc(kreditFoto(a)) + '.' : 'Ilustrasi artikel. Foto: Dokumentasi Faisal.'}</figcaption></figure>
+        <figure class="article-figure${a.imageFit === 'contain' ? ' foto-penuh' : ''}${a.potret ? ' foto-potret' : ''}"><img src="${gambarArtikel(a)}" alt="${esc(a.alt || 'Ilustrasi: ' + a.title)}" /><figcaption>${dariAdmin ? 'Foto: ' + esc(kreditFoto(a)) + '.' : 'Ilustrasi artikel. Foto: Dokumentasi Pekaitan News.'}</figcaption></figure>
         <div class="article-body" style="margin-top:28px">${isi}</div>
         <div class="tags"><span class="tag">#${esc(a.category)}</span><span class="tag">#Faisal</span></div>
         </div>
@@ -925,7 +925,7 @@ function renderCategory() {
   if (!host) return;
   const daftarKategori = KATEGORI;
   const kategori = kategoriAktif();
-  document.title = kategori + ' — Faisal News';
+  document.title = kategori + ' — Pekaitan News';
   document.querySelectorAll('.site-nav a, .mobile-nav a').forEach((a) => {
     if (a.textContent.trim() === kategori) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
@@ -934,7 +934,7 @@ function renderCategory() {
   const utama = semua[0];
   const kartu = semua.map(cardHTML);
   host.innerHTML = `
-    <section class="category-band"><div class="wrap"><span class="kicker">Rubrik</span><h1>${esc(kategori)}</h1><p>Liputan dan arsip rubrik ${esc(kategori.toLowerCase())} dari Faisal News.</p></div></section>
+    <section class="category-band"><div class="wrap"><span class="kicker">Rubrik</span><h1>${esc(kategori)}</h1><p>Liputan dan arsip rubrik ${esc(kategori.toLowerCase())} dari Pekaitan News.</p></div></section>
     <div class="wrap">
       <div class="filter-bar" aria-label="Pilih rubrik">${daftarKategori.map((k) => `<a class="chip ${k === kategori ? 'active' : ''}" href="kategori?k=${encodeURIComponent(k)}">${k}</a>`).join('')}</div>
       ${utama ? `<div class="section"><h2 class="sr-only">Sorotan ${esc(kategori)}</h2><div class="split">
@@ -1241,12 +1241,12 @@ function sinkronBahasaHP() {
 /* ---------- SEO: canonical, Open Graph, dan data terstruktur ---------- */
 function initSEO() {
   if (document.body.dataset.admin === '1') return;
-  const asal = 'https://faisalnews.web.id';
+  const asal = 'https://pekaitannews.web.id';
   const bersih = location.pathname.replace(/\/index\.html$/, '/').replace(/\.html$/, '');
   let alamat = asal + (bersih === '/' ? '/' : bersih);
-  let judul = document.title || 'Faisal — Berita Independen & Terpercaya';
+  let judul = document.title || 'Pekaitan News — Berita Independen & Terpercaya';
   let deskripsi = document.querySelector('meta[name="description"]')?.content
-    || 'Portal berita independen dan tepercaya dari Faisal.';
+    || 'Portal berita independen dan tepercaya dari Pekaitan News.';
   let gambar = asal + '/assets/img/hero.jpg';
   let skema = {
     '@context': 'https://schema.org',
@@ -1332,7 +1332,7 @@ document.addEventListener('DOMContentLoaded', () => {
   perbaruiAngka();
   catatKunjunganSekali();
   if (document.body.dataset.admin !== '1') {
-    // Seluruh konten berasal dari Faisal. Unggahan CMS dimuat lebih
+    // Seluruh konten berasal dari Pekaitan News. Unggahan CMS dimuat lebih
     // dulu, lalu semua daftar dan News Ticker dirender ulang.
     muatPostingan().then(() => {
       muatBerita();

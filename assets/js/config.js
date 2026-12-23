@@ -1,8 +1,8 @@
 ﻿/* ============================================================
-   Faisal — konfigurasi tampilan publik
+   Pekaitan News — konfigurasi tampilan publik
    ============================================================
    Pengambilan berita dari RSS pihak ketiga sudah dinonaktifkan.
-   Seluruh berita berasal dari Faisal. File ini tetap dimuat
+   Seluruh berita berasal dari Pekaitan News. File ini tetap dimuat
    agar halaman lama tidak menemukan skrip yang hilang, tetapi tidak
    lagi menyimpan pengaturan aktif.
    ============================================================ */

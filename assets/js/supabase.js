@@ -1,5 +1,5 @@
 /* ============================================================
-   Faisal — komentar bersama & statistik kunjungan (Supabase REST)
+   Pekaitan News — komentar bersama & statistik kunjungan (Supabase REST)
    Implementasi memakai fetch langsung, tanpa build step.
    ============================================================ */
 (function () {

@@ -1,9 +1,9 @@
 /* ============================================================
-   Faisal — service worker untuk notifikasi berita baru.
+   Pekaitan News — service worker untuk notifikasi berita baru.
    Hanya menampilkan notifikasi yang dikirim Edge Function
    Supabase; tidak menyimpan konten artikel di cache.
    ============================================================ */
-const SITUS = 'https://faisalnews.web.id/';
+const SITUS = 'https://pekaitannews.web.id/';
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (event) => event.waitUntil(self.clients.claim()));
@@ -14,7 +14,7 @@ self.addEventListener('push', (event) => {
     try { data = event.data.json(); }
     catch { data = { ringkasan: event.data.text() }; }
   }
-  const judul = String(data.judul || 'Berita baru dari Faisal').slice(0, 120);
+  const judul = String(data.judul || 'Berita baru dari Pekaitan News').slice(0, 120);
   const isi = String(data.ringkasan || 'Ada berita baru. Baca sekarang.').slice(0, 240);
   const ikon = new URL('assets/img/favicon.png?v=32', self.registration.scope).href;
   const tujuan = new URL(data.url || SITUS + 'artikel', self.location.origin).href;

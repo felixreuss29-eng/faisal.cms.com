@@ -1,4 +1,4 @@
--- Faisal — pembersihan data uji/supabase lama.
+-- Pekaitan News — pembersihan data uji/supabase lama.
 -- Jalankan manual di Supabase Dashboard → SQL Editor → New query → Run
 -- hanya setelah memastikan tidak ada data yang masih dibutuhkan.
 
