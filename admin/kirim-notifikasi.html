@@ -1,4 +1,4 @@
-�<!doctype html>
+﻿ï¿½<!doctype html>
 <html lang="id">
 <head>
   <meta charset="utf-8" />
@@ -9,7 +9,7 @@
   <link rel="manifest" href="../site.webmanifest?v=32" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex, nofollow, noarchive" />
-  <title>Kirim ulang notifikasi � Faisal CMS</title>
+  <title>Kirim ulang notifikasi â€” Faisal CMS</title>
   <meta name="description" content="Kirim ulang notifikasi berita untuk pembaca yang sudah mengaktifkan lonceng." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,17 +21,17 @@
     <aside class="admin-sidebar">
       <span class="brand-name">Faisal CMS</span>
       <nav aria-label="Navigasi admin">
-        <a href="dasbor.html">�� Dasbor</a>
-        <a href="daftar-artikel.html">�� Artikel</a>
-        <a href="editor.html">�S} Editor</a>
-        <a href="posting.html">�  Tulis Postingan</a>
-        <a href="../">� � Lihat situs</a>
+        <a href="dasbor.html">ï¿½ï¿½ Dasbor</a>
+        <a href="daftar-artikel.html">ï¿½ï¿½ Artikel</a>
+        <a href="editor.html">ï¿½S} Editor</a>
+        <a href="posting.html">ï¿½  Tulis Postingan</a>
+        <a href="../">ï¿½ ï¿½ Lihat situs</a>
       </nav>
     </aside>
     <div class="admin-main">
-      <header class="admin-topbar"><button class="icon-btn" type="button" data-sidebar-toggle aria-label="Ciutkan sidebar" aria-expanded="true">�ܰ</button><h1>Kirim ulang notifikasi</h1><div class="spacer"></div></header>
+      <header class="admin-topbar"><button class="icon-btn" type="button" data-sidebar-toggle aria-label="Ciutkan sidebar" aria-expanded="true">ï¿½Ü°</button><h1>Kirim ulang notifikasi</h1><div class="spacer"></div></header>
       <main class="admin-content">
-        <nav class="breadcrumb" aria-label="Breadcrumb">Admin ⬺ Kirim ulang notifikasi</nav>
+        <nav class="breadcrumb" aria-label="Breadcrumb">Admin â¬º Kirim ulang notifikasi</nav>
         <section class="admin-card">
           <h2>Notifikasi berita</h2>
           <p class="meta">Halaman ini mengirim notifikasi ke perangkat pembaca yang sudah mengaktifkan lonceng. Tidak mengubah isi artikel dan tidak memerlukan unggah ulang.</p>
@@ -63,7 +63,7 @@
   <script src="../assets/js/config.js?v=107"></script>
   <script src="../assets/js/supabase.js?v=107"></script>
   <script src="../assets/js/data.js?v=107"></script>
-  <script src="../assets/js/app.js?v=113"></script>
+  <script src="../assets/js/app.js?v=114"></script>
   <script>
     (function () {
       'use strict';
@@ -98,7 +98,7 @@
         const cfg = window.FAISAL_SUPABASE;
         if (!FD || !cfg) return;
         tombol.disabled = true;
-        tombol.textContent = 'Mengirim⬦';
+        tombol.textContent = 'Mengirimâ¬¦';
         try {
           if (!await FD.sesiPemilik()) throw new Error('Sesi pemilik tidak dapat diverifikasi. Masuk lagi ke CMS.');
           const token = FD.tokenPemilik();
@@ -139,7 +139,7 @@
             if (hasil.tahap) rincian.push('tahap: ' + hasil.tahap);
             if (hasil.infoKunci) rincian.push(hasil.infoKunci);
             if (hasil.detail) rincian.push(hasil.detail);
-            throw new Error(rincian.join(' � '));
+            throw new Error(rincian.join(' ï¿½ '));
           }
           pesanSukses.textContent = 'Notifikasi terkirim ke ' + hasil.dikirim + ' dari ' + hasil.total + ' perangkat.';
           pesanSukses.classList.remove('hidden');

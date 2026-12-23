@@ -744,32 +744,6 @@ function renderHomeSidebar() {
 function renderHome() {
   const hero = document.querySelector('#hero');
   if (!hero) return;
-  const semua = postinganTerbaru();
-  const utama = semua[0];
-  const populer = semua.slice(1, 6);
-  const alamat = utama ? `artikel/${encodeURIComponent(utama.id)}/` : 'berita';
-  const sorotan = utama ? `
-    <figure class="hero-photo">
-      <a href="${alamat}" aria-label="Baca: ${esc(utama.title)}"><img src="${gambarArtikel(utama)}"${utama.imageFit === 'contain' ? ' class="foto-penuh"' : ''} alt="${esc(utama.alt || 'Ilustrasi: ' + utama.title)}" /></a>
-      <figcaption>Foto: ${esc(kreditFoto(utama))}</figcaption>
-    </figure>
-    <div class="hero-copy">
-      <span class="kicker">${esc(utama.category)} · Berita Utama</span>
-      <h2><a href="${alamat}">${esc(utama.title)}</a></h2>
-      <p class="article-lead">${esc(utama.excerpt || 'Baca rangkuman lengkap di Faisal News.')}</p>
-      <div class="hero-byline">
-        <span class="meta" data-relative="${utama.published}">${waktuRelatif(utama.published)}</span>
-        <span class="meta-sep" aria-hidden="true">·</span>
-        <span class="meta" data-reading="${utama.id}">${readingMinutes(utama.body)} menit baca</span>
-      </div>
-      <a class="baca-lanjut" href="${alamat}">Baca selengkapnya <span aria-hidden="true">?</span></a>
-    </div>` : `
-    <div class="hero-copy" style="grid-column:1/-1">
-      <p class="hero-label"><span class="hero-label-dot" aria-hidden="true"></span>Selamat datang</p>
-      <h2>Faisal News</h2>
-      <p class="article-lead">Berita independen dan terpercaya. Unggahan pertama sedang disiapkan.</p>
-      <a class="baca-lanjut" href="berita">Lihat arsip berita <span aria-hidden="true">?</span></a>
-    </div>`;
   const tentangHTML = `
     <section class="home-about home-about-tanpa-foto home-about-top" aria-labelledby="judul-tentang-web">
       <div class="home-about-copy">
@@ -785,10 +759,7 @@ function renderHome() {
     </section>`;
 
   hero.innerHTML = `
-    ${iklanHTML('ad-leaderboard')}
-    ${tentangHTML}
-    ${eduviaIklanHTML()}
-    <section class="vintage-hero" aria-label="Sorotan utama Faisal News">${sorotan}</section>`;
+    ${tentangHTML}`;
 
   const aboutHost = document.querySelector('#home-about');
   if (aboutHost) aboutHost.innerHTML = '';

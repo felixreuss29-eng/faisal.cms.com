@@ -1,4 +1,4 @@
-�<!doctype html>
+﻿ï¿½<!doctype html>
 <html lang="id">
 <head>
   <meta charset="utf-8" />
@@ -9,7 +9,7 @@
   <link rel="manifest" href="../site.webmanifest?v=32" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex, nofollow, noarchive" />
-  <title>Daftar Artikel � Faisal CMS</title>
+  <title>Daftar Artikel â€” Faisal CMS</title>
   <meta name="description" content="Daftar dan status artikel di Faisal CMS." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,19 +21,19 @@
     <aside class="admin-sidebar">
       <span class="brand-name">Faisal CMS</span>
       <nav aria-label="Navigasi admin">
-        <a href="dasbor.html">�� Dasbor</a><a class="active" href="daftar-artikel.html">�� Artikel</a><a href="editor.html">�S} Editor</a>
-        <a href="posting.html">�  Tulis Postingan</a><a href="../">� � Lihat situs</a>
+        <a href="dasbor.html">ï¿½ï¿½ Dasbor</a><a class="active" href="daftar-artikel.html">ï¿½ï¿½ Artikel</a><a href="editor.html">ï¿½S} Editor</a>
+        <a href="posting.html">ï¿½  Tulis Postingan</a><a href="../">ï¿½ ï¿½ Lihat situs</a>
       </nav>
     </aside>
     <div class="admin-main">
-      <header class="admin-topbar"><button class="icon-btn" type="button" data-sidebar-toggle aria-label="Ciutkan sidebar" aria-expanded="true">�ܰ</button><h1>Daftar Artikel</h1><div class="spacer"></div><a class="btn btn-outline" href="posting.html">+ Artikel baru</a></header>
+      <header class="admin-topbar"><button class="icon-btn" type="button" data-sidebar-toggle aria-label="Ciutkan sidebar" aria-expanded="true">ï¿½Ü°</button><h1>Daftar Artikel</h1><div class="spacer"></div><a class="btn btn-outline" href="posting.html">+ Artikel baru</a></header>
       <main class="admin-content">
-        <nav class="breadcrumb" aria-label="Breadcrumb">Admin ⬺ Artikel</nav>
+        <nav class="breadcrumb" aria-label="Breadcrumb">Admin â¬º Artikel</nav>
         <div class="filter-bar" style="border:0;padding-top:0"><button class="chip active" type="button" data-status-filter="Semua">Semua</button><button class="chip" type="button" data-status-filter="Draf">Draf</button><button class="chip" type="button" data-status-filter="Review">Review</button><button class="chip" type="button" data-status-filter="Disetujui">Disetujui</button><button class="chip" type="button" data-status-filter="Terbit">Terbit</button><button class="chip" type="button" data-status-filter="Ditolak">Ditolak</button></div>
         <section class="admin-card" style="margin-top:0">
           <table>
             <thead><tr><th scope="col">Judul</th><th scope="col">Kategori</th><th scope="col">Penulis</th><th scope="col">Status</th><th scope="col">Dilihat</th><th scope="col">Diperbarui</th><th scope="col"><span class="sr-only">Aksi</span></th></tr></thead>
-            <tbody id="daftar-artikel-rows"><tr><td colspan="7" class="meta">Memuat postingan⬦</td></tr></tbody>
+            <tbody id="daftar-artikel-rows"><tr><td colspan="7" class="meta">Memuat postinganâ¬¦</td></tr></tbody>
           </table>
         </section>
       </main>
@@ -43,7 +43,7 @@
   <script src="../assets/js/supabase-config.js?v=107"></script>
   <script src="../assets/js/config.js?v=107"></script>
   <script src="../assets/js/supabase.js?v=107"></script>
-  <script src="../assets/js/data.js?v=107"></script><script src="../assets/js/app.js?v=113"></script>
+  <script src="../assets/js/data.js?v=107"></script><script src="../assets/js/app.js?v=114"></script>
   <script>
   (async function () {
     const wadah = document.getElementById('daftar-artikel-rows');
@@ -56,7 +56,7 @@
         <td>${String(p.title || '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))}</td>
         <td>${String(p.category || '')}</td><td>Faisal Akbar</td>
         <td><span class="badge published">Terbit</span></td>
-        <td><span class="meta" data-view="${encodeURIComponent(p.id)}">�</span></td>
+        <td><span class="meta" data-view="${encodeURIComponent(p.id)}">ï¿½</span></td>
         <td><span data-relative="${String(p.updated || p.published || '')}"></span></td>
         <td><a class="kicker" href="../artikel/${encodeURIComponent(p.id)}/">Lihat</a></td>
       </tr>`).join('') : '<tr><td colspan="7" class="meta">Belum ada postingan. Unggah melalui menu Tulis Postingan.</td></tr>';
