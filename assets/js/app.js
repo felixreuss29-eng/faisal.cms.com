@@ -663,7 +663,7 @@ function cardHTML(a) {
   const alamat = `artikel/${encodeURIComponent(a.id)}/`;
   return `<article class="card">
     <a class="card-media" href="${alamat}" aria-label="Baca: ${esc(a.title)}"><img src="${gambarArtikel(a)}"${a.imageFit === 'contain' ? ' class="foto-penuh"' : ''} alt="${esc(a.alt || 'Ilustrasi: ' + a.title)}" loading="lazy" /></a>
-    <div class="card-tags"><span class="kicker">${esc(a.category)}</span> <span class="sumber-label">Oleh ${esc(namaPenulis(a))}</span></div>
+    <div class="card-tags"><span class="kicker">${esc(a.category)}</span></div>
     <h3><a href="${alamat}">${esc(a.title)}</a></h3>
     ${a.excerpt ? `<p class="card-excerpt">${esc(a.excerpt)}</p>` : ''}
     ${a.sumberRujukan ? `<p class="postingan-sumber">Dirangkum dari: ${esc(sumberPostingan(a))}</p>` : ''}
@@ -732,8 +732,6 @@ function renderHome() {
       <h2><a href="${alamat}">${esc(utama.title)}</a></h2>
       <p class="article-lead">${esc(utama.excerpt || 'Baca rangkuman lengkap di Faisal News.')}</p>
       <div class="hero-byline">
-        <span class="meta">Oleh <b>${esc(namaPenulis(utama))}</b></span>
-        <span class="meta-sep" aria-hidden="true">·</span>
         <span class="meta" data-relative="${utama.published}">${waktuRelatif(utama.published)}</span>
         <span class="meta-sep" aria-hidden="true">·</span>
         <span class="meta" data-reading="${utama.id}">${readingMinutes(utama.body)} menit baca</span>
@@ -816,7 +814,7 @@ function renderArticle() {
           <h1>${esc(a.title)}</h1>
           <p class="article-lead">${esc(a.excerpt)}</p>
           <div class="byline">
-            <div class="byline-waktu meta"><span class="byline-author">Oleh <b>${esc(penulis)}</b></span><span>${esc(formatWaktuTerbit(a.published))}</span> · <b data-reading="${a.id}">${readingMinutes(a.body)} menit baca</b></div>
+            <div class="byline-waktu meta"><span>${esc(formatWaktuTerbit(a.published))}</span> · <b data-reading="${a.id}">${readingMinutes(a.body)} menit baca</b></div>
             <div class="share"><span>Bagikan</span><a href="#" data-bagikan="whatsapp" aria-label="WhatsApp — bagikan artikel lewat WhatsApp">WhatsApp</a><a href="#" data-bagikan="telegram" aria-label="Telegram — bagikan artikel lewat Telegram">Telegram</a><a href="#" data-bagikan="email" aria-label="Email — bagikan lewat email">Email</a><a href="#" data-bagikan="link" aria-label="Link — salin tautan artikel">Link</a></div>
           </div>
           ${dariAdmin ? infoPostinganHTML(a) : ''}
