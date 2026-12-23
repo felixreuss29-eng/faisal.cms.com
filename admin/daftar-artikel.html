@@ -21,12 +21,12 @@
     <aside class="admin-sidebar">
       <span class="brand-name">Faisal CMS</span>
       <nav aria-label="Navigasi admin">
-        <a href="dasbor.html">�� Dasbor</a><a class="active" href="daftar-artikel.html">�� Artikel</a><a href="editor.html">�S} Editor</a>
-        <a href="posting.html">�  Tulis Postingan</a><a href="../">� � Lihat situs</a>
+        <a href="dasbor.html">—— Dasbor</a><a class="active" href="daftar-artikel.html">—— Artikel</a><a href="editor.html">—S} Editor</a>
+        <a href="posting.html">—  Tulis Postingan</a><a href="../">— — Lihat situs</a>
       </nav>
     </aside>
     <div class="admin-main">
-      <header class="admin-topbar"><button class="icon-btn" type="button" data-sidebar-toggle aria-label="Ciutkan sidebar" aria-expanded="true">�ܰ</button><h1>Daftar Artikel</h1><div class="spacer"></div><a class="btn btn-outline" href="posting.html">+ Artikel baru</a></header>
+      <header class="admin-topbar"><button class="icon-btn" type="button" data-sidebar-toggle aria-label="Ciutkan sidebar" aria-expanded="true">—ܰ</button><h1>Daftar Artikel</h1><div class="spacer"></div><a class="btn btn-outline" href="posting.html">+ Artikel baru</a></header>
       <main class="admin-content">
         <nav class="breadcrumb" aria-label="Breadcrumb">Admin ⬺ Artikel</nav>
         <div class="filter-bar" style="border:0;padding-top:0"><button class="chip active" type="button" data-status-filter="Semua">Semua</button><button class="chip" type="button" data-status-filter="Draf">Draf</button><button class="chip" type="button" data-status-filter="Review">Review</button><button class="chip" type="button" data-status-filter="Disetujui">Disetujui</button><button class="chip" type="button" data-status-filter="Terbit">Terbit</button><button class="chip" type="button" data-status-filter="Ditolak">Ditolak</button></div>
@@ -56,7 +56,7 @@
         <td>${String(p.title || '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))}</td>
         <td>${String(p.category || '')}</td><td>Faisal Akbar</td>
         <td><span class="badge published">Terbit</span></td>
-        <td><span class="meta" data-view="${encodeURIComponent(p.id)}">�</span></td>
+        <td><span class="meta" data-view="${encodeURIComponent(p.id)}">—</span></td>
         <td><span data-relative="${String(p.updated || p.published || '')}"></span></td>
         <td><a class="kicker" href="../artikel/${encodeURIComponent(p.id)}/">Lihat</a></td>
       </tr>`).join('') : '<tr><td colspan="7" class="meta">Belum ada postingan. Unggah melalui menu Tulis Postingan.</td></tr>';

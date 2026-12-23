@@ -45,7 +45,7 @@ const waktuTerbit = (iso) => {
 function isiArtikel(a) {
   return (a.body || []).map((b) => {
     if (b.type === 'h2') return `<h2>${esc(b.text)}</h2>`;
-    if (b.type === 'quote') return `<blockquote class="pull-quote"><p>ì${esc(b.text)}î</p><cite>ó ${esc(b.cite)}</cite></blockquote>`;
+    if (b.type === 'quote') return `<blockquote class="pull-quote"><p>‚Äú${esc(b.text)}‚Äù</p><cite>‚Äî ${esc(b.cite)}</cite></blockquote>`;
     return String(b.text || '').split(/\n+/).map((p) => `<p>${esc(p.trim())}</p>`).join('');
   }).join('');
 }
@@ -58,7 +58,7 @@ function artikelStatik(a) {
   const peran = peranPenulis(a);
   const terkait = posts.filter((x) => x.id !== a.id).slice(0, 4).map((x) => `
           <div class="sidebar-item"><a href="/artikel/${enc(x.id)}/"><img src="/${esc(gambarArtikel(x))}"${x.imageFit === 'contain' ? ' class="foto-penuh"' : ''} alt="Thumbnail ${esc(x.title)}" loading="lazy" /></a><div><span class="kicker">${esc(x.category)}</span><h3><a href="/artikel/${enc(x.id)}/">${esc(x.title)}</a></h3></div></div>`).join('');
-  return `<div class="breadcrumb"><a href="/">Beranda</a> õ <a href="/kategori?k=${enc(a.category)}">${esc(a.category)}</a> õ ${esc(a.title)}</div>
+  return `<div class="breadcrumb"><a href="/">Beranda</a> ‚Äî <a href="/kategori?k=${enc(a.category)}">${esc(a.category)}</a> ‚Äî ${esc(a.title)}</div>
     <div class="article-layout">
       <div>
         <header class="article-head">
@@ -67,11 +67,11 @@ function artikelStatik(a) {
           <p class="article-lead">${esc(a.excerpt)}</p>
           <div class="byline">
             <div class="byline-waktu meta"><span>${esc(waktuTerbit(a.published))}</span> ? <b>${menitBaca(a.body)} menit baca</b></div>
-            <div class="share"><span>Bagikan</span><a href="${esc('https://api.whatsapp.com/send?text=' + encodeURIComponent(pesan))}" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp ó bagikan artikel lewat WhatsApp">WhatsApp</a><a href="${esc('https://t.me/share/url?url=' + encodeURIComponent(alamat) + '&text=' + encodeURIComponent(a.title))}" target="_blank" rel="noopener noreferrer" aria-label="Telegram ó bagikan artikel lewat Telegram">Telegram</a><a href="${esc('mailto:?subject=' + encodeURIComponent(a.title) + '&body=' + encodeURIComponent(alamat))}" aria-label="Email ó bagikan lewat email">Email</a><a href="#" data-bagikan="link" aria-label="Link ó salin tautan artikel">Link</a></div>
+            <div class="share"><span>Bagikan</span><a href="${esc('https://api.whatsapp.com/send?text=' + encodeURIComponent(pesan))}" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp ‚Äî bagikan artikel lewat WhatsApp">WhatsApp</a><a href="${esc('https://t.me/share/url?url=' + encodeURIComponent(alamat) + '&text=' + encodeURIComponent(a.title))}" target="_blank" rel="noopener noreferrer" aria-label="Telegram ‚Äî bagikan artikel lewat Telegram">Telegram</a><a href="${esc('mailto:?subject=' + encodeURIComponent(a.title) + '&body=' + encodeURIComponent(alamat))}" aria-label="Email ‚Äî bagikan lewat email">Email</a><a href="#" data-bagikan="link" aria-label="Link ‚Äî salin tautan artikel">Link</a></div>
           </div>
           <div class="postingan-info">
             <span>Dirangkum dari: <strong>${esc(a.sumberRujukan || 'Belum dicantumkan')}</strong></span>
-            <span>Diterbitkan: ${esc(waktuTerbit(a.published))} ∑ Diperbarui: ${esc(waktuTerbit(a.updated || a.published))}</span>
+            <span>Diterbitkan: ${esc(waktuTerbit(a.published))} ‚Äî Diperbarui: ${esc(waktuTerbit(a.updated || a.published))}</span>
           </div>
         </header>
         <figure class="article-figure${a.imageFit === 'contain' ? ' foto-penuh' : ''}${a.potret ? ' foto-potret' : ''}"><img src="/${esc(gambar)}" alt="${esc(a.alt || 'Ilustrasi: ' + a.title)}" /><figcaption>Foto: ${esc(kreditFoto(a))}.</figcaption></figure>
@@ -84,7 +84,7 @@ function artikelStatik(a) {
             <label class="sr-only" for="nama-komentar">Nama</label>
             <input id="nama-komentar" type="text" placeholder="Nama Anda" maxlength="40" autocomplete="name" />
             <label class="sr-only" for="komentar">Komentar</label>
-            <textarea id="komentar" placeholder="Bagikan pandangan Anda tentang artikel iniÖ" maxlength="1000"></textarea>
+            <textarea id="komentar" placeholder="Bagikan pandangan Anda tentang artikel ini‚Ä¶" maxlength="1000"></textarea>
             <div class="row"><button class="btn btn-primary" type="button" data-kirim-komentar>Kirim komentar</button></div>
           </div>
           <div id="daftar-komentar"><div class="empty-state" id="komentar-kosong"><h4>Belum ada komentar</h4><p>Jadilah yang pertama berbagi pandangan di artikel ini.</p></div></div>
@@ -100,7 +100,7 @@ function artikelStatik(a) {
 
 function halamanArtikel(a) {
   const alamat = urlArtikel(a.id);
-  const judul = `${a.title} ó Faisal`;
+  const judul = `${a.title} ‚Äî Faisal`;
   const deskripsi = a.excerpt || 'Berita dari Faisal.';
   const gambar = `${ASAL}/${gambarArtikel(a)}`;
   const ld = JSON.stringify({
@@ -132,7 +132,7 @@ function halamanArtikel(a) {
 
   return template
     .replace('<meta charset="utf-8" />', '<meta charset="utf-8" />\n  <base href="/" />')
-    .replace('<title>Artikel ó Faisal</title>', `<title>${esc(judul)}</title>`)
+    .replace('<title>Artikel ‚Äî Faisal</title>', `<title>${esc(judul)}</title>`)
     .replace('<meta name="description" content="Baca artikel pilihan Faisal." />', meta)
     .replace('<div id="article-root"></div>', `<div id="article-root">${artikelStatik(a)}</div>`);
 }
