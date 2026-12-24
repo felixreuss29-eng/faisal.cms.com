@@ -1,6 +1,57 @@
 {
   "posts": [
     {
+      "id": "post-1798089977002",
+      "title": "Ronaldo Bawa Al-Nassr Juara Piala Super Arab Saudi 2026, Selangkah Lagi Cetak 1.000 Gol",
+      "category": "Olahraga",
+      "excerpt": "Cristiano Ronaldo berhasil membawa Al-Nassr menjuarai Piala Super Arab Saudi 2026 setelah mengalahkan Al-Ahli dengan skor 3–1. Ronaldo turut mencetak gol melalui titik penalti dan kini hanya terpaut delapan gol dari pencapaian 1.000 gol sepanjang kariernya.",
+      "image": "upload/post-1798089977002.png",
+      "alt": "Ronaldo mengangkat piala beserta rekan timnya.",
+      "sumberRujukan": "Reuters — https://www.reuters.com/sports/soccer/ronaldo-strikes-al-nassr-win-saudi-super-cup-2026-12-23/",
+      "kreditFoto": "Cristiano Ronaldo",
+      "author": {
+        "name": "Faisal Akbar",
+        "role": "Pemilik",
+        "photo": "pemilik-profil-rapi.jpg"
+      },
+      "published": "2026-12-24T05:26:23.274Z",
+      "updated": "2026-12-24T05:26:23.275Z",
+      "body": [
+        {
+          "type": "p",
+          "text": "Cristiano Ronaldo kembali mencatatkan prestasi bersama klubnya, Al-Nassr. Penyerang asal Portugal tersebut berhasil membawa timnya meraih gelar juara Piala Super Arab Saudi 2026 setelah mengalahkan Al-Ahli dengan skor 3–1 dalam pertandingan final yang berlangsung di Jaber Al-Ahmad International Stadium, Kuwait, Rabu (23/12/2026)."
+        },
+        {
+          "type": "p",
+          "text": "Pertandingan berlangsung sengit sejak awal. Al-Nassr lebih dahulu membuka keunggulan melalui Rakan Al-Ghamdi pada menit kesembilan setelah menerima umpan dari João Félix."
+        },
+        {
+          "type": "p",
+          "text": "Al-Ahli kemudian berhasil menyamakan kedudukan melalui Ivan Toney yang sukses mengeksekusi tendangan penalti pada menit ke-59."
+        },
+        {
+          "type": "p",
+          "text": "Memasuki babak kedua, Cristiano Ronaldo menjadi sosok penting bagi Al-Nassr. Ia berhasil memenangkan hadiah penalti setelah dilanggar di dalam kotak terlarang, kemudian mengeksekusinya dengan baik pada menit ke-72 untuk membawa Al-Nassr kembali unggul 2–1."
+        },
+        {
+          "type": "p",
+          "text": "Kemenangan Al-Nassr akhirnya dipastikan oleh Sadio Mané yang mencetak gol ketiga pada menit ke-88."
+        },
+        {
+          "type": "p",
+          "text": "Hasil tersebut memastikan Al-Nassr meraih gelar ketiga Piala Super Arab Saudi. Kemenangan ini sekaligus menjadi pencapaian penting bagi Cristiano Ronaldo yang terus mendekati tonggak sejarah 1.000 gol sepanjang karier profesionalnya."
+        },
+        {
+          "type": "p",
+          "text": "Dengan tambahan satu gol tersebut, Ronaldo kini tercatat telah mencetak 992 gol dalam kariernya, atau hanya membutuhkan delapan gol lagi untuk mencapai angka 1.000."
+        },
+        {
+          "type": "p",
+          "text": "Kemenangan ini menjadi bukti bahwa Ronaldo masih memiliki kontribusi besar bagi Al-Nassr dan terus menambah catatan prestasinya di dunia sepak bola."
+        }
+      ]
+    },
+    {
       "id": "post-1798140000001",
       "category": "Ekonomi",
       "title": "Daftar UMP dan UMK Jabodetabek 2027, Bekasi Tertinggi",
